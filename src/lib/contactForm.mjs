@@ -13,7 +13,13 @@ export async function submitContactForm(formType, fields) {
     body: JSON.stringify({ formType, ...fields }),
   })
 
-  if (response.ok) return response.json()
+  if (response.ok) {
+    const result = await response.json()
+    if (result.success && typeof window !== "undefined") {
+      window.dispatchEvent(new CustomEvent("inquiry-sent", { detail: formType }))
+    }
+    return result
+  }
 
   const result = await response.json().catch(() => null)
   throw new Error(result?.error || "The contact form could not be sent")

@@ -286,6 +286,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         </Link>
         <div style={{ display: "flex", gap: isTablet ? 10 : "clamp(14px,1.8vw,26px)", alignItems: "center", flexWrap: "wrap", width: isTablet ? "100%" : "auto" }}>
           {[
+            { label: "Selected Work", href: "#case-studies" },
             { label: "Process",      href: "#process" },
             { label: "Services",     href: "#services" },
           ].map(({ label, href }) => (
@@ -302,7 +303,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             }}
           />
           {[
-            { label: "Selected Work", href: "#case-studies" },
+            { label: "About", href: "#about" },
             { label: "References", href: "#reviews" },
             { label: "Contact",      href: "#contact" },
           ].map(({ label, href }) => (
@@ -351,40 +352,46 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
           }}
         >
           {/* Left - text */}
-          <div style={{ order: isTablet ? 2 : 1 }}>
+          <div>
             <FadeIn delay={0.00}>
-              <h1 style={{ fontFamily: SERIF, fontWeight: 400, fontSize: "clamp(34px,3.8vw,60px)", lineHeight: 1.1, color: B.ink, letterSpacing: "-0.025em", marginBottom: "clamp(20px,2.8vw,32px)" }}>
-                I turn difficult product requirements into{" "}
-                <em style={{ color: B.primary, fontStyle: "italic" }}>dependable systems.</em>
+              <p style={{ color: B.primary, fontSize: 14, fontWeight: 700, letterSpacing: "0.025em", marginBottom: 16, textWrap: "balance" }}>
+                Independent AI Product Architect &amp; Engineer
+              </p>
+              <h1 style={{ textWrap: "balance", fontFamily: SERIF, fontWeight: 400, fontSize: "clamp(34px,3.8vw,60px)", lineHeight: 1.1, color: B.ink, letterSpacing: "-0.025em", marginBottom: 18 }}>
+                I design and build AI products from{" "}
+                <em style={{ color: B.primary, fontStyle: "italic" }}>prototype to production.</em>
               </h1>
+              <p style={{ color: B.ink, fontSize: "clamp(16px,1.25vw,19px)", lineHeight: 1.6, maxWidth: "50ch", marginBottom: 26, textWrap: "pretty" }}>
+                I work directly with founders and software teams to scope the first release, write the code, and keep the product running as more customers use it.
+              </p>
             </FadeIn>
 
             <FadeIn delay={0.12}>
               <div style={{ display: "flex", gap: 12, flexWrap: "wrap", flexDirection: isMobile ? "column" : "row", alignItems: isMobile ? "stretch" : "center" }}>
-                <Link
-                  href="/work"
-                  style={{ display: "inline-flex", justifyContent: "center", width: isMobile ? "100%" : "auto", background: B.primary, color: B.white, padding: "14px 30px", borderRadius: 50, fontSize: 14, fontWeight: 600, textDecoration: "none", letterSpacing: "0.04em", transition: "transform 0.2s ease, box-shadow 0.2s ease", border: "none", cursor: "pointer" }}
-                  onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-2px)"; e.currentTarget.style.boxShadow = "0 8px 24px rgba(102,0,51,0.35)" }}
-                  onMouseLeave={(e) => { e.currentTarget.style.transform = "translateY(0)"; e.currentTarget.style.boxShadow = "none" }}
-                >
-                  View selected work →
-                </Link>
                 <a
                   href={BOOKING_URL}
                   target="_blank"
                   rel="noreferrer"
-                  style={{ display: "inline-flex", justifyContent: "center", width: isMobile ? "100%" : "auto", background: "transparent", color: B.ink, padding: "14px 30px", borderRadius: 50, fontSize: 14, fontWeight: 600, textDecoration: "none", letterSpacing: "0.04em", border: "1.5px solid rgba(26,23,20,0.18)", transition: "transform 0.2s ease, background 0.2s ease" }}
+                  style={{ display: "inline-flex", justifyContent: "center", width: isMobile ? "100%" : "auto", background: B.primary, color: B.white, padding: "14px 22px", borderRadius: 50, fontSize: 14, fontWeight: 600, textDecoration: "none", letterSpacing: "0.04em", transition: "transform 0.2s ease, box-shadow 0.2s ease", border: "none", cursor: "pointer" }}
+                  onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-2px)"; e.currentTarget.style.boxShadow = "0 8px 24px rgba(102,0,51,0.35)" }}
+                  onMouseLeave={(e) => { e.currentTarget.style.transform = "translateY(0)"; e.currentTarget.style.boxShadow = "none" }}
+                >
+                  Book a 20-minute call →
+                </a>
+                <Link
+                  href="/work"
+                  style={{ display: "inline-flex", justifyContent: "center", width: isMobile ? "100%" : "auto", background: "transparent", color: B.ink, padding: "14px 22px", borderRadius: 50, fontSize: 14, fontWeight: 600, textDecoration: "none", letterSpacing: "0.04em", border: "1.5px solid rgba(26,23,20,0.18)", transition: "transform 0.2s ease, background 0.2s ease" }}
                   onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-2px)"; e.currentTarget.style.background = "rgba(26,23,20,0.06)" }}
                   onMouseLeave={(e) => { e.currentTarget.style.transform = "translateY(0)"; e.currentTarget.style.background = "transparent" }}
                 >
-                  Book a 20-minute call
-                </a>
+                  View selected work
+                </Link>
               </div>
             </FadeIn>
           </div>
 
           {/* Right - video */}
-          <FadeIn delay={0.18} style={{ order: isTablet ? 1 : 2 }}>
+          <FadeIn delay={0.18}>
             <div style={{ position: "relative" }}>
               <div
                 style={{
@@ -457,9 +464,9 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: `radial-gradient(ellipse at 80% 50%, ${B.gold}18, transparent 60%)`, pointerEvents: "none" }} />
         {[
           { value: "100+",       label: "Clients Served",    sub: "10 countries · since 2014" },
-          { value: "100%",       label: "Project Success",   sub: "zero failed projects" },
-          { value: "10+",       label: "Years in AI",       sub: "since 2014" },
-          { value: "$50M+",      label: "Revenue Generated", sub: "for clients since 2014" },
+          { value: "$18K", label: "Monthly recurring revenue", sub: "Krafted AI" },
+          { value: "84%", label: "Retrieval precision", sub: "ADAC benchmark, up from 61%" },
+          { value: "<5 min", label: "First program draft", sub: "MintFit" },
         ].map((s, i) => (
           <FadeIn key={i} delay={i * 0.1} style={{ flex: isTablet ? "1 1 220px" : "1 1 0", minWidth: isMobile ? "100%" : 200, textAlign: "center", position: "relative", zIndex: 1, borderRight: !isTablet && i < 3 ? "1px solid rgba(255,255,255,0.10)" : "none", borderBottom: isTablet && i < 3 ? "1px solid rgba(255,255,255,0.10)" : "none", padding: "clamp(16px,2vw,24px) clamp(14px,2.5vw,36px)" }}>
             <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", minHeight: "clamp(56px,7vw,88px)" }}>
@@ -477,121 +484,6 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         ))}
       </section>
 
-      {/* HOW IT WORKS */}
-      <section id="process" style={{ padding: "clamp(80px,11vw,140px) 8vw", background: B.cream, position: "relative", overflow: "hidden" }}>
-        <BlobPrimary style={{ position: "absolute", bottom: "-18%", left: "-8%", width: "clamp(280px,32vw,440px)", pointerEvents: "none" }} />
-        <FadeIn>
-          <p style={{ fontSize: 11, letterSpacing: "0.28em", textTransform: "uppercase", color: B.primary, fontWeight: 700, marginBottom: 12 }}>
-            The Process
-          </p>
-          <h2 style={{ fontFamily: SERIF, fontSize: "clamp(26px,3.8vw,48px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.ink, marginBottom: "clamp(48px,6.5vw,84px)", maxWidth: 480 }}>
-            Simple, transparent,<br />no surprises.
-          </h2>
-        </FadeIn>
-        <div style={{ display: "grid", gridTemplateColumns: isTablet ? "1fr" : "repeat(3,1fr)", gap: "clamp(24px,4vw,56px)", position: "relative", zIndex: 1 }}>
-          {[
-            { no: "01", title: "Discovery Call",    desc: "30 minutes. No pitch, no pressure. We talk through your problem, your constraints, and your goals. I'll tell you honestly whether AI is the right tool." },
-            { no: "02", title: "Scoped Proposal",   desc: "Within 48 hours you receive a clear written scope: deliverables, timeline, cost, and what I need from you. No ambiguity before we start." },
-            { no: "03", title: "Build \u0026 Ship",       desc: "I build in short cycles with regular check-ins. You see working software early and often. No 6-week black boxes - just steady, visible progress." },
-          ].map((step, i) => (
-            <FadeIn key={i} delay={0.08 + i * 0.12}>
-              <div style={{ position: "relative", paddingTop: "clamp(10px,2vw,20px)" }}>
-                <div style={{ fontFamily: SERIF, fontSize: "clamp(72px,9vw,120px)", fontWeight: 400, color: B.primary, opacity: 0.08, lineHeight: 1, position: "absolute", top: -10, left: -8, userSelect: "none", pointerEvents: "none" }}>
-                  {step.no}
-                </div>
-                <p style={{ fontSize: 10, letterSpacing: "0.26em", textTransform: "uppercase", color: B.primary, fontWeight: 700, marginBottom: 14, position: "relative" }}>
-                  {step.no}
-                </p>
-                <h3 style={{ fontFamily: SERIF, fontSize: "clamp(18px,1.7vw,24px)", fontWeight: 400, color: B.ink, marginBottom: 12, lineHeight: 1.28, position: "relative" }}>
-                  {step.title}
-                </h3>
-                <p style={{ fontSize: 14, lineHeight: 1.78, color: B.muted, position: "relative" }}>
-                  {step.desc}
-                </p>
-              </div>
-            </FadeIn>
-          ))}
-        </div>
-      </section>
-
-      {/* SERVICES */}
-      <section id="services" style={{ padding: "clamp(72px,10vw,130px) 8vw", background: B.creamDark, position: "relative", overflow: "hidden" }}>
-        <BlobGold style={{ position: "absolute", top: "-14%", right: "-8%", width: "clamp(300px,38vw,520px)", pointerEvents: "none" }} />
-        <FadeIn>
-          <p style={{ fontSize: 11, letterSpacing: "0.28em", textTransform: "uppercase", color: B.primary, fontWeight: 700, marginBottom: 12 }}>What I Build</p>
-          <h2 style={{ fontFamily: SERIF, fontSize: "clamp(28px,4vw,50px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.ink, marginBottom: "clamp(40px,5.5vw,72px)", maxWidth: 520 }}>
-            Systems that work while you do everything else.
-          </h2>
-        </FadeIn>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(250px,1fr))", gap: 18, position: "relative", zIndex: 1 }}>
-          {SERVICES.map((s, i) => (
-            <FadeIn key={i} delay={i * 0.08}>
-              <div
-                style={{ background: B.cream, borderRadius: 22, padding: "clamp(22px,3vw,36px)", border: `1.5px solid ${s.accent}22`, height: "100%", boxSizing: "border-box", transition: "transform 0.32s ease, box-shadow 0.32s ease", display: "flex", flexDirection: "column", alignItems: "flex-start" }}
-                onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-5px)"; e.currentTarget.style.boxShadow = `0 18px 52px ${s.accent}22` }}
-                onMouseLeave={(e) => { e.currentTarget.style.transform = "translateY(0)"; e.currentTarget.style.boxShadow = "none" }}
-              >
-                <Image width={150} height={150} src={s.sticker} alt={s.title} style={{ width: "clamp(110px,14vw,150px)", height: "clamp(110px,14vw,150px)", objectFit: "contain", marginBottom: 20, filter: "drop-shadow(0 4px 14px rgba(0,0,0,0.10))" }} />
-                <h3 style={{ fontFamily: SERIF, fontSize: "clamp(17px,1.6vw,21px)", fontWeight: 400, color: B.ink, marginBottom: 10, lineHeight: 1.28 }}>{s.title}</h3>
-                <p style={{ fontSize: 14, lineHeight: 1.72, color: B.muted }}>{s.desc}</p>
-              </div>
-            </FadeIn>
-          ))}
-        </div>
-      </section>
-
-      {/* TECH STACK - animated marquee */}
-      <section style={{ background: B.ink, padding: "clamp(72px,10vw,130px) 0", overflow: "hidden", position: "relative" }}>
-        <div aria-hidden="true" style={{ position: "absolute", top: "10%", right: "-5%", width: "clamp(260px,32vw,440px)", height: "clamp(260px,32vw,440px)", borderRadius: "50%", background: `radial-gradient(ellipse at center, ${B.primary}22, transparent 65%)`, pointerEvents: "none" }} />
-        <div style={{ padding: "0 8vw", marginBottom: "clamp(40px,5.5vw,72px)" }}>
-          <FadeIn>
-            <p style={{ fontSize: 11, letterSpacing: "0.28em", textTransform: "uppercase", color: B.gold, fontWeight: 700, marginBottom: 12 }}>
-              Tech Stack
-            </p>
-            <h2 style={{ fontFamily: SERIF, fontSize: "clamp(26px,3.8vw,48px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.white, maxWidth: 520 }}>
-              Frontier tools.<br />Production-grade stacks.
-            </h2>
-          </FadeIn>
-        </div>
-        {[
-          { color: B.gold,    duration: 38, tools: ["GPT-5", "o3 / o4-mini", "Claude 3.7 Sonnet", "Claude Opus 4", "Gemini 2.0 Flash", "DeepSeek R1", "Llama 3.3", "Grok 3", "Mistral Large", "Whisper", "ElevenLabs", "DALL·E 3", "Sora", "Gemma 3"] },
-          { color: B.primary, duration: 52, tools: ["LangChain", "LangGraph", "CrewAI", "AutoGen", "Agno", "Pydantic AI", "OpenAI Agents SDK", "MCP", "Dify", "n8n", "Make", "Zapier", "Flowise", "Semantic Kernel", "LlamaIndex"] },
-          { color: "#14a800", duration: 44, tools: ["Python", "FastAPI", "Next.js", "Docker", "Supabase", "Pinecone", "Qdrant", "Weaviate", "PostgreSQL", "MongoDB", "Redis", "AWS", "GCP", "Azure", "Vercel", "Ollama", "HuggingFace"] },
-        ].map((row, ri) => (
-          <div key={ri} style={{ position: "relative", marginBottom: ri < 2 ? 14 : 0, overflow: "hidden" }}>
-            <div aria-hidden="true" style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: "10vw", background: `linear-gradient(to right, ${B.ink}, transparent)`, zIndex: 2, pointerEvents: "none" }} />
-            <div aria-hidden="true" style={{ position: "absolute", right: 0, top: 0, bottom: 0, width: "10vw", background: `linear-gradient(to left, ${B.ink}, transparent)`, zIndex: 2, pointerEvents: "none" }} />
-            <motion.div
-              style={{ display: "flex", gap: 12, width: "max-content", padding: "6px 0" }}
-              animate={{ x: ri % 2 === 0 ? ["0%", "-50%"] : ["-50%", "0%"] }}
-              transition={{ duration: row.duration, repeat: Infinity, repeatType: "loop", ease: "linear" }}
-            >
-              {[...row.tools, ...row.tools].map((tool, j) => (
-                <span
-                  key={j}
-                  style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "9px 20px", borderRadius: 50, fontSize: 13, fontWeight: 500, color: "rgba(255,255,255,0.78)", border: "1px solid rgba(255,255,255,0.10)", background: "rgba(255,255,255,0.04)", whiteSpace: "nowrap", letterSpacing: "0.02em" }}
-                >
-                  <span style={{ width: 6, height: 6, borderRadius: "50%", background: row.color, flexShrink: 0, opacity: 0.85 }} />
-                  {tool}
-                </span>
-              ))}
-            </motion.div>
-          </div>
-        ))}
-        <div style={{ padding: "clamp(28px,4vw,44px) 8vw 0", display: "flex", gap: "clamp(24px,4vw,60px)", flexWrap: "wrap" }}>
-          {[
-            { label: "LLMs & AI",   color: B.gold },
-            { label: "Frameworks",  color: B.primary },
-            { label: "Infra & Dev", color: "#14a800" },
-          ].map((l, i) => (
-            <div key={i} style={{ display: "flex", alignItems: "center", gap: 8 }}>
-              <span style={{ width: 8, height: 8, borderRadius: "50%", background: l.color }} />
-              <span style={{ fontSize: 11, letterSpacing: "0.20em", textTransform: "uppercase", color: "rgba(255,255,255,0.38)", fontWeight: 700 }}>{l.label}</span>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* CASE STUDIES */}
       {(heroCaseStudy || supportingCaseStudies.length > 0) && (
         <section id="case-studies" style={{ padding: "clamp(72px,10vw,130px) 8vw", background: B.creamDark, position: "relative", overflow: "hidden" }}>
@@ -601,7 +493,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
               Selected Work
             </p>
             <h2 style={{ fontFamily: SERIF, fontSize: "clamp(26px,3.8vw,48px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.ink, marginBottom: "clamp(40px,5.5vw,72px)", maxWidth: 500 }}>
-              The constraints, decisions,<br />and outcomes behind the work.
+              AI products in production
             </h2>
           </FadeIn>
 
@@ -612,27 +504,22 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
                 style={{ textDecoration: "none", display: "block" }}
               >
                 <div
-                  style={{ background: B.ink, borderRadius: 28, padding: "clamp(36px,5vw,64px)", marginBottom: 20, position: "relative", overflow: "hidden", transition: "box-shadow 0.35s ease" }}
+                  style={{ background: B.ink, borderRadius: 28, padding: "clamp(22px,5vw,64px)", marginBottom: 20, position: "relative", overflow: "hidden", transition: "box-shadow 0.35s ease" }}
                   onMouseEnter={(e) => { e.currentTarget.style.boxShadow = "0 32px 80px rgba(26,23,20,0.30)" }}
                   onMouseLeave={(e) => { e.currentTarget.style.boxShadow = "none" }}
                 >
                   <div aria-hidden="true" style={{ position: "absolute", top: "-20%", right: "-5%", width: "clamp(260px,38vw,520px)", height: "clamp(260px,38vw,520px)", borderRadius: "50%", background: `radial-gradient(ellipse at center, ${B.primary}28, transparent 60%)`, pointerEvents: "none" }} />
                   <div aria-hidden="true" style={{ position: "absolute", bottom: "-15%", left: "-3%", width: "clamp(180px,24vw,340px)", height: "clamp(180px,24vw,340px)", borderRadius: "50%", background: `radial-gradient(ellipse at center, ${B.gold}14, transparent 65%)`, pointerEvents: "none" }} />
                   <span style={{ display: "inline-block", padding: "5px 16px", borderRadius: 50, fontSize: 10, fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", background: `${B.primary}35`, color: B.gold, marginBottom: 24, position: "relative", border: `1px solid ${B.primary}55` }}>
-                    {heroCaseStudy.industry}
+                    {heroCaseStudy.shortTitle}
                   </span>
                   <div style={{ display: "grid", gridTemplateColumns: isTablet ? "1fr" : "1.3fr 0.9fr", gap: isTablet ? 24 : "clamp(32px,5vw,72px)", alignItems: "center", position: "relative", zIndex: 1 }}>
                     <div>
                       <h3 style={{ fontFamily: SERIF, fontSize: "clamp(28px,3vw,42px)", lineHeight: 1.08, color: B.white, marginBottom: 18, letterSpacing: "-0.02em", fontWeight: 400 }}>
                         {heroCaseStudy.title}
                       </h3>
-                      {heroCaseStudy.client && (
-                        <p style={{ fontSize: 10, letterSpacing: "0.20em", textTransform: "uppercase", color: "rgba(255,255,255,0.34)", fontWeight: 700, marginBottom: 18 }}>
-                          Client: {heroCaseStudy.client}
-                        </p>
-                      )}
                       <p style={{ fontFamily: SERIF, fontSize: "clamp(16px,1.5vw,20px)", lineHeight: 1.68, color: "rgba(255,255,255,0.85)", marginBottom: 28 }}>
-                        {heroCaseStudy.excerpt || heroCaseStudy.description}
+                        {heroCaseStudy.excerpt}
                       </p>
                       <div style={{ display: "inline-flex", alignItems: "center", gap: 10, color: B.gold, fontSize: 12, fontWeight: 700, letterSpacing: "0.16em", textTransform: "uppercase" }}>
                         Read case study →
@@ -658,8 +545,8 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
 
           {supportingCaseStudies.length > 0 && (
             <div style={{ display: "grid", gridTemplateColumns: isTablet ? "1fr" : "1fr 1fr", gap: 20, position: "relative", zIndex: 1 }}>
-              {supportingCaseStudies.slice(0, 2).map((article, i) => (
-                <FadeIn key={article.id} delay={(i + 1) * 0.12}>
+              {supportingCaseStudies.map((article, i) => (
+                <FadeIn key={article.href} delay={(i + 1) * 0.12}>
                   <Link href={article.href} style={{ textDecoration: "none", display: "block", height: "100%" }}>
                     <div
                       style={{ background: B.cream, borderRadius: 22, overflow: "hidden", border: "1.5px solid rgba(102,0,51,0.10)", height: "100%", boxSizing: "border-box", display: "flex", flexDirection: "column", transition: "transform 0.32s ease, box-shadow 0.32s ease" }}
@@ -682,16 +569,13 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
                       )}
                       <div style={{ padding: "clamp(24px,3.5vw,40px)", display: "flex", flexDirection: "column", flex: 1 }}>
                       <span style={{ display: "inline-block", padding: "5px 14px", borderRadius: 50, fontSize: 10, fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", background: `${B.primary}12`, color: B.primary, marginBottom: 20, alignSelf: "flex-start" }}>
-                        {article.industry}
+                        {article.shortTitle}
                       </span>
-                      <div style={{ fontFamily: SERIF, fontSize: "clamp(28px,3vw,40px)", fontWeight: 400, color: B.primary, lineHeight: 1.08, marginBottom: 12, letterSpacing: "-0.02em" }}>
+                      <h3 style={{ fontFamily: SERIF, fontSize: "clamp(25px,3vw,40px)", fontWeight: 400, color: B.primary, lineHeight: 1.1, marginBottom: 16, letterSpacing: "-0.02em" }}>
                         {article.title}
-                      </div>
-                      <p style={{ fontSize: 11, letterSpacing: "0.16em", textTransform: "uppercase", color: B.muted, fontWeight: 600, marginBottom: 20 }}>
-                        {article.client || article.category || "Case Study"}
-                      </p>
+                      </h3>
                       <p style={{ fontSize: 14, lineHeight: 1.72, color: B.inkSoft, marginBottom: 22 }}>
-                        {article.excerpt || article.description}
+                        {article.excerpt}
                       </p>
                       <div style={{ marginTop: "auto" }}>
                         <p style={{ fontSize: 12, lineHeight: 1.55, color: B.primary, display: "flex", gap: 8, fontWeight: 700 }}>
@@ -738,12 +622,148 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
                   e.currentTarget.style.background = B.primary
                 }}
               >
-                See all selected work →
+                Explore all projects →
               </Link>
             </div>
           </FadeIn>
         </section>
       )}
+
+      {/* HOW IT WORKS */}
+      <section id="process" style={{ padding: "clamp(80px,11vw,140px) 8vw", background: B.cream, position: "relative", overflow: "hidden" }}>
+        <BlobPrimary style={{ position: "absolute", bottom: "-18%", left: "-8%", width: "clamp(280px,32vw,440px)", pointerEvents: "none" }} />
+        <FadeIn>
+          <p style={{ fontSize: 11, letterSpacing: "0.28em", textTransform: "uppercase", color: B.primary, fontWeight: 700, marginBottom: 12 }}>
+            The Process
+          </p>
+          <h2 style={{ fontFamily: SERIF, fontSize: "clamp(26px,3.8vw,48px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.ink, marginBottom: "clamp(48px,6.5vw,84px)", maxWidth: 480 }}>
+            Simple, transparent,<br />no surprises.
+          </h2>
+        </FadeIn>
+        <div style={{ display: "grid", gridTemplateColumns: isTablet ? "1fr" : "repeat(3,1fr)", gap: "clamp(24px,4vw,56px)", position: "relative", zIndex: 1 }}>
+          {[
+            { no: "01", title: "Discovery Call",    desc: "20 minutes. No pitch, no pressure. We talk through your problem, your constraints, and your goals. I'll tell you honestly whether AI is the right tool." },
+            { no: "02", title: "Scoped Proposal",   desc: "Within 48 hours you receive a clear written scope: deliverables, timeline, cost, and what I need from you. No ambiguity before we start." },
+            { no: "03", title: "Build \u0026 Ship",       desc: "I build in short cycles with regular check-ins. You see working software early and often. No 6-week black boxes - just steady, visible progress." },
+          ].map((step, i) => (
+            <FadeIn key={i} delay={0.08 + i * 0.12}>
+              <div style={{ position: "relative", paddingTop: "clamp(10px,2vw,20px)" }}>
+                <div style={{ fontFamily: SERIF, fontSize: "clamp(72px,9vw,120px)", fontWeight: 400, color: B.primary, opacity: 0.08, lineHeight: 1, position: "absolute", top: -10, left: -8, userSelect: "none", pointerEvents: "none" }}>
+                  {step.no}
+                </div>
+                <p style={{ fontSize: 10, letterSpacing: "0.26em", textTransform: "uppercase", color: B.primary, fontWeight: 700, marginBottom: 14, position: "relative" }}>
+                  {step.no}
+                </p>
+                <h3 style={{ fontFamily: SERIF, fontSize: "clamp(18px,1.7vw,24px)", fontWeight: 400, color: B.ink, marginBottom: 12, lineHeight: 1.28, position: "relative" }}>
+                  {step.title}
+                </h3>
+                <p style={{ fontSize: 14, lineHeight: 1.78, color: B.muted, position: "relative" }}>
+                  {step.desc}
+                </p>
+              </div>
+            </FadeIn>
+          ))}
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <section id="services" style={{ padding: "clamp(72px,10vw,130px) 8vw", background: B.creamDark, position: "relative", overflow: "hidden" }}>
+        <BlobGold style={{ position: "absolute", top: "-14%", right: "-8%", width: "clamp(300px,38vw,520px)", pointerEvents: "none" }} />
+        <FadeIn>
+          <p style={{ fontSize: 11, letterSpacing: "0.28em", textTransform: "uppercase", color: B.primary, fontWeight: 700, marginBottom: 12 }}>Services</p>
+          <h2 style={{ fontFamily: SERIF, fontSize: "clamp(28px,4vw,50px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.ink, marginBottom: "clamp(32px,4vw,56px)" }}>
+            How can I help?
+          </h2>
+        </FadeIn>
+        <div className="home-services">
+          {SERVICES.map((service, i) => (
+            <FadeIn key={service.href} delay={i * 0.08}>
+              <article style={{ background: B.cream, color: B.inkSoft }}>
+                <Image width={112} height={112} src={service.sticker} alt="" />
+                <h3 style={{ fontFamily: SERIF, color: B.ink }}>{service.title}</h3>
+                <p>{service.desc}</p>
+                <div className="service-example">
+                  <p>{service.example}</p>
+                  <Link href={service.href}>{service.link} <span aria-hidden="true">→</span></Link>
+                </div>
+              </article>
+            </FadeIn>
+          ))}
+        </div>
+        <div style={{ textAlign: "center", marginTop: 36 }}>
+          <a href="#contact" style={{ display: "inline-block", padding: "14px 26px", borderRadius: 50, background: B.primary, color: B.white, textDecoration: "none", fontWeight: 600 }}>
+            Discuss your project →
+          </a>
+        </div>
+      </section>
+
+      {/* TECH STACK - animated marquee */}
+      <section style={{ background: B.ink, padding: "clamp(72px,10vw,130px) 0", overflow: "hidden", position: "relative" }}>
+        <div aria-hidden="true" style={{ position: "absolute", top: "10%", right: "-5%", width: "clamp(260px,32vw,440px)", height: "clamp(260px,32vw,440px)", borderRadius: "50%", background: `radial-gradient(ellipse at center, ${B.primary}22, transparent 65%)`, pointerEvents: "none" }} />
+        <div style={{ padding: "0 8vw", marginBottom: "clamp(40px,5.5vw,72px)" }}>
+          <FadeIn>
+            <p style={{ fontSize: 11, letterSpacing: "0.28em", textTransform: "uppercase", color: B.gold, fontWeight: 700, marginBottom: 12 }}>
+              Tech Stack
+            </p>
+            <h2 style={{ fontFamily: SERIF, fontSize: "clamp(26px,3.8vw,48px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.white, maxWidth: 520 }}>
+              Tools I use to build AI products.
+            </h2>
+          </FadeIn>
+        </div>
+        {[
+          { color: B.gold,    duration: 38, tools: ["GPT-5", "o3 / o4-mini", "Claude 3.7 Sonnet", "Claude Opus 4", "Gemini 2.0 Flash", "DeepSeek R1", "Llama 3.3", "Grok 3", "Mistral Large", "Whisper", "ElevenLabs", "DALL·E 3", "Sora", "Gemma 3"] },
+          { color: B.primary, duration: 52, tools: ["LangChain", "LangGraph", "CrewAI", "AutoGen", "Agno", "Pydantic AI", "OpenAI Agents SDK", "MCP", "Dify", "n8n", "Make", "Zapier", "Flowise", "Semantic Kernel", "LlamaIndex"] },
+          { color: "#14a800", duration: 44, tools: ["Python", "FastAPI", "Next.js", "Docker", "Supabase", "Pinecone", "Qdrant", "Weaviate", "PostgreSQL", "MongoDB", "Redis", "AWS", "GCP", "Azure", "Vercel", "Ollama", "HuggingFace"] },
+        ].map((row, ri) => (
+          <div key={ri} style={{ position: "relative", marginBottom: ri < 2 ? 14 : 0, overflow: "hidden" }}>
+            <div aria-hidden="true" style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: "10vw", background: `linear-gradient(to right, ${B.ink}, transparent)`, zIndex: 2, pointerEvents: "none" }} />
+            <div aria-hidden="true" style={{ position: "absolute", right: 0, top: 0, bottom: 0, width: "10vw", background: `linear-gradient(to left, ${B.ink}, transparent)`, zIndex: 2, pointerEvents: "none" }} />
+            <motion.div
+              style={{ display: "flex", gap: 12, width: "max-content", padding: "6px 0" }}
+              animate={{ x: ri % 2 === 0 ? ["0%", "-50%"] : ["-50%", "0%"] }}
+              transition={{ duration: row.duration, repeat: Infinity, repeatType: "loop", ease: "linear" }}
+            >
+              {[...row.tools, ...row.tools].map((tool, j) => (
+                <span
+                  key={j}
+                  style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "9px 20px", borderRadius: 50, fontSize: 13, fontWeight: 500, color: "rgba(255,255,255,0.78)", border: "1px solid rgba(255,255,255,0.10)", background: "rgba(255,255,255,0.04)", whiteSpace: "nowrap", letterSpacing: "0.02em" }}
+                >
+                  <span style={{ width: 6, height: 6, borderRadius: "50%", background: row.color, flexShrink: 0, opacity: 0.85 }} />
+                  {tool}
+                </span>
+              ))}
+            </motion.div>
+          </div>
+        ))}
+        <div style={{ padding: "clamp(28px,4vw,44px) 8vw 0", display: "flex", gap: "clamp(24px,4vw,60px)", flexWrap: "wrap" }}>
+          {[
+            { label: "LLMs & AI",   color: B.gold },
+            { label: "Frameworks",  color: B.primary },
+            { label: "Infra & Dev", color: "#14a800" },
+          ].map((l, i) => (
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 8 }}>
+              <span style={{ width: 8, height: 8, borderRadius: "50%", background: l.color }} />
+              <span style={{ fontSize: 11, letterSpacing: "0.20em", textTransform: "uppercase", color: "rgba(255,255,255,0.38)", fontWeight: 700 }}>{l.label}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-title" style={{ background: B.cream, padding: "clamp(72px,9vw,120px) 8vw", scrollMarginTop: 150 }}>
+        <div style={{ display: "grid", gridTemplateColumns: isTablet ? "1fr" : "1fr 1.25fr", gap: "clamp(24px,5vw,80px)", maxWidth: 1200, margin: "auto" }}>
+          <div>
+            <p style={{ color: B.primary, fontWeight: 700, letterSpacing: "0.22em", fontSize: 12, marginBottom: 16 }}>ABOUT ABRAR</p>
+            <h2 id="about-title" style={{ fontFamily: SERIF, fontSize: "clamp(32px,4vw,54px)", lineHeight: 1.1, fontWeight: 400, color: B.ink }}>
+              I design the system and <em style={{ color: B.primary }}>write the code.</em>
+            </h2>
+          </div>
+          <div style={{ color: B.inkSoft, fontSize: "clamp(16px,1.35vw,19px)", lineHeight: 1.7 }}>
+            <p>I’m Abrar, an independent AI product architect and engineer. Since 2014, I’ve worked with over 100 clients across 10 countries. When you hire me, you work directly with me from the first design decision through launch.</p>
+            <p style={{ margin: "18px 0 24px" }}>I start by watching how people do the work today. At MintFit, coaches passed over technically sound AI drafts because the exercise names were unfamiliar. Building their own vocabulary into the product mattered as much as the model choice.</p>
+            <a href={BOOKING_URL} target="_blank" rel="noreferrer" style={{ color: B.primary, fontWeight: 700, textUnderlineOffset: 5 }}>Book a 20-minute call with me →</a>
+          </div>
+        </div>
+      </section>
 
       {/* TESTIMONIALS */}
       <section id="reviews" style={{ padding: "clamp(72px,10vw,130px) 8vw", background: B.ink, position: "relative", overflow: "hidden", scrollMarginTop: isTablet ? 120 : 110 }}>

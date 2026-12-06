@@ -1086,17 +1086,27 @@ export function getWorkBySlug(slug) {
   return WORK.find((study) => study.slug === slug)
 }
 
+function homepageStudy(slug, title, excerpt) {
+  const { shortTitle, featuredImageUrl, featuredImageAlt } = getWorkBySlug(slug)
+  return { href: `/work/${slug}`, shortTitle, title, excerpt, featuredImageUrl, featuredImageAlt }
+}
+
 export const FEATURED_CASE_STUDIES = {
-  hero: {
-    ...WORK[0],
-    id: WORK[0].slug,
-    href: `/work/${WORK[0].slug}`,
-    excerpt: WORK[0].summary,
-  },
-  more: WORK.slice(1).map((study) => ({
-    ...study,
-    id: study.slug,
-    href: `/work/${study.slug}`,
-    excerpt: study.summary,
-  })),
+  hero: homepageStudy(
+    "krafted-ai-shopify-app",
+    "From a product link to a Shopify storefront",
+    "As Krafted AI’s founding AI engineer, I built the app that turns a product link into a storefront merchants can review and publish. The product reached $18K in monthly recurring revenue with 530 active users."
+  ),
+  more: [
+    homepageStudy(
+      "adac-rag-semantic-search",
+      "Search precision rose from 61% to 84%",
+      "I redesigned search across two million ADAC documents. Handling tables, vehicle tests and legal guidance differently helped the system retrieve the right sources more often on ADAC’s benchmark."
+    ),
+    homepageStudy(
+      "mintfit-ai-coaching",
+      "A first coaching plan in under five minutes",
+      "I built MintFit around the way coaches at Mint Condition Fitness already worked. It uses assessments, client history and the studio’s own exercise names to draft a program for coach review."
+    ),
+  ],
 }

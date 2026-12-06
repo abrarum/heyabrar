@@ -1,3 +1,4 @@
+import ConversionMetrics from "@/components/ConversionMetrics"
 import localFont from "next/font/local"
 import "./globals.css"
 
@@ -33,7 +34,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={nord.variable}>
-      <body>{children}</body>
+      <body><ConversionMetrics />{children}</body>
     </html>
   )
 }
