@@ -1,3 +1,4 @@
+import { projectKey, projectPath, projectSlug } from "@/lib/routes.mjs"
 import { languagesFor } from "@/lib/languages"
 import Image from "next/image"
 import Link from "next/link"
@@ -9,12 +10,12 @@ import { getWorkGallery } from "@/lib/workMedia"
 
 
 export function generateStaticParams() {
-  return WORK.map((study) => ({ slug: study.slug }))
+  return WORK.map((study) => ({ slug: projectSlug(study.slug) }))
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params
-  const study = getWorkBySlug(slug)
+  const study = getWorkBySlug(projectKey(slug))
 
   if (!study) {
     return {}
@@ -24,8 +25,8 @@ export async function generateMetadata({ params }) {
     title: `${study.shortTitle} case study | Abrar`,
     description: study.summary,
     alternates: {
-      languages: languagesFor("/work/" + slug),
-      canonical: `/work/${study.slug}`,
+      languages: languagesFor("/work/" + study.slug),
+      canonical: projectPath(study.slug),
     },
     openGraph: {
       title: study.title,
@@ -43,7 +44,7 @@ export async function generateMetadata({ params }) {
 
 export default async function WorkDetailPage({ params }) {
   const { slug } = await params
-  const study = getWorkBySlug(slug)
+  const study = getWorkBySlug(projectKey(slug))
 
   if (!study) {
     notFound()
@@ -64,7 +65,7 @@ export default async function WorkDetailPage({ params }) {
       name: "Abrar",
       url: "https://heyabrar.com",
     },
-    mainEntityOfPage: `https://heyabrar.com/work/${study.slug}`,
+    mainEntityOfPage: "https://heyabrar.com" + projectPath(study.slug),
   }
 
   return (
@@ -266,7 +267,7 @@ export default async function WorkDetailPage({ params }) {
 
           <nav className="work-next" aria-label="Next case study">
             <span>Next case study</span>
-            <Link href={`/work/${nextStudy.slug}`}>
+            <Link href={projectPath(nextStudy.slug)}>
               {nextStudy.title} <span aria-hidden="true">→</span>
             </Link>
           </nav>

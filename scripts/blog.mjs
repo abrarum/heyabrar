@@ -1,3 +1,4 @@
+import { germanPath, projectPath, topicPath } from "../src/lib/german-routes.mjs"
 import { readBriefs, checkBrief, competitiveReview, checkTranslationApproval } from "./briefs.mjs"
 import { editorial } from "./editorial.mjs"
 import fs from "node:fs"
@@ -161,8 +162,9 @@ const paths = new Set([
   "/work",
   "/shopify-custom-app-development",
   ...WORK.map((w) => "/work/" + w.slug),
-  ...WORK.map((w) => "/de/work/" + w.slug),
-  ...posts.flatMap((p) => [prefix(p), prefix(p) + "/" + p.slug, prefix(p) + "/topic/" + p.category]),
+  "/de", germanPath("/work"), germanPath("/shopify-custom-app-development"),
+  ...WORK.map((w) => projectPath(w.slug)),
+  ...posts.flatMap((p) => [prefix(p), prefix(p) + "/" + p.slug, p.language === "de" ? topicPath(p.category) : "/blog/topic/" + p.category]),
 ])
 for (const [slug, href] of links) {
   if (only && slug !== only) continue
@@ -198,7 +200,7 @@ for (const p of germanPosts) {
 }
 for (const key of Object.keys(topics)) {
   if ([english, germanPosts].every(list => list.some(p => p.category === key)))
-    pair("/blog/topic/" + key, "/de/blog/topic/" + key)
+    pair("/blog/topic/" + key, topicPath(key))
 }
 if (!process.argv.includes("--check"))
   fs.writeFileSync("src/lib/posts.json", JSON.stringify({ preview, posts: english, germanPosts, blogPairs }))

@@ -1,5 +1,6 @@
 "use client"
 
+import { englishPath as route } from "@/lib/german-routes.mjs"
 import { useEffect } from "react"
 
 export default function ConversionMetrics() {
@@ -27,7 +28,6 @@ export default function ConversionMetrics() {
       window.gtag("event", event, { interaction_target: target })
     }
 
-    const route = (path) => path.replace(/^\/de(?=\/)/, "")
     function click(e) {
       const link = e.target.closest?.("a[href]")
       if (!link) return
@@ -40,7 +40,7 @@ export default function ConversionMetrics() {
       if (url.hostname === "cal.com") {
         const section = link.closest("section")
         const placement =
-          location.pathname === "/shopify-custom-app-development"
+          route(location.pathname) === "/shopify-custom-app-development"
             ? "shopify"
             : section?.id || (section ? "hero" : "other")
         record(

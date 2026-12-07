@@ -1,4 +1,5 @@
 "use client"
+import { topicPath } from "@/lib/routes.mjs"
 import { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
@@ -53,7 +54,7 @@ export default function Library({ items, topic, initial = 0 }) {
         {Object.keys(topics)
           .filter((k) => items.some((p) => p.category === k))
           .map((k) => (
-            <Link key={k} href={"/blog/topic/" + k}>
+            <Link key={k} href={topicPath(k)}>
               {topics[k]}
             </Link>
           ))}

@@ -1,3 +1,4 @@
+import { projectPath } from "./routes.mjs"
 const WORK_ITEMS = [
   {
     slug: "krafted-ai-shopify-app",
@@ -1088,7 +1089,7 @@ export function getWorkBySlug(slug) {
 
 function homepageStudy(slug, title, excerpt) {
   const { shortTitle, featuredImageUrl, featuredImageAlt } = getWorkBySlug(slug)
-  return { href: `/work/${slug}`, shortTitle, title, excerpt, featuredImageUrl, featuredImageAlt }
+  return { href: projectPath(slug), shortTitle, title, excerpt, featuredImageUrl, featuredImageAlt }
 }
 
 export const FEATURED_CASE_STUDIES = {

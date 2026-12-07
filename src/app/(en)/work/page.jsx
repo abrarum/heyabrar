@@ -1,3 +1,4 @@
+import { projectPath } from "@/lib/routes.mjs"
 import { languagesFor } from "@/lib/languages"
 import Image from "next/image"
 import Link from "next/link"
@@ -33,7 +34,7 @@ export default function WorkPage() {
             <article className="work-index-card" key={study.slug}>
               <Link
                 className="work-index-image"
-                href={`/work/${study.slug}`}
+                href={projectPath(study.slug)}
                 aria-label={`Read ${study.title}`}
               >
                 <Image
@@ -52,10 +53,10 @@ export default function WorkPage() {
                   <span>{study.role}</span>
                 </div>
                 <h2>
-                  <Link href={`/work/${study.slug}`}>{study.title}</Link>
+                  <Link href={projectPath(study.slug)}>{study.title}</Link>
                 </h2>
                 <p>{study.summary}</p>
-                <Link className="text-link" href={`/work/${study.slug}`}>
+                <Link className="text-link" href={projectPath(study.slug)}>
                   Read the decision trail <span aria-hidden="true">→</span>
                 </Link>
               </div>

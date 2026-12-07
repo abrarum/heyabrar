@@ -1,4 +1,5 @@
 import fs from "node:fs"
+import { germanPath } from "../src/lib/german-routes.mjs"
 import path from "node:path"
 import { parse } from "@babel/parser"
 const dict = JSON.parse(fs.readFileSync("src/locales/de.json", "utf8"))
@@ -32,6 +33,8 @@ for (const f of files) {
   const changes = []
   function visit(n, p) {
     if (!n || typeof n !== "object") return
+    // The alternate-language helper always takes an English path.
+    if (n.type === "CallExpression" && n.callee.name === "languagesFor") return
     if (n.type === "StringLiteral" || n.type === "JSXText") {
       const key = n.value.trim().replace(/\s+/g, " ")
       const jsx = n.type === "JSXText"
@@ -80,16 +83,18 @@ for (const f of files) {
         n.value === "/" ||
         /^\/(work(?:\/|$)|#|shopify-custom-app-development)/.test(key)
       )
-        value = key === "/" ? "/de" : "/de" + key.replace("/#", "#")
+        value = key.startsWith("/#") ? "/de" + key.slice(1) : germanPath(key)
       if (key === "https://heyabrar.com/shopify-custom-app-development")
-        value = key.replace(".com/", ".com/de/")
+        value = "https://heyabrar.com" + germanPath("/shopify-custom-app-development")
+      if (key === "@/lib/routes.mjs" || key === "./routes.mjs")
+        value = "@/lib/german-routes.mjs"
       if (
         key.startsWith("@/") &&
         files.some((file) => "@/" + file.replace(/\.jsx?$/, "") === key)
       )
         value = key.replace("@/", "@/generated-de/")
       if ((hasGermanBlog || f.includes("/blog/")) && /^\/blog(?:\/|$)/.test(key))
-        value = "/de" + key
+        value = key === "/blog/page/" ? "/de/blog/seite/" : "/de" + key
       if (key === "./blog.css") value = "@/app/(en)/blog/blog.css"
       if (key.endsWith(".module.css"))
         value = "@/" + path.posix.join(path.dirname(f), key)
@@ -103,8 +108,6 @@ for (const f of files) {
         changes.push([n.start, n.end, replacement])
       }
     }
-    if (n.type === "TemplateElement" && n.value.raw.includes("/work/"))
-      changes.push([n.start, n.end, n.value.raw.replace("/work/", "/de/work/")])
     for (const k in n)
       if (!["loc", "extra", "comments", "tokens"].includes(k)) visit(n[k], n)
   }
@@ -112,10 +115,7 @@ for (const f of files) {
   let out = src
   for (const [a, b, v] of changes.sort((a, b) => b[0] - a[0]))
     out = out.slice(0, a) + v + out.slice(b)
-  // Alternates always use the unprefixed English path.
   out = out
-    .replaceAll('languagesFor("/de', 'languagesFor("')
-    .replace('languagesFor("")', 'languagesFor("/")')
     .replace(" case study | Abrar", " | Projekt von Abrar")
     .replaceAll(" out of 5 stars", " von 5 Sternen")
     .replaceAll(" screenshot gallery", " – Bildergalerie")

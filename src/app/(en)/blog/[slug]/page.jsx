@@ -1,3 +1,4 @@
+import { projectPath, topicPath } from "@/lib/routes.mjs"
 import ArticleBody from "../ArticleBody"
 import Link from "next/link"
 import Image from "next/image"
@@ -39,7 +40,7 @@ export default async function Post({ params }) {
   const study = getWorkBySlug(p.caseStudy)
   const [href, label] = offers[p.service]
   const url = base + "/blog/" + p.slug
-  const topic = "/blog/topic/" + p.category
+  const topic = topicPath(p.category)
   const crumbs = [
     ["Home", "/"],
     ["Blog", "/blog"],
@@ -122,7 +123,7 @@ export default async function Post({ params }) {
           <blockquote>
             <small>From my work · {study.shortTitle}</small>
             <p>{study.summary}</p>
-            <Link href={"/work/" + study.slug}>Read the case study →</Link>
+            <Link href={projectPath(study.slug)}>Read the case study →</Link>
           </blockquote>
           <p>
             <Link href="/#about">About Abrar</Link> · Independent AI product

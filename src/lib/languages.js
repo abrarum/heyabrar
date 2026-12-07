@@ -1,5 +1,6 @@
+import { germanPath } from "./german-routes.mjs"
 export function languagesFor(en) {
-  return { en, de: en === "/" ? "/de" : "/de" + en, "x-default": en }
+  return { en, de: germanPath(en), "x-default": en }
 }
 
 export function blogLanguages(path, pairs) {

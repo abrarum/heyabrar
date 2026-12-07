@@ -19,8 +19,8 @@ Reader advantage: A German-language worksheet, sample message, diagnostic exampl
 Firsthand evidence: Marc O’Polo demonstrates testing a change on one page first. MintFit shows why familiar terminology matters. The booking scenario and costs are illustrative.
 Unanswered questions: No universal price or timeline can be inferred without seeing the product and its data.
 Offer fit: Ask for a second opinion with a redacted estimate and an example of one customer task.
-Editorial decisions: Keep the booking scenario throughout, flag urgent privacy and billing issues early, show fictional VAT-inclusive euro totals, the amount over budget and a worksheet for consistent net or gross quotes. Omit competitor turnaround promises and fixed rates because no such terms are offered here. Use German wording for customer tasks and explain MVP in context.
-Reviewed revision: f795a953b4a2c85ebb6f99bc54574230f90a80e51072162f14e0dc2bc639d021
+Editorial decisions: Keep the booking scenario throughout, flag urgent privacy and billing issues early, show fictional VAT-inclusive euro totals, the amount over budget and a worksheet for consistent net or gross quotes. On the URL migration, rechecked the three sources and kept the decision and pricing examples unchanged. Link directly to the German Marc O’Polo and MintFit projects. Omit competitor turnaround promises and fixed rates because no such terms are offered here. Use German wording for customer tasks and explain MVP in context.
+Reviewed revision: 4eb9f745f057da591f6358ec3da27cbd43d26307bfdfc9d94b1af8d065cd8140
 
 COMPREHENSION REVIEW
 Reader takeaway: Write down three workflows to preserve. Check whether the calendar shows one or two bookings, request a test with two accounts and compare total costs. Only the €4,500 repair fits the example budget.

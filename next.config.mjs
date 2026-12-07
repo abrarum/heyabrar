@@ -1,5 +1,8 @@
+import { redirects } from "./src/lib/german-routes.mjs"
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() { return redirects },
   images: {
     remotePatterns: [
       {

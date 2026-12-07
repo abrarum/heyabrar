@@ -114,7 +114,7 @@ Anhand des tatsächlichen Aufwands lässt sich besser abschätzen, ob ein schrit
 
 ## Wie ich einen Systemwechsel vorab getestet habe
 
-Fünf Monate nach Beginn eines Relaunchs bei [Marc O’Polo](/de/work/marc-o-polo-cms-migration) brauchte das Marketing für alltägliche Änderungen im Shop immer noch Hilfe aus der Entwicklung.
+Fünf Monate nach Beginn eines Relaunchs bei [Marc O’Polo](/de/projekte/marc-o-polo-cms-umstellung) brauchte das Marketing für alltägliche Änderungen im Shop immer noch Hilfe aus der Entwicklung.
 Ein Wechsel des Redaktionssystems würde 37 Shops in sechs Sprachen betreffen.
 
 Innerhalb von 48 Stunden baute ich eine typische Startseite im vorgeschlagenen System nach.
@@ -128,7 +128,7 @@ Bitten Sie den Empfang, die Buchung zu verschieben, die Erinnerungen zu prüfen 
 Falls das im neuen Kalender umständlicher ist, erfahren Sie es, bevor Sie für den Umzug aller Buchungen bezahlt haben.
 
 Manchmal lohnt es sich vor allem, die vertraute Arbeitsweise zu bewahren.
-Bei [MintFit](/de/work/mintfit-ai-coaching) erstellte die KI fachlich gute Trainingspläne.
+Bei [MintFit](/de/projekte/mintfit-ki-coaching) erstellte die KI fachlich gute Trainingspläne.
 Die Trainer mussten sie trotzdem überarbeiten, weil die KI andere Übungsnamen verwendete als die im Studio seit 15 Jahren üblichen Kürzel.
 Erst mit den vertrauten Begriffen konnten die Trainer die Entwürfe direkt nutzen.
 
