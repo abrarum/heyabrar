@@ -6,7 +6,7 @@ test("every contact form uses the shared contact client", async () => {
   const [homepage, shopify, sharedClient] = await Promise.all([
     readFile("src/app/AbrarOrganic.jsx", "utf8"),
     readFile(
-      "src/app/shopify-custom-app-development/ShopifyLanding.jsx",
+      "src/app/(en)/shopify-custom-app-development/ShopifyLanding.jsx",
       "utf8",
     ),
     readFile("src/lib/contactForm.mjs", "utf8"),
@@ -35,7 +35,7 @@ test("the SES sender is explicitly server-only", async () => {
 
 test("the Shopify form keeps its DOM reference across the request", async () => {
   const shopify = await readFile(
-    "src/app/shopify-custom-app-development/ShopifyLanding.jsx",
+    "src/app/(en)/shopify-custom-app-development/ShopifyLanding.jsx",
     "utf8",
   )
 

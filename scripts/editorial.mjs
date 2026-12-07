@@ -13,7 +13,7 @@ export function editorial(md, asset) {
       kind = info.trim(),
       value = content.trim(),
       esc = md.utils.escapeHtml
-    const rich = block(kind, value, esc, asset)
+    const rich = block(kind, value, esc, asset, env?.language)
     if (rich) return rich
     if (Object.hasOwn(labels, kind)) {
       assert(value, "Empty callout")
@@ -66,6 +66,8 @@ export function editorial(md, asset) {
     }
     if (kind === "calculator") {
       assert(value === "monthly-cost", "Unknown calculator")
+      if (env?.language === "de")
+        return '<fieldset class="note" data-cost data-locale="de-DE" data-currency="EUR"><legend>Monatliche KI-Kosten</legend><label>Anfragen pro Monat <input type="number" min="0" step="1" value="1000"></label><label>Kosten pro Anfrage (€) <input type="number" min="0" step="any" value="0.01"></label><output aria-live="polite">10,00 €</output></fieldset>'
       return '<fieldset class="note" data-cost><legend>Monthly AI cost</legend><label>Requests per month <input type="number" min="0" step="1" value="1000"></label><label>Cost per request (USD) <input type="number" min="0" step="any" value="0.01"></label><output aria-live="polite">$10.00</output></fieldset>'
     }
     return fallback(tokens, i, options, env, self)

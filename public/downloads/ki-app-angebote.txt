@@ -1,0 +1,68 @@
+HEYABRAR / ANGEBOTE FÜR IHRE APP VERGLEICHEN
+
+Öffnen Sie die Vorlage in einem Texteditor und speichern Sie eine Kopie.
+Verwenden Sie keine echten Kundennamen oder vertraulichen Daten.
+
+1. VOR DEM GESPRÄCH
+
+Beispiel
+Aufgabe       Den letzten freien Termin am Dienstag um 10 Uhr buchen.
+Problem       Zwei Kunden erhalten eine Zusage für denselben Termin.
+Beibehalten   Erinnerungen, Stornierungslinks und Anwesenheitslisten.
+Erfolg        Nur ein Kunde erhält den Termin. Der andere kann einen
+              neuen wählen. Im Kalender steht genau ein Name.
+
+Ihre App
+Aufgabe       ______________________________________________________
+Problem/Ziel  ______________________________________________________
+Beibehalten   ______________________________________________________
+Erfolg        ______________________________________________________
+
+2. IM GESPRÄCH
+
+Lassen Sie sich den Fehler zeigen und halten Sie offene Fragen fest.
+Welche Folgen hat er für Kunden? ___________________________________
+Was sollten wir vorerst stoppen? ___________________________________
+Was wäre die kleinste sichere Reparatur? ___________________________
+Wo tritt derselbe Fehler noch auf? _________________________________
+Was spricht gegen eine Reparatur? __________________________________
+
+3. GLEICHE LEISTUNGEN VERGLEICHEN
+
+Alle Beträge in Euro (€). Für alle Angebote dieselbe Grundlage wählen.
+[ ] Netto (ohne Mehrwertsteuer)    [ ] Brutto (mit Mehrwertsteuer)
+Budget auf dieser Grundlage   ______________ €
+
+Tragen Sie bei Bedarf „inklusive“, „entfällt“ oder „offen“ ein.
+Klären Sie offene Beträge, bevor Sie die Kosten zusammenrechnen.
+Bei der Teillösung ersetzen Sie nur die betroffene Funktion.
+
+                              Reparatur    Teillösung    Neue App
+Entwicklung                   __________   __________    __________
+Datenübernahme und Prüfung    __________   __________    __________
+Bestehende Funktionen testen  __________   __________    __________
+Betreuung beim Wechsel        __________   __________    __________
+Sonstige einmalige Kosten     __________   __________    __________
+GESAMTKOSTEN BIS ZUM START    __________   __________    __________
+Über oder unter Budget?       __________   __________    __________
+
+Dauer bis zum Start           __________   __________    __________
+Ausfallzeit für Kunden        __________   __________    __________
+Laufende Kosten pro Monat     __________   __________    __________
+Nächste geplante Erweiterung  __________   __________    __________
+Wer stellt die alte Version
+bei Bedarf wieder her?        __________   __________    __________
+
+4. VOR DER UNTERSCHRIFT
+
+Vergleichen Sie nur Lösungen, die dieselben Anforderungen erfüllen.
+Prüfen Sie bei größeren Problemen auch einen schrittweisen Austausch.
+Vereinbaren Sie bei offenen Fragen zunächst eine gezielte Prüfung.
+
+Entscheidung und Begründung   _____________________________________
+Offene Frage                  _____________________________________
+Wer kann sie beantworten?     _____________________________________
+Was werden wir testen?        _____________________________________
+Wer prüft das Ergebnis?       _____________________________________
+
+heyabrar.com/de/blog/ki-app-reparieren-oder-neu-entwickeln

@@ -1,0 +1,143 @@
+import fs from "node:fs"
+import path from "node:path"
+import { parse } from "@babel/parser"
+const dict = JSON.parse(fs.readFileSync("src/locales/de.json", "utf8"))
+const missing = new Set()
+const hasGermanBlog = JSON.parse(fs.readFileSync("src/lib/posts.json", "utf8")).germanPosts.length > 0
+const files = [
+  "lib/topics.mjs",
+  ...["Library.jsx", "ArticleBody.jsx", "layout.jsx", "page.jsx", "[slug]/page.jsx",
+    "page/[number]/page.jsx", "topic/[topic]/page.jsx", "feed.xml/route.js"
+  ].map(file => "app/(en)/blog/" + file),
+  "app/AbrarOrganic.jsx",
+  "app/(en)/page.jsx",
+  "app/(en)/work/page.jsx",
+  "app/(en)/work/[slug]/page.jsx",
+  "app/(en)/shopify-custom-app-development/page.jsx",
+  "app/(en)/shopify-custom-app-development/ShopifyLanding.jsx",
+  ...["PlatformMenu", "PortfolioHeader", "PortfolioFooter"].map(
+    (x) => "components/" + x + ".jsx",
+  ),
+  ...[
+    "services.js",
+    "work.js",
+    "workMedia.js",
+    "testimonials.js",
+    "shopifyLanding.mjs",
+  ].map((x) => "lib/" + x),
+]
+// Compile the translated views from the English sources. No dictionary shipped to the browser.
+for (const f of files) {
+  const src = fs.readFileSync("src/" + f, "utf8")
+  const changes = []
+  function visit(n, p) {
+    if (!n || typeof n !== "object") return
+    if (n.type === "StringLiteral" || n.type === "JSXText") {
+      const key = n.value.trim().replace(/\s+/g, " ")
+      const jsx = n.type === "JSXText"
+      const field = p.key?.name || p.key?.value || p.name?.name
+      const protectedField = [
+        "@type",
+        "client",
+        "company",
+        "clientName",
+        "shortTitle",
+        "name",
+        "slug",
+        "gradient",
+        "id",
+        "className",
+        "type",
+        "src",
+        "d",
+        "fontFamily",
+        "allow",
+      ].includes(field)
+      let value = protectedField && !(field === "name" && (f === "lib/work.js" || f.endsWith("shopify-custom-app-development/page.jsx"))) ? undefined : dict[key]
+      if (
+        !protectedField &&
+        !value &&
+        /[a-zA-Z]/.test(key) &&
+        (jsx ||
+          [
+            "title",
+            "description",
+            "label",
+            "placeholder",
+            "alt",
+            "summary",
+            "abrarQuote",
+            "answer",
+            "question",
+            "impact",
+            "decision",
+            "constraint",
+          ].includes(field))
+      )
+        missing.add(key)
+      if (key === "/de" && field === "href") value = "/"
+      else if (
+        n.value === "/" ||
+        /^\/(work(?:\/|$)|#|shopify-custom-app-development)/.test(key)
+      )
+        value = key === "/" ? "/de" : "/de" + key.replace("/#", "#")
+      if (key === "https://heyabrar.com/shopify-custom-app-development")
+        value = key.replace(".com/", ".com/de/")
+      if (
+        key.startsWith("@/") &&
+        files.some((file) => "@/" + file.replace(/\.jsx?$/, "") === key)
+      )
+        value = key.replace("@/", "@/generated-de/")
+      if ((hasGermanBlog || f.includes("/blog/")) && /^\/blog(?:\/|$)/.test(key))
+        value = "/de" + key
+      if (key === "./blog.css") value = "@/app/(en)/blog/blog.css"
+      if (key.endsWith(".module.css"))
+        value = "@/" + path.posix.join(path.dirname(f), key)
+      if (value && value !== key) {
+        const replacement = jsx
+          ? n.value.replace(
+              /\S[\s\S]*\S|\S/,
+              () => "{" + JSON.stringify(value) + "}",
+            )
+          : JSON.stringify(value)
+        changes.push([n.start, n.end, replacement])
+      }
+    }
+    if (n.type === "TemplateElement" && n.value.raw.includes("/work/"))
+      changes.push([n.start, n.end, n.value.raw.replace("/work/", "/de/work/")])
+    for (const k in n)
+      if (!["loc", "extra", "comments", "tokens"].includes(k)) visit(n[k], n)
+  }
+  visit(parse(src, { sourceType: "module", plugins: ["jsx"] }))
+  let out = src
+  for (const [a, b, v] of changes.sort((a, b) => b[0] - a[0]))
+    out = out.slice(0, a) + v + out.slice(b)
+  // Alternates always use the unprefixed English path.
+  out = out
+    .replaceAll('languagesFor("/de', 'languagesFor("')
+    .replace('languagesFor("")', 'languagesFor("/")')
+    .replace(" case study | Abrar", " | Projekt von Abrar")
+    .replaceAll(" out of 5 stars", " von 5 Sternen")
+    .replaceAll(" screenshot gallery", " – Bildergalerie")
+    .replaceAll(": Link to ", ": Link zu ")
+    .replaceAll("Read ${study.title}", "Projekt ansehen: ${study.title}")
+  if (f.includes("/blog/")) {
+    out = out.replace("import { posts, preview", "import { germanPosts as posts, preview")
+      .replace('"Draft"', '"Entwurf"')
+      .replace('"Updated"', '"Aktualisiert am"')
+      .replace('"articles | HeyAbrar"', '" | HeyAbrar"')
+      .replace('"Artikel | HeyAbrar"', '" | HeyAbrar"')
+      .replace('"KI-Produkte entwickeln | Seite"', '"KI-Produkte entwickeln | Seite "')
+      .replaceAll("heyabrar.com/blog", "heyabrar.com/de/blog")
+      .replace(">AI product engineering<", ">Entwicklung von KI-Produkten<")
+  }
+  const target = "src/generated-de/" + f
+  fs.mkdirSync(path.dirname(target), { recursive: true })
+  fs.writeFileSync(
+    target,
+    "// Generated by scripts/german.mjs. Edit the English view or de.json.\n" +
+      out,
+  )
+}
+if (missing.size)
+  throw Error("Missing German translations: " + [...missing].join(" | "))

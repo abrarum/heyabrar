@@ -1,0 +1,84 @@
+HEYABRAR BLOG / PUBLISHING GUIDE
+
+Before drafting or revising an article, read docs/blog-editorial.txt.
+It covers buyer questions, research, article formats, evidence and the examples behind them.
+Use this file for commands, metadata, block syntax and release checks.
+
+1. Run npm run blog:new -- my-article
+This also creates docs/article-briefs/my-article.txt unless a brief already exists for that URL.
+Complete its READER PROFILE before drafting. Use the reader's question to choose the opening, examples and level of detail.
+Edit content/blog/my-article.md. Replace all sample metadata, cover, alt text and body.
+Use a permanent lowercase slug. Put the headline in title and start body headings at ##.
+Use YYYY-MM-DD dates and a YAML list of strings for tags.
+Choose category and service from src/lib/topics.mjs and a caseStudy slug from src/lib/work.js.
+The service determines the destination. Update offers when new service pages go live.
+
+2. After each draft, automatically complete COMPETITIVE EDITORIAL REVIEW in docs/blog-editorial.txt.
+Preview freely while working. After the competitive and comprehension reviews, run npm run blog:review -- my-article.
+This records the current article revision against your written findings. It does not research pages, judge answers or approve publication.
+Run npm run blog:validate -- my-article before handing off a finished draft. It rejects missing or outdated reviews.
+Changing the text, title or CTA requires a new review. Status and publication dates alone do not.
+Use optional ctaLabel metadata for a descriptive button. The service still determines its destination.
+This checks the article’s links plus shared metadata and content integrity across the collection.
+Run npm run blog:check to check all preview links and reader profiles. A new incomplete profile must be filled in first.
+Drafts can be previewed before the comprehension review. Technical checks alone cannot assess clarity.
+Run npm run blog:preview to view drafts on http://127.0.0.1:3220/blog.
+Run node scripts/blog.mjs --preview again after editing Markdown to refresh the preview.
+Keep private information out of Git and public assets. Draft status only hides posts from production routes.
+
+2a. English approval before German translation
+Finish both English reviews, set the English draft to review and validate it.
+Present the English preview and a short summary of the competitive findings.
+Ask “Do you approve this English version for German translation?”
+Wait for explicit approval before creating any German content or assets.
+On approval, immediately follow docs/blog-localization.txt through German review and validation.
+The writing agent completes this work automatically in the same task.
+Repeat this checkpoint for substantive English changes. Skip it for German-only edits.
+Keep both editions unpublished until Abrar separately authorizes publication for the specific editions.
+
+3. Editorial blocks
+Use three tildes followed by the block name, then the body on a new line, then three tildes alone.
+For example
+
+~~~faq
+What does this cost?
+Use the calculator below to estimate monthly costs.
+~~~
+
+takeaways, tip, warning, comparison - plain text with one item per line.
+faq - question on first line, answer on remaining lines.
+diagram - local public image path beginning with / then caption on next line.
+youtube - only the 11-character video ID.
+calculator - monthly-cost on its own line. This estimates requests multiplied by unit cost.
+Use standard Markdown for tables, links, images and fenced code.
+Check claims, permissions, headings, links and mobile layout before approving.
+
+4. Keep drafts unpublished until approval. When preparing for approval, change status to review. Follow COMPREHENSION REVIEW in docs/blog-editorial.txt on the rendered page.
+Record the takeaway, exception and usability observation in the matching brief. Repeat after substantive changes.
+Publishing and scheduled builds require the profile, both reviews and a matching revision.
+Keep those notes in docs, outside the article. Run npm run blog:check before release.
+Run npm run blog:publish -- my-article --approve to mark reviewed content published with today's UTC date.
+This only edits the local file. It does not commit, push or deploy.
+Only when Abrar explicitly requests scheduling, set status to scheduled with publishedAt on the desired UTC date instead.
+A build on or after that date is required. No automatic timer is installed.
+Run npm run cf:build before release. It regenerates public data and excludes drafts and review posts.
+Review the diff and push to main only when deployment is authorized.
+For corrections keep the original publication date and set updatedAt for meaningful revisions.
+
+5. After deployment check the article, service destination, /blog/feed.xml and /sitemap.xml.
+GA4 tracks blog_cta_click, blog_case_study_click and article_read_90 on heyabrar.com.
+The last event measures reaching 90% of the article body, not comprehension.
+Blog case study clicks use the blog-specific event instead of the generic one.
+
+Advanced blocks use the same tilde fences. Line one is always the heading.
+See content/blog/editorial-showcase.md for copyable examples. Its filename is reserved for preview.
+metrics: one value | label per line.
+chart: label | nonnegative number | explanation. Give units in the heading. Expand bars for detail.
+before-after, pros-cons, method: two rows, each heading | explanation.
+architecture: one sequential step | explanation per row. Steps expand independently.
+checklist: one task per line. Progress resets on reload.
+assessment: one criterion per line followed by two feedback lines for incomplete and complete.
+decision: question | yes outcome | no outcome. Use next to advance to the following question.
+resource: /downloads/filename.txt | download label. Files in public/downloads are public even for drafts.
+formula: expression on line two, worked example on line three.
+Use plain text in these blocks. Reserve vertical bars for field separators.

@@ -1,0 +1,9 @@
+AI release review | HeyAbrar
+Product:
+Reviewer:
+Date:
+1. Which real customer task must work?
+2. What baseline must the release beat?
+3. Which errors require human review?
+4. Who can disable the feature if it fails?
+Decision and evidence:

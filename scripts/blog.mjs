@@ -1,4 +1,4 @@
-import { readBriefs, checkBrief, competitiveReview } from "./briefs.mjs"
+import { readBriefs, checkBrief, competitiveReview, checkTranslationApproval } from "./briefs.mjs"
 import { editorial } from "./editorial.mjs"
 import fs from "node:fs"
 import assert from "node:assert/strict"
@@ -36,6 +36,10 @@ if (preview && process.argv.includes("--check")) {
 const dir = "content/blog/"
 const titles = new Set()
 const links = []
+function displayDate(date, language) {
+  if (language !== "de") return date
+  return new Intl.DateTimeFormat("de-DE", { dateStyle: "long", timeZone: "UTC" }).format(new Date(date))
+}
 const posts = []
 const slugify = (text) =>
   text
@@ -62,6 +66,8 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".md"))) {
     ["draft", "review", "scheduled", "published"].includes(p.status),
     "Invalid status " + file,
   )
+  if (only === p.slug || promote === p.slug || p.status === "scheduled")
+    checkTranslationApproval(p, briefs.get(p.slug), true)
   if (promote && p.slug === promote) {
     p.status = "published"
     p.publishedAt = new Date().toISOString().slice(0, 10)
@@ -142,22 +148,26 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".md"))) {
   posts.push({
     ...p,
     toc,
+    displayDate: displayDate(p.publishedAt, p.language),
+    displayUpdated: p.updatedAt && displayDate(p.updatedAt, p.language),
     minutes: Math.ceil(match[2].trim().split(/\s+/).length / 220),
-    html: md.renderer.render(tokens, md.options, {}),
+    html: md.renderer.render(tokens, md.options, { language: p.language }),
   })
 }
+const prefix = (p) => p.language === "de" ? "/de/blog" : "/blog"
 const paths = new Set([
   "/",
   "/blog",
   "/work",
   "/shopify-custom-app-development",
   ...WORK.map((w) => "/work/" + w.slug),
-  ...posts.flatMap((p) => ["/blog/" + p.slug, "/blog/topic/" + p.category]),
+  ...WORK.map((w) => "/de/work/" + w.slug),
+  ...posts.flatMap((p) => [prefix(p), prefix(p) + "/" + p.slug, prefix(p) + "/topic/" + p.category]),
 ])
 for (const [slug, href] of links) {
   if (only && slug !== only) continue
   const url = new URL(href, "https://heyabrar.com/blog/" + slug)
-  const target = posts.find((p) => "/blog/" + p.slug === url.pathname)
+  const target = posts.find((p) => prefix(p) + "/" + p.slug === url.pathname)
   if (url.hostname === "heyabrar.com" && target && url.hash)
     assert(
       target.toc.some(
@@ -172,6 +182,24 @@ for (const [slug, href] of links) {
     )
 }
 posts.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+const english = posts.filter(p => p.language !== "de")
+const germanPosts = posts.filter(p => p.language === "de")
+const blogPairs = {}
+function pair(en, de) {
+  assert(!blogPairs[en] && !blogPairs[de], "Duplicate translation for " + en)
+  blogPairs[en] = de
+  blogPairs[de] = en
+}
+if (germanPosts.length && english.length) pair("/blog", "/de/blog")
+for (const p of germanPosts) {
+  const original = english.find(q => q.slug === p.translationOf)
+  assert(original, "Missing English original for " + p.slug)
+  pair("/blog/" + original.slug, "/de/blog/" + p.slug)
+}
+for (const key of Object.keys(topics)) {
+  if ([english, germanPosts].every(list => list.some(p => p.category === key)))
+    pair("/blog/topic/" + key, "/de/blog/topic/" + key)
+}
 if (!process.argv.includes("--check"))
-  fs.writeFileSync("src/lib/posts.json", JSON.stringify({ preview, posts }))
+  fs.writeFileSync("src/lib/posts.json", JSON.stringify({ preview, posts: english, germanPosts, blogPairs }))
 console.log(posts.length, preview ? "preview articles" : "public articles")

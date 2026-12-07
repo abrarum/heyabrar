@@ -13,7 +13,8 @@ const formats = new Set([
   "formula",
   "decision",
 ])
-export function block(kind, value, esc, asset) {
+export function block(kind, value, esc, asset, language) {
+  const german = language === "de"
   if (!formats.has(kind)) return null
   const [heading, ...lines] = value
     .split("\n")
@@ -90,12 +91,12 @@ export function block(kind, value, esc, asset) {
             esc(q) +
             '</p><button type="button" data-choice="' +
             esc(yes) +
-            '">Yes</button> <button type="button" data-choice="' +
+            '">' + (german ? "Ja" : "Yes") + '</button> <button type="button" data-choice="' +
             esc(no) +
-            '">No</button></div>',
+            '">' + (german ? "Nein" : "No") + '</button></div>',
         )
         .join("") +
-        '<output aria-live="polite"></output><button type="button" data-reset>Start over</button>',
+        '<output aria-live="polite"></output><button type="button" data-reset>' + (german ? "Von vorn beginnen" : "Start over") + '</button>',
     )
   }
   if (kind === "chart") {

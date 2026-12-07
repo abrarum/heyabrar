@@ -1,0 +1,245 @@
+HEYABRAR / EDITORIAL GUIDE FOR AI WRITERS AND REVIEWERS
+
+Use this guide when planning, drafting or revising a HeyAbrar article.
+Read docs/blog-publishing.txt for commands, metadata, block syntax and release checks.
+For English articles, hand off the reviewed preview for Abrar’s approval before starting German localization.
+After that approval, complete docs/blog-localization.txt in the same task, including a separate German competitive review.
+Publication requires a separate explicit instruction.
+The worked examples in content/blog/editorial-showcase.md demonstrate rendering.
+Its illustrative numbers are not research data.
+
+THE JOB OF AN ARTICLE
+
+Help one reader make a decision they face at work.
+Abrar writes as an independent AI product architect and engineer. The reader determines the vocabulary, evidence and depth.
+Pick ONE primary reader. When a technical explanation interrupts their decision, move it to a clearly marked optional section or omit it.
+Keep the reasoning verifiable through sources and worked examples. Give the reader something useful before asking for a call.
+A personal style sample can inform rhythm and phrasing. The brief controls assumed knowledge, examples and structure.
+
+CHOOSE THE READER BEFORE RESEARCH
+
+Founder   Buying or funding a product. Assume no coding knowledge. Compare money, time, risk and options.
+Buyer     Selecting a vendor or method. Explain enough to compare proposals and request a useful demonstration.
+Operator  Running a process. Use familiar tasks, observable warning signs, the person responsible and what to do next.
+Technical Diagnosing or implementing a system. State prerequisites, show reproducible steps and explain how to check the result.
+
+Choose by the task at hand. A CTO comparing quotes can be a Buyer. A CTO tracing faulty search results can be Technical.
+Inspect at least one source aimed at the same reader and decision. Search in their words as well as by the target keyword.
+Use technical references to check facts. Avoid copying their structure into a buying guide.
+If no suitable example exists, record the gap and work from the buyer's question.
+
+OPENING AND EXAMPLES
+
+Give a useful answer within the first 100 words. State the situation, what to do first and what could change that advice.
+Put the decision before background, downloads, jargon or a sales pitch. Make the cover understandable before the introduction.
+For a founder, “Ask the developer to show what breaks and price a smaller fix before approving a rebuild” is a usable starting point.
+Show one familiar consequence, such as two bookings for the same appointment. Explain what that observation can and cannot prove.
+Separate an app built using AI tools from an app selling an AI feature. Only assume the reader has the latter when the brief says so.
+For a nontechnical reader, say what to ask an engineer to demonstrate. Keep identifiers, logs and implementation details optional.
+For a technical reader, preserve the exact inputs, outputs and failure conditions needed to repeat the test.
+For every resource, name who uses it, when, what they supply and what decision follows. Show one completed example where useful.
+A visual should explain one decision in its own words. Remove any block that merely repeats the text or needs a separate tutorial.
+
+START HERE / REUSABLE AI BRIEF
+
+Copy this prompt into an article task and fill in the topic and any supplied evidence.
+
+  Draft a HeyAbrar article about [topic] for [reader facing a specific decision].
+  Read docs/blog-editorial.txt, docs/blog-publishing.txt and the matching brief in docs/article-briefs/ first.
+  Complete the reader profile before drafting. Use its comprehension test to challenge the outline.
+  If an assignment conflicts with this reader’s needs, revise the assignment before drafting.
+  Check existing posts for overlap, src/lib/work.js for relevant experience and src/lib/topics.mjs for the destination.
+  Use [approved project notes, test results or other supplied evidence] where relevant.
+  Research the current question, open primary sources and identify one thing existing answers leave unresolved.
+  Choose the article format and only the editorial blocks that help the reader act.
+  Answer the question early, show the evidence, explain an exception and give a practical next step.
+  Save the requested article as a draft unless the task says otherwise.
+  Automatically run the competitive review below after the draft, apply the findings and finish the comprehension check before handoff.
+  Report the file, target reader, original contribution, sources, unresolved claims and validation result separately.
+
+Save the following six fields under READER PROFILE in the article brief. Use one line per field.
+For new articles blog:new creates the brief if one does not exist. Keep the /blog/slug line intact.
+
+  Mode: Founder, Buyer, Operator or Technical
+  Reader: role, trigger, concern and assumed knowledge
+  Question: the reader’s own words
+  Short answer: recommendation and exception
+  First action: something the reader can do before contacting Abrar
+  Comprehension test: one concrete question the finished article must enable them to answer
+
+Keep additional research in working notes.
+Keep planning notes, keyword lists and unresolved claims out of the published article.
+
+  Closest existing HeyAbrar article and why this deserves its own URL:
+  Missing detail in current search results:
+  Original contribution and evidence available:
+  Article format and useful blocks:
+  Category / service / caseStudy:
+  One useful next action:
+
+If another HeyAbrar page already answers the same question for the same buyer, propose an update.
+Use docs/organic-growth.html as an idea bank. Treat every proposed experiment as unperformed until evidence exists.
+
+WHAT TO BORROW FROM THE BLOGS WE REVIEWED
+
+These are observations from individual articles. Their presence does not prove a block increases rankings, AI citations or leads.
+Study how the author solves a reader's problem. Write original copy and create original visuals.
+
+1. Neil Patel / Help a reader scan, then act
+https://neilpatel.com/blog/ai-seo/
+https://neilpatel.com/blog/search-engine-trends/
+The AI SEO guide uses early takeaways, tool screenshots, FAQs, a consulting invitation and an author bio.
+The trends article explains its methodology and places charts beside the claims they support.
+Apply it by opening with a recommendation, illustrating the hard step and answering the objection that remains.
+For a Shopify integration guide, show what an operator sees when a warehouse rejects an order.
+A useful FAQ would ask whether retrying can send the same order twice.
+
+2. Ahrefs / Make a result auditable
+https://ahrefs.com/blog/ai-brand-visibility-correlations/
+The study puts findings up front, describes the data and explicitly distinguishes correlation from causation.
+For a benchmark, define the baseline, sample, selection method, test date, metric and limitations.
+Use method plus chart or before-after. State the result in a sentence as well.
+Tell readers what could explain the difference and where the result might fail to generalize.
+
+3. Backlinko / Give the reader a working resource
+https://backlinko.com/website-migration-checklist
+The migration guide offers a spreadsheet early and explains the most consequential checks in the article.
+For an AI launch guide, offer a blank release checklist and show one completed entry with an owner and pass criterion.
+Use checklist for an in-page task and resource for something a team can save or share.
+Open the download and test it before linking. Remove client details, hidden data and private URLs.
+
+4. Shopify / Let the reader substitute their own numbers
+https://www.shopify.com/blog/what-is-profit-margin
+The article pairs definitions and worked calculations with a calculator and practical follow-up questions.
+For an AI budget guide, show the units, billing period, example arithmetic and excluded costs.
+Use formula and calculator only when the calculation matches the supported tool.
+The current monthly-cost calculator multiplies requests by unit cost. It cannot estimate total project cost.
+Example with hypothetical inputs: 20,000 requests at $0.004 each cost $80 before retries, hosting or support.
+
+5. Zapier / Help readers choose under constraints
+https://zapier.com/blog/best-ai-chatbot/
+The guide explains selection criteria and gives readers an at-a-glance comparison before the detailed reviews.
+For a build-or-buy article, compare identical tasks, show who each option suits and identify a deal-breaker.
+Use a Markdown table for several options, pros-cons for one trade-off or decision for a short branching choice.
+Say which options were tested directly and which were assessed from documentation.
+
+6. Anthropic / Connect architecture to an operating decision
+https://www.anthropic.com/research/building-effective-agents
+The guide pairs workflow diagrams with examples, conditions for use and implementation references.
+Show the simplest design first. Explain what breaks, what the added component fixes and what it costs.
+Use architecture for sequential expandable steps. Use diagram for branches, parallel paths or feedback loops.
+Describe the failure path in prose so the diagram remains understandable without the image.
+
+7. Hamel Husain / Answer one precise engineering question
+https://hamel.dev/blog/posts/evals-faq/how-many-examples-do-i-need-for-an-eval.html
+The answer changes with the evaluation task. The article gives a direct answer, then distinguishes the cases.
+Start a narrow FAQ with the answer and follow with one exception and an example.
+Give a question its own article when it needs independent evidence or a detailed procedure.
+Keep short follow-ups in the parent article. Avoid repeating the introduction as an FAQ.
+
+8. Grow and Convert / Write from a sales conversation
+https://www.growandconvert.com/content-marketing/toro-tms-content-case-study/
+The agency describes interviewing specialists about customer workflows and tracking demos from content.
+Use the buyer's actual friction, the workaround, its consequences and the decision that led to a change.
+Ask Abrar for the missing engineering detail if the story depends on it.
+This is a vendor-reported campaign. Its conversion results are not a forecast for HeyAbrar.
+
+CHOOSE A FORMAT BY READER NEED
+
+Use these as starting points. Drop any section that adds no information.
+
+  Strategy guide     Recommendation, constraints, decision, exception, next test.
+  Technical tutorial Working result, prerequisites, diagram, steps, expected output, failure check.
+  Original research  Finding, method, chart, counterexample, limitations, reproducible inputs.
+  Comparison         Best fit by scenario, criteria, table, trade-offs, decision.
+  Cost breakdown     Range or formula, assumptions, worked scenario, sensitivity, exclusions.
+  Troubleshooting    Symptom, reproducible example, diagnostic steps, fix, verification.
+  Case study         Initial constraint, options rejected, decision, before-after, lesson.
+  Buying guide       Decision, alternatives, cost and risk, evidence to request, questions to send.
+  Expert opinion     Specific claim, experience supporting it, strongest objection, boundary.
+  Quick answer       Direct answer, example, exception, link to deeper material.
+
+EVIDENCE AND VOICE
+
+Use plain English, concrete verbs and descriptive headings. Explain specialist terms on first use.
+Write one sentence per physical line in long Markdown articles.
+Skip generic introductions, invented quotes, unsupported superlatives and arbitrary word-count targets.
+Use first-person project claims only when supported by Abrar's approved material.
+A recommendation can be framed as “I would test...” when the test has not been run.
+Never turn that into “I tested...” or invent product screenshots, client results, testimonials or benchmark data.
+When evidence is missing, use a clearly labeled hypothetical example, narrow the claim or flag it for review.
+Check current pricing, product capabilities and platform rules against their primary sources.
+Link to the specific source beside the claim. Include dates and versions when the answer can change.
+Preserve denominators, time windows and units. Distinguish percentage points from relative change.
+For tables and diagrams, include a plain-language conclusion and descriptive alt text or caption.
+Keep essential conclusions visible outside interactive controls.
+Use original or licensed assets. Redact private information before adding files to the repository.
+
+WORKED BRIEF / ENTERPRISE SEARCH
+
+Reader: A CTO whose assistant cites the right PDF but returns the wrong table value.
+Question: Should we replace our model or fix document retrieval?
+Opening: “First inspect the passage the model received. If the price arrived without its column heading, try preserving the table structure before paying for a larger model.”
+Original contribution: Make a fictional price table with two plan tiers. Show the same row with and without headers.
+Test: Hold the question and model constant. Compare retrieved passages and answers against the expected cell.
+Exception: If the correct row and headers already reach the model, inspect answer generation and citation selection.
+Evidence: The ADAC case reports benchmark retrieval precision rising from 61% to 84% across a two-million-document collection.
+That is a 23 percentage point increase in retrieval precision. It does not measure answer accuracy or isolate one change.
+Keep the fictional test separate from ADAC's results.
+Suggested blocks: diagram for the failure path and before-after for the documented benchmark, if the prose adds context.
+Useful FAQ: “How do I tell whether the error happened before the model saw the document?”
+Metadata: category rag, service rag, caseStudy adac-rag-semantic-search.
+Next action: Invite the reader to bring a redacted failed query and expected source to a search review.
+
+CONVERSION AND FINAL REVIEW
+
+Choose category for the subject and service for the next action. Check the current mapping in src/lib/topics.mjs.
+Choose the case study by the engineering problem it demonstrates. Check the actual claims in src/lib/work.js.
+Krafted AI fits product launches and Shopify apps. MintFit fits adoption and domain vocabulary.
+ADAC fits enterprise retrieval. The guest assistant fits message routing and escalation.
+If no case fits, flag that mismatch for review rather than implying unrelated client experience.
+The template already adds a case study, author bio, service CTA and related reading when available.
+Use contextual internal links where they answer a follow-up. Avoid duplicating those automatic sections.
+
+COMPETITIVE EDITORIAL REVIEW / AUTOMATIC AFTER EACH DRAFT OR REVISION
+
+The writing agent performs this step in the same task without waiting for a separate review request.
+First read the finished draft as the primary reader. Search for the reader's decision and open three relevant articles from different publishers.
+Prefer comparable audiences and current firsthand material. If direct matches are scarce, use adjacent guides and explain the limits.
+Check the actual pages, including tools, proof, omissions and offers. Treat search snippets as leads only.
+Record one line per competitor in the brief as a direct URL followed by a space and a specific observation.
+Answer all five questions with concrete examples in the corresponding fields.
+  Competitor advantage: What did a competitor explain or demonstrate better?
+  Reader advantage: What can our reader accomplish more easily here?
+  Firsthand evidence: Which verified project, observation or original test supports the advice? State limitations.
+  Unanswered questions: What still matters to this reader? What belongs in a separate article?
+  Offer fit: Does the offer solve the reader's immediate problem? Check the visible label and destination.
+Record Editorial decisions with changes made and at least one idea omitted and why. Keep one line per field.
+Apply useful changes, verify factual additions with primary sources and recheck the final draft against the findings.
+Respect review-only requests. Never invent experience, copy competing prose or infer traffic, ranking or conversion from a page.
+If sources cannot be verified, leave the review pending. Keep findings in the brief and keep the article in draft.
+After the rendered review below, run the recording and validation commands in docs/blog-publishing.txt.
+A new revision requires a fresh comparison. Reuse verified sources from this same task when still applicable.
+
+COMPREHENSION REVIEW / REQUIRED BEFORE RELEASE
+
+Read the rendered page without the brief. Spend 30 seconds on the cover, opening and headings. State the advice in the reader's words.
+Check that the opening answers the question, then read the rest and answer the brief's comprehension test using only the article.
+Try the first action. Check that the most important visual or download makes sense on mobile without extra explanation.
+If the reader needs unexplained knowledge, an engineer to translate the advice or a sales call to get value, revise and repeat.
+Write three specific observations in the brief after the review. Leave them blank while unresolved. Clear them after substantive changes.
+  Reader takeaway: answer the comprehension test and name the first action in plain language.
+  Decision exception: identify a specific situation that changes the advice.
+  Usability check: describe what you tried, what the visual or resource communicated and any correction made.
+Do not record a real reader test unless one happened. Software checks for a written review only. Editorial judgment remains essential.
+
+Before handing off, verify that the reader can answer these questions.
+  What should I do first, and when would I choose differently?
+  What did Abrar actually observe, what came from a source and what is illustrative?
+  Can I reproduce the calculation, inspect the evidence or use the resource?
+  What is the next step if I need help implementing this?
+
+Follow docs/blog-publishing.txt for preview and validation. Test controls, downloads and links on mobile.
+After publication, compare similar articles over equal time windows.
+Use article_read_90 as a scroll signal, blog_case_study_click as interest in proof and blog_cta_click as intent.
+Check actual qualified inquiries and bookings separately. A click alone is not a lead.

@@ -1,0 +1,208 @@
+import { reviewRevision } from "../scripts/briefs.mjs"
+import test from "node:test"
+import assert from "node:assert/strict"
+import fs from "node:fs"
+import os from "node:os"
+import path from "node:path"
+import { spawnSync } from "node:child_process"
+
+test("publication gates, duplicate titles, and broken internal links", (t) => {
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "hey-blog-"))
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }))
+  fs.mkdirSync(path.join(cwd, "src/lib"), { recursive: true })
+  fs.mkdirSync(path.join(cwd, "content/blog"), { recursive: true })
+  fs.writeFileSync(path.join(cwd, "content/blog/example.md"), "status: draft")
+  fs.symlinkSync(path.resolve("public"), path.join(cwd, "public"))
+  const run = () =>
+    spawnSync(process.execPath, [path.resolve("scripts/blog.mjs")], {
+      cwd,
+      encoding: "utf8",
+    })
+  const sample = fs.readFileSync("content/blog/first-draft.md", "utf8")
+  fs.mkdirSync(path.join(cwd, "docs/article-briefs"), { recursive: true })
+  const write = (slug, status, date, title = slug, extra = "") => {
+    fs.writeFileSync(
+      path.join(cwd, "content/blog/" + slug + ".md"),
+      sample
+        .replace(/^slug:.*/m, "slug: " + slug)
+        .replace(/^title:.*/m, "title: " + title)
+        .replace(/^status:.*/m, "status: " + status)
+        .replace(/^publishedAt:.*/m, "publishedAt: " + date) + extra,
+    )
+    const source = fs.readFileSync(path.join(cwd, "content/blog", slug + ".md"), "utf8")
+    fs.writeFileSync(path.join(cwd, "docs/article-briefs", slug + ".txt"), reviewed(slug) + reviewRevision(source))
+  }
+  write("example", "published", "2020-01-01")
+  write("later", "scheduled", "2099-01-01")
+  write("waiting", "review", "2020-01-01")
+  write("draft", "draft", "2020-01-01")
+  write("due", "scheduled", "2021-01-01")
+  const result = run()
+  assert.equal(result.status, 0, result.stderr)
+  assert.deepEqual(
+    JSON.parse(fs.readFileSync(path.join(cwd, "src/lib/posts.json"))).posts.map(
+      (p) => p.slug,
+    ),
+    ["due", "example"],
+  )
+  const translated = "Beispiel\nlanguage: de\ntranslationOf: example"
+  const output = () => JSON.parse(fs.readFileSync(path.join(cwd, "src/lib/posts.json")))
+  write("beispiel", "draft", "2020-01-01", translated)
+  assert.equal(run().status, 0)
+  assert.deepEqual(output().germanPosts, [])
+  assert.deepEqual(output().blogPairs, {})
+  write("beispiel", "published", "2020-01-01", translated)
+  const bilingual = run()
+  assert.equal(bilingual.status, 0, bilingual.stderr)
+  const { posts, germanPosts, blogPairs } = output()
+  assert.deepEqual(posts.map(p => p.slug), ["due", "example"])
+  assert.deepEqual(germanPosts.map(p => p.slug), ["beispiel"])
+  assert.equal(germanPosts[0].displayDate, "1. Januar 2020")
+  assert.equal(posts[0].displayDate, "2021-01-01")
+  assert.equal(blogPairs["/blog/example"], "/de/blog/beispiel")
+  assert.equal(blogPairs["/de/blog/beispiel"], "/blog/example")
+  assert.equal(blogPairs["/blog/due"], undefined)
+  write("duplicate", "published", "2020-01-01", "example")
+  assert.notEqual(run().status, 0)
+  write(
+    "duplicate",
+    "published",
+    "2020-01-01",
+    "unique",
+    "\n[Missing](/blog/later)",
+  )
+  assert.match(run().stderr, /Broken link/)
+  write("duplicate", "published", "2025-02-30", "unique")
+  assert.match(run().stderr, /Invalid date/)
+  write(
+    "duplicate",
+    "published",
+    "2020-01-01",
+    "unique",
+    "\n[Missing](#missing)",
+  )
+  assert.match(run().stderr, /Broken anchor/)
+  write("duplicate", "published", "2020-01-01", "unique\ntags: 7")
+  assert.match(run().stderr, /Invalid tags/)
+})
+
+function reviewed(slug) {
+  return `/blog/${slug}
+Mode: Founder
+Reader: Founder comparing quotes
+Question: Can I keep my app?
+Short answer: Compare the repair cost first.
+First action: Ask for a demo.
+Comprehension test: What evidence would justify replacing the app?
+Reader takeaway: Ask to see the failure before paying for a rebuild.
+Decision exception: Replacing it may cost less when every feature needs changes.
+Usability check: The comparison shows which quote includes migration.
+Competitor 1: https://one.example/guide Explains repairs
+Competitor 2: https://two.example/guide Covers price
+Competitor 3: https://three.example/guide Compares risks
+Competitor advantage: Compares more cases
+Reader advantage: Test a quote directly
+Firsthand evidence: A verified migration
+Unanswered questions: Pricing varies
+Offer fit: Review a quote
+Editorial decisions: Added an example
+Reviewed revision: `
+}
+
+test("a planned brief survives drafting and incomplete reviews block release", (t) => {
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "hey-review-"))
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }))
+  for (const dir of ["public", "scripts"]) fs.symlinkSync(path.resolve(dir), path.join(cwd, dir))
+  fs.mkdirSync(path.join(cwd, "content/blog"), { recursive: true })
+  const run = (script, ...args) =>
+    spawnSync(process.execPath, ["scripts/" + script + ".mjs", ...args], { cwd, encoding: "utf8" })
+  const slug = "first-draft"
+  const file = path.join(cwd, "content/blog", slug + ".md")
+  const brief = path.join(cwd, "docs/article-briefs", slug + ".txt")
+  const planned = path.join(cwd, "docs/article-briefs/01-first-draft.txt")
+  assert.equal(run("article", "new", slug).status, 0)
+  assert.match(fs.readFileSync(brief, "utf8"), /Comprehension test:/)
+  assert.match(run("blog", "--preview", "--check").stderr, /needs Mode/)
+  fs.renameSync(brief, planned)
+  fs.unlinkSync(file)
+  const pending = reviewed(slug).replace(/^Usability check:.*/m, "Usability check:")
+  fs.writeFileSync(planned, pending)
+  assert.equal(run("article", "new", slug).status, 0)
+  assert.equal(fs.existsSync(brief), false)
+  assert.equal(fs.readFileSync(planned, "utf8"), pending)
+  const sample = fs.readFileSync("content/blog/first-draft.md", "utf8")
+  fs.writeFileSync(file, sample.replace("status: draft", "status: publish"))
+  assert.match(run("blog", "--check").stderr, /Invalid status/)
+  fs.writeFileSync(file, sample.replace("status: draft", "status: scheduled"))
+  assert.match(run("blog", "--check").stderr, /needs Usability check/)
+  const review = sample.replace("status: draft", "status: review")
+  fs.writeFileSync(file, review)
+  const publish = () => run("article", "publish", slug, "--approve")
+  assert.match(publish().stderr, /needs Usability check/)
+  assert.equal(fs.readFileSync(file, "utf8"), review)
+  const record = () => run("article", "review", slug)
+  fs.writeFileSync(planned, reviewed(slug).replace("three.example", "one.example"))
+  assert.match(record().stderr, /different publishers/)
+  fs.writeFileSync(planned, reviewed(slug).replace("Added an example", "pending"))
+  assert.match(record().stderr, /needs Editorial decisions/)
+  fs.writeFileSync(planned, reviewed(slug))
+  assert.match(publish().stderr, /missing or stale/)
+  assert.equal(record().status, 0)
+  fs.writeFileSync(file, review + "\nA new claim.")
+  assert.match(run("article", "check", slug).stderr, /missing or stale/)
+  assert.match(publish().stderr, /missing or stale/)
+  assert.equal(record().status, 0)
+  const result = publish()
+  assert.equal(result.status, 0, result.stderr)
+  assert.match(fs.readFileSync(file, "utf8"), /status: published/)
+})
+
+test("German work requires approval for the reviewed English revision and never releases either edition", t => {
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "hey-translation-"))
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }))
+  for (const dir of ["public", "scripts"]) fs.symlinkSync(path.resolve(dir), path.join(cwd, dir))
+  const run = (...args) => spawnSync(process.execPath, ["scripts/article.mjs", ...args], { cwd, encoding: "utf8" })
+  const ok = (...args) => {
+    const result = run(...args)
+    assert.equal(result.status, 0, result.stderr)
+  }
+  const en = "first-draft", de = "erster-entwurf"
+  const file = key => path.join(cwd, "content/blog", key + ".md")
+  const brief = key => path.join(cwd, "docs/article-briefs", key + ".txt")
+  fs.mkdirSync(path.dirname(file(en)), { recursive: true })
+  fs.mkdirSync(path.dirname(brief(en)), { recursive: true })
+  const sample = fs.readFileSync("content/blog/first-draft.md", "utf8")
+  const english = sample.replace("status: draft", "status: review")
+  fs.writeFileSync(file(en), sample)
+  fs.writeFileSync(brief(en), reviewed(en))
+  const approve = ["approve-translation", en, de, "--approve-translation"]
+  assert.match(run(...approve).stderr, /reviewed English/)
+  fs.writeFileSync(file(en), english)
+  assert.match(run(...approve).stderr, /missing or stale/)
+  ok("review", en)
+  assert.match(run("approve-translation", en, de, "--approve").stderr, /explicit --approve-translation/)
+  assert.equal(fs.existsSync(brief(de)), false)
+  ok(...approve)
+  assert.equal(fs.existsSync(file(de)), false)
+  const source = fs.readFileSync(brief(de), "utf8").match(/^German translation source:.*$/m)[0]
+  const german = english.replace(/^title:.*/m, "title: Ein Beispiel").replace("slug: " + en,
+    "slug: " + de + "\nlanguage: de\ntranslationOf: " + en)
+  fs.writeFileSync(file(de), german)
+  fs.writeFileSync(brief(de), reviewed(de) + "\n" + source + "\n")
+  ok("review", de)
+  ok("check", de)
+  assert.match(run("publish", de, "--approve-translation").stderr, /explicit --approve/)
+  assert.equal(fs.readFileSync(file(en), "utf8"), english)
+  fs.writeFileSync(file(en), english + "\nUpdated example.")
+  assert.match(run("review", de).stderr, /stale English approval/)
+  assert.match(run("publish", de, "--approve").stderr, /stale English approval/)
+  ok("review", en)
+  ok(...approve)
+  assert.match(run("check", de).stderr, /Repeat the German review/)
+  ok("review", de)
+  ok("check", de)
+  assert.equal(fs.readFileSync(file(de), "utf8"), german)
+  assert.match(run("publish", de, "--approve").stderr, /Missing English original/)
+  ok("publish", en, "--approve")
+  ok("publish", de, "--approve")
+})

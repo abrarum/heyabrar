@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Was muss sich ändern?</title>
+  <desc id="desc">Behalten Sie, was sicher funktioniert. Prüfen Sie bei größeren Problemen, ob sich eine Neuentwicklung lohnt.</desc>
+  <rect width="1200" height="675" fill="#f2e9dc"/>
+  <g fill="#37192b">
+    <text x="66" y="110" font-family="Georgia, serif" font-size="76">Was muss sich ändern?</text>
+    <path d="M68 164H1132M68 314H1132M68 464H1132" stroke="#cdbbad" stroke-width="3"/>
+    <g stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="125" cy="239" r="43" stroke="#226451"/>
+      <path d="m104 240 15 15 28-33" stroke="#226451"/>
+      <path d="M115 347H84v84h84v-31M132 346h36v36h-36z" stroke="#985320"/>
+      <path d="M84 497h33v33H84zM134 497h33v33h-33zM84 547h33v33H84zM134 547h33v33h-33z" stroke="#76234b"/>
+    </g>
+    <g font-family="Arial, sans-serif" font-size="42">
+      <g font-weight="bold"><text x="213" y="256">Behalten</text><text x="213" y="406">Reparieren</text><text x="213" y="556">Neu planen</text></g>
+      <text x="490" y="256">Die App läuft zuverlässig.</text>
+      <text x="490" y="406">Ein Teil macht Probleme.</text>
+      <text x="490" y="556">Fast alles muss sich ändern.</text>
+    </g>
+  </g>
+</svg>

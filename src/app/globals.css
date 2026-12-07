@@ -1116,3 +1116,12 @@ textarea:focus-visible {
     height: 88px;
   }
 }
+
+/* German compounds must fit the same project grids as English labels. */
+:lang(de).portfolio-page, html[lang="de"] main {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+html[lang="de"] .portfolio-page :is(section, article, dl, div) {
+  min-width: 0;
+}

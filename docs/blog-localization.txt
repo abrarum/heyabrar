@@ -1,0 +1,62 @@
+HEYABRAR / GERMAN EDITION
+
+APPROVAL
+
+Start only after Abrar approves the reviewed English version in chat.
+A clear yes to the English handoff question is sufficient.
+If the article changed since the preview, repeat the English review and present the changed version first.
+If the answer requests changes, make and review them in English before asking again.
+For several articles, apply approval only to the named or clearly identified set.
+
+After approval, choose a concise German search phrase and a stable lowercase ASCII slug.
+For an existing edition, reuse the slug linked by translationOf.
+Run npm run blog:approve-translation -- english-slug german-slug --approve-translation
+This validates the reviewed English source and records its revision in the German brief.
+It creates a missing brief and preserves existing article text.
+The command records the decision. The writing agent performs the remaining steps immediately in this same task.
+If interrupted, resume from the recorded approval only if the current English revision still matches.
+Do not ask again for the same approved revision.
+
+LOCALIZE
+
+Read docs/blog-editorial.txt and the English article and brief.
+Complete the German reader profile in docs/article-briefs and preserve its /blog/german-slug identifier.
+The public URL is /de/blog/german-slug.
+Write content/blog/german-slug.md with language: de, translationOf: english-slug and its own slug, title, description, tags, coverAlt and ctaLabel.
+Start unpublished work as draft. Keep category, service, author and caseStudy identifiers valid.
+Keep existing publication dates and live files intact when preparing revisions to a published edition.
+Stage those revisions outside the live content directory until explicitly approved for release.
+
+Write for German-speaking buyers using natural German and Sie.
+Preserve the reader's decision, evidence, limitations, named products and firsthand facts.
+Use German keywords from actual search results without forcing literal translations.
+Use euros for fictional examples and German notation such as 4.500,50 €.
+Check totals, budget differences and whether comparable prices include VAT.
+Keep sourced prices in their original currency, with units and context. Never silently relabel real prices.
+Keep ISO dates in metadata and verify localized dates in the rendered page.
+Translate all visible text in graphics, alt text, tables, interactive controls, FAQs, downloads and calls to action.
+Use separate asset paths for localized files and check that the English originals still work.
+Link German case studies and contact destinations where available. Preserve authoritative sources.
+
+REVIEW AND HANDOFF
+
+Search in German and open three relevant competing pages from different publishers.
+Complete the full competitive review in the German brief, including local search intent and decisions about changes or omissions.
+Apply worthwhile improvements and repeat the rendered comprehension review in German.
+Compare both editions for missing evidence, incorrect claims, leftover English, wrong units and broken links.
+Preview the blog, topic and article on mobile and desktop. Exercise every interactive block and download.
+Check German search, language links in both directions, self-canonicals, hreflang, draft noindex and localized CTAs.
+Record actual findings in the German brief, including the currency and mobile checks.
+If research or verification is blocked, report the specific gap and leave the draft pending.
+
+Set the finished draft to review and run the following commands.
+npm run blog:review -- german-slug
+npm run blog:validate -- german-slug
+npm run blog:validate -- english-slug
+npm run blog:check
+
+Give Abrar both preview URLs, the reviewed differences and any unresolved issues.
+Stop before publication. A translation approval never authorizes release.
+Follow docs/blog-publishing.txt only after explicit instructions to publish specific editions.
+When both are authorized, publish English first so the German edition has a public original.
+Check both feeds, the sitemap and language links after an authorized deployment.

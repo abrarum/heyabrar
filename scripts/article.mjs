@@ -1,4 +1,4 @@
-import { createBrief, readBriefs, competitiveReview } from "./briefs.mjs"
+import { createBrief, readBriefs, competitiveReview, recordTranslationApproval, checkTranslationApproval } from "./briefs.mjs"
 import fs from "node:fs"
 import assert from "node:assert/strict"
 import { parse } from "yaml"
@@ -38,7 +38,7 @@ Describe the evidence.
     { flag: "wx" },
   )
 } else {
-  assert(["check", "review", "publish"].includes(action))
+  assert(["check", "review", "publish", "approve-translation"].includes(action))
   const original = fs.readFileSync(file, "utf8")
   const meta = parse(original.split(/^---\s*$/m)[1])
   assert(meta.slug === slug)
@@ -46,7 +46,27 @@ Describe the evidence.
     execFileSync(process.execPath, ["scripts/blog.mjs", "--check", ...args], {
       stdio: "inherit",
     })
-  if (action === "review") competitiveReview(readBriefs().get(slug), slug, original, true)
+  const brief = readBriefs().get(slug)
+  checkTranslationApproval(meta, brief)
+  if (action === "approve-translation") {
+    const target = process.argv[4]
+    assert(process.argv.includes("--approve-translation"), "Requires explicit --approve-translation")
+    assert(typeof target === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(target)
+      && ![slug, "topic", "feed", "page"].includes(target), "Supply a distinct German slug")
+    assert((!meta.language || meta.language === "en") && !meta.translationOf
+      && ["review", "published"].includes(meta.status), "Requires a reviewed English article")
+    check("--preview", "--only", slug)
+    for (const name of fs.readdirSync("content/blog").filter(n => n.endsWith(".md"))) {
+      const post = parse(fs.readFileSync("content/blog/" + name, "utf8").split(/^---\s*$/m)[1])
+      if (post.slug === target)
+        assert(post.language === "de" && post.translationOf === slug, "German slug already in use")
+      if (post.language === "de" && post.translationOf === slug)
+        assert(post.slug === target, "Reuse existing German slug " + post.slug)
+    }
+    recordTranslationApproval(slug, original, target)
+    console.log("Continue now with docs/blog-localization.txt for " + target + ". Publication remains manual.")
+  }
+  else if (action === "review") competitiveReview(brief, slug, original, true)
   else if (action === "check") check("--preview", "--only", slug)
   else {
     assert(

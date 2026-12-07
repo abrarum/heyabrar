@@ -3,5 +3,5 @@ import nextVitals from "eslint-config-next/core-web-vitals"
 
 export default defineConfig([
   ...nextVitals,
-  globalIgnores([".next/**", ".open-next/**", ".wrangler/**", "node_modules/**"]),
+  globalIgnores(["src/generated-de/**", ".next/**", ".open-next/**", ".wrangler/**", "node_modules/**"]),
 ])

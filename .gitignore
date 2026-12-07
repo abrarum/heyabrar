@@ -8,3 +8,5 @@ node_modules/
 npm-debug.log*
 worker-configuration.d.ts
 /src/lib/posts.json
+
+/src/generated-de/

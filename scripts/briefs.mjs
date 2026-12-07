@@ -86,9 +86,49 @@ export function competitiveReview(brief, slug, source, record = false) {
   const marker = /^Reviewed revision:.*$/m
   assert(marker.test(brief.body), "Missing Reviewed revision field in " + brief.path)
   if (record) {
-    fs.writeFileSync(brief.path, brief.body.replace(marker, "Reviewed revision: " + revision))
+    let body = brief.body.replace(marker, "Reviewed revision: " + revision)
+    const approved = body.match(approvalLine)?.[0]
+    if (approved) {
+      const reviewed = approved.replace("German translation source:", "Reviewed English source:")
+      body = /^Reviewed English source:.*$/m.test(body)
+        ? body.replace(/^Reviewed English source:.*$/m, reviewed)
+        : body.trimEnd() + "\n" + reviewed + "\n"
+    }
+    fs.writeFileSync(brief.path, body)
   } else {
     assert(brief.body.match(marker)[0].trim() === "Reviewed revision: " + revision,
       slug + ": competitive review missing or stale. Revisit both reviews, then run npm run blog:review -- " + slug)
   }
+}
+
+const approvalLine = /^German translation source:.*$/m
+function translationSource(slug, source) {
+  return "German translation source: " + slug + " " + reviewRevision(source)
+}
+
+export function recordTranslationApproval(slug, source, target) {
+  createBrief(target)
+  const brief = readBriefs().get(target)
+  const line = translationSource(slug, source)
+  const previous = brief.body.match(approvalLine)?.[0]
+  if (previous === line) return
+  assert(!previous || previous.startsWith("German translation source: " + slug + " "),
+    "German brief already belongs to another English article")
+  const body = previous
+    ? brief.body.replace(approvalLine, line)
+    : brief.body.trimEnd() + "\n\n" + line + "\n"
+  fs.writeFileSync(brief.path, body)
+}
+
+export function checkTranslationApproval(meta, brief, requireReview = false) {
+  if (meta.language !== "de") return
+  const slug = meta.translationOf
+  assert(typeof slug === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug), "Invalid translationOf")
+  const source = fs.readFileSync("content/blog/" + slug + ".md", "utf8")
+  const expected = translationSource(slug, source)
+  assert(brief?.body.match(approvalLine)?.[0] === expected,
+    meta.slug + ": missing or stale English approval. Review the English version and obtain translation approval first.")
+  if (requireReview)
+    assert(brief.body.match(/^Reviewed English source:.*$/m)?.[0] === expected.replace("German translation source:", "Reviewed English source:"),
+      "Repeat the German review for the newly approved English revision")
 }

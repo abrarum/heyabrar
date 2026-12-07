@@ -303,6 +303,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             }}
           />
           {[
+            { label: "Deutsch", href: "/de" },
             { label: "Blog", href: "/blog" },
             { label: "About", href: "#about" },
             { label: "References", href: "#reviews" },

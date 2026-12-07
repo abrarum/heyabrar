@@ -12,13 +12,14 @@
     "lint": "eslint .",
     "test:contact": "node --conditions=react-server --test tests/contact-email.test.mjs tests/contact-form-wiring.test.mjs",
     "test:shopify": "node scripts/verify-shopify-page.mjs",
-    "prebuild": "node scripts/blog.mjs",
-    "predev": "node scripts/blog.mjs",
+    "prebuild": "node scripts/blog.mjs && node scripts/german.mjs",
+    "predev": "node scripts/blog.mjs && node scripts/german.mjs",
     "blog:check": "node scripts/blog.mjs --check --preview",
-    "blog:preview": "node scripts/blog.mjs --preview && next dev -H 127.0.0.1 -p 3220",
+    "blog:preview": "node scripts/blog.mjs --preview && node scripts/german.mjs && next dev -H 127.0.0.1 -p 3220",
     "blog:new": "node scripts/article.mjs new",
     "blog:review": "node scripts/article.mjs review",
     "blog:validate": "node scripts/article.mjs check",
+    "blog:approve-translation": "node scripts/article.mjs approve-translation",
     "blog:publish": "node scripts/article.mjs publish"
   },
   "dependencies": {
@@ -35,6 +36,7 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
+    "@babel/parser": "^7.29.7",
     "@opennextjs/cloudflare": "^1.20.2",
     "eslint": "^9.39.1",
     "eslint-config-next": "^16.2.11",
