@@ -6,6 +6,7 @@ import Link from "next/link"
 import { TESTIMONIALS } from "@/lib/testimonials"
 import { SERVICES } from "@/lib/services"
 import PlatformMenu from "@/components/PlatformMenu"
+import LanguageSwitch from "@/components/LanguageSwitch"
 import {
   CONTACT_FORM_TYPES,
   submitContactForm,
@@ -281,9 +282,12 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
           transition: "background 0.4s, border-bottom 0.4s",
         }}
       >
-        <Link href="/" aria-label="HeyAbrar home" style={{ display: "flex", alignItems: "center", textDecoration: "none" }}>
-          <span style={{ fontFamily: SERIF, fontSize: 24, fontWeight: 400, color: B.ink, letterSpacing: "-0.035em", lineHeight: 1 }}>HeyAbrar</span>
-        </Link>
+        <div className="home-brand-row">
+          <Link href="/" aria-label="HeyAbrar home" style={{ display: "flex", alignItems: "center", textDecoration: "none" }}>
+            <span style={{ fontFamily: SERIF, fontSize: 24, fontWeight: 400, color: B.ink, letterSpacing: "-0.035em", lineHeight: 1 }}>HeyAbrar</span>
+          </Link>
+          <LanguageSwitch />
+        </div>
         <div style={{ display: "flex", gap: isTablet ? 10 : "clamp(14px,1.8vw,26px)", alignItems: "center", flexWrap: "wrap", width: isTablet ? "100%" : "auto" }}>
           {[
             { label: "Selected Work", href: "#case-studies" },
@@ -303,11 +307,9 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             }}
           />
           {[
-            { label: "Deutsch", href: "/de" },
             { label: "Blog", href: "/blog" },
             { label: "About", href: "#about" },
             { label: "References", href: "#reviews" },
-            { label: "Contact",      href: "#contact" },
           ].map(({ label, href }) => (
             <a key={label} href={href} onClick={href.startsWith("#") ? (e) => handleSectionNav(e, href) : undefined} style={{ fontSize: isMobile ? 11 : 12, letterSpacing: "0.08em", textTransform: "uppercase", color: B.muted, textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
               {label}
@@ -333,8 +335,8 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         style={{
           position: "relative",
           padding: isTablet
-            ? `${isMobile ? 168 : 156}px ${isMobile ? "5vw" : "6vw"} ${isMobile ? 72 : 92}px`
-            : "clamp(110px,16vh,160px) 8vw clamp(72px,10vw,110px)",
+            ? `${isMobile ? 190 : 166}px ${isMobile ? "5vw" : "6vw"} ${isMobile ? 72 : 92}px`
+            : "clamp(134px,16vh,160px) 8vw clamp(72px,10vw,110px)",
           overflow: "hidden",
         }}
       >
@@ -1184,7 +1186,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
       </section>
 
       {/* FOOTER */}
-      <footer style={{ padding: "26px 8vw", background: B.primaryDark, display: "flex", alignItems: isTablet ? "flex-start" : "center", justifyContent: "space-between", flexWrap: "wrap", flexDirection: isTablet ? "column" : "row", gap: 14 }}>
+      <footer style={{ padding: "26px 8vw", background: B.primaryDark, color: B.white, display: "flex", alignItems: isTablet ? "flex-start" : "center", justifyContent: "space-between", flexWrap: "wrap", flexDirection: isTablet ? "column" : "row", gap: 14 }}>
         <div style={{ display: "flex", alignItems: isMobile ? "flex-start" : "center", gap: 24, flexWrap: "wrap", flexDirection: isMobile ? "column" : "row" }}>
           <Link href="/" style={{ color: B.white, fontFamily: SERIF, fontSize: 21, letterSpacing: "-0.03em", textDecoration: "none" }}>HeyAbrar</Link>
           <span style={{ fontSize: 12, color: "rgba(255,255,255,0.32)", letterSpacing: "0.04em" }}>© 2026</span>
@@ -1219,6 +1221,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             </Link>
           ))}
         </div>
+        <LanguageSwitch footer />
       </footer>
     </div>
   )

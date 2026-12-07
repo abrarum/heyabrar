@@ -1,0 +1,85 @@
+HEYABRAR / 12 / Batch 4
+How to test AI invoice extraction before automating approvals
+/blog/invoice-extraction-evaluation
+Category and service: ai-automation
+Case study: /work/adac-rag-semantic-search
+Commercial destination: /#contact (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Operations lead evaluating document automation vendors. Decide which fields still require review.
+Primary query: invoice extraction accuracy benchmark
+Secondary language: OCR vs AI extraction, invoice field validation
+Original experiment. Benchmark vendors publish aggregate scores. Show where totals, dates and line items fail separately and how abstentions affect review load.
+
+EVIDENCE
+J791 explicitly requested structured extraction rather than Q&A. J533 needed complex table parsing. Invoices are a proposed test domain, not a claim about either client.
+17 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+READER PROFILE
+Mode: Buyer
+Reader: Finance operations lead comparing invoice tools. Understands payment errors and can ask vendors to demonstrate results.
+Question: Can we trust the extracted figures enough to skip manual review?
+Short answer: Check costly fields separately before removing review. A correct total can hide wrong line items, and uncertain cases need a person.
+First action: Ask each vendor to show missed fields and cases requiring manual review on the same sample.
+Comprehension test: Can the buyer explain which error would stop approval even with a high overall score?
+
+WORKING OUTLINE
+1. Show a correct total with a wrong line item
+2. Decide which errors could change a payment
+3. Compare vendors on the same invoices
+4. Count misses and cases sent to people
+5. Define what still needs approval
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Give the buyer a field-by-field scorecard. Prespecify 30 synthetic invoices across three layouts, reserving one unseen layout. Publish inputs, expected values, versions, costs and failures with completed results. Otherwise publish a protocol or hold. Keep scoring details in a methods section.
+Check OCR and model docs, record versions and repeat a sample. Do not extrapolate beyond synthetic data. Rerun before updating results.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+Can a correct total hide wrong line items?
+How should blank fields be scored?
+
+Proof and next action
+ADAC is adjacent evidence on preserving table structure only. Make no invoice project claim. Invite a document workflow assessment.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/rag-wrong-answers-pdf
+/blog/n8n-vs-custom-code
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+AI Document Extraction Accuracy Benchmarks | Dynamite Docs
+https://origin.dynamitedocs.com/document-extraction-accuracy-benchmarks
+
+AI Extraction vs. OCR: 1,497-Document Benchmark | RCTK
+https://rctk.com/case-studies/ocr-benchmark
+
+GitHub - Marpfirst/document-extractor: Invoice PDF to validated JSON: rules + LLM cascade, grounding checks, review queue, evaluation harness · GitHub
+https://github.com/Marpfirst/document-extractor
+
+Invoice extraction accuracy benchmark | InvoiceParser Pro
+https://invoiceparserpro.com/accuracy
+
+AI invoice extraction accuracy - what is published, what is not
+https://kindraai.dev/research/ai-invoice-extraction-accuracy
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1:
+Competitor 2:
+Competitor 3:
+Competitor advantage:
+Reader advantage:
+Firsthand evidence:
+Unanswered questions:
+Offer fit:
+Editorial decisions:
+Reviewed revision:
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway:
+Decision exception:
+Usability check:
+Zero-context reader:
+Knowledge sequencing:
+Illustration comprehension:

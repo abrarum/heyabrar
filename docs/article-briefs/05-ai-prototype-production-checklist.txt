@@ -1,0 +1,89 @@
+HEYABRAR / 05 / Batch 2
+Is your AI prototype ready for its first paying customers?
+/blog/ai-prototype-production-checklist
+Category and service: ai-product-development
+Case study: /work/mintfit-ai-coaching
+Commercial destination: /#contact (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Product lead running a pilot next month. Decide whether to release, limit access or delay.
+Primary query: AI prototype to production checklist
+Secondary language: production readiness AI SaaS, launch AI MVP
+Launch guide. Existing lists compete on breadth. Show what counts as a pass and who owns rollback. Leave vendor selection to brief 01.
+
+EVIDENCE
+J156 sought a stable coaching pilot under a tight deadline. J569 needed deployment of an existing AI starter app.
+80 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+Additional buyer or community context
+Anyone running a SaaS built with Lovable? What does life look like after launch?
+https://www.reddit.com/r/lovable/comments/1xqyjmq/anyone_running_a_saas_built_with_lovable_what/
+
+READER PROFILE
+Mode: Operator
+Reader: Product lead preparing a paid pilot. Can coordinate a customer trial and delegate technical tests.
+Question: Can we invite paying customers next month, or should we limit the pilot?
+Short answer: Release only the tasks customers can complete safely. Limit access when manual recovery works and delay affected tasks when money or private data is at risk.
+First action: Run one interrupted customer task with the team and agree who can pause access.
+Comprehension test: Can the lead distinguish an inconvenience that support can handle from a reason to delay?
+
+WORKING OUTLINE
+1. Compare launch, limited pilot and delay
+2. Walk through a customer losing progress
+3. Ask the team to demonstrate safe recovery
+4. Identify who can stop the pilot
+5. Record the launch decision
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Give the pilot owner a launch checklist with named owners and blockers. Have an engineer repeat a failed test job and record outputs and charges, including failures. Keep logs as supporting evidence. A score cannot certify readiness.
+Check payment provider retry guidance and model failure handling. Archive the run log and record exceptions. Revisit after major stack changes.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+Which defects block launch?
+Can we pilot with manual review?
+
+Proof and next action
+MintFit shows the importance of coach review and familiar vocabulary. Invite a pilot readiness discussion.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/ai-mvp-audit
+/blog/ai-saas-mvp-cost
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+AI Production Readiness Checklist | Cleland & Co.
+https://clelandco.com/blog/ai-prototype-to-production-checklist/
+
+From prototype to production: an AI feature launch checklist
+https://www.xpersona.co/blog/production-ai-launch-checklist
+
+AI Prototype to Production Guide | Etheon | etheon
+https://www.etheon.com/index/from-ai-prototype-to-production-the-enterprise-implementation-guide
+
+AI Prototype to Production: Launch Checklist | Prograsec
+https://prograsec.com/insights/ai-prototype-to-production
+
+From AI Prototype to Production | Galust
+https://galust.ai/guides/ai-prototype-to-production
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1:
+Competitor 2:
+Competitor 3:
+Competitor advantage:
+Reader advantage:
+Firsthand evidence:
+Unanswered questions:
+Offer fit:
+Editorial decisions:
+Reviewed revision:
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway:
+Decision exception:
+Usability check:
+Zero-context reader:
+Knowledge sequencing:
+Illustration comprehension:

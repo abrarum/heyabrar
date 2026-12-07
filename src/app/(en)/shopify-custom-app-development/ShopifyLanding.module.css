@@ -199,6 +199,7 @@
 
 .footer { align-items: center; background: var(--deep-wine); border-top: 1px solid rgba(255,255,255,.12); color: white; display: flex; gap: 30px; justify-content: space-between; padding: 35px max(6vw, 28px); }
 .footer .brand { color: white; }
+.footer, .footer > div { flex-wrap: wrap; }
 .footer > div { display: flex; gap: 18px; justify-content: flex-end; }
 .footer > div a { font: 10px "Space Grotesk", sans-serif; text-underline-offset: 4px; }
 
@@ -231,13 +232,15 @@
   .trustedBy > div { grid-template-columns: repeat(3, 1fr); }
   .reviewsHeader { align-items: start; flex-direction: column; }
   .faqGrid { grid-template-columns: 1fr; }
-  .footer { grid-template-columns: 1fr; }
+  .footer { align-items: flex-start; flex-direction: column; }
   .footer > div { justify-content: flex-start; }
 }
 
 @media (max-width: 560px) {
-  .nav { top: 10px; width: calc(100% - 20px); }
-  .navCta { padding: 12px 15px; }
+  .nav { top: 10px; width: calc(100% - 20px); gap: 6px; padding: 7px 7px 7px 12px; }
+  .nav .brand { font-size: 19px; }
+  .navCta { padding: 10px 12px; white-space: normal; text-align: center; line-height: 1.2; }
+  .navCta svg { display: none; }
   .hero { min-height: 0; padding: 120px 20px 70px; }
   .hero h1 { font-size: 45px; }
   .heroLead { font-size: 17px; }

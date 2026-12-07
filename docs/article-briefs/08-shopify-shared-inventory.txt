@@ -1,0 +1,89 @@
+HEYABRAR / 08 / Batch 3
+Why two Shopify stores can sell the last unit twice
+/blog/shopify-shared-inventory
+Category and service: shopify
+Case study: /work/krafted-ai-shopify-app
+Commercial destination: /shopify-custom-app-development (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Multi-store operator seeing cancellations. Decide whether the fault is stock ownership, SKU mapping or delay.
+Primary query: Shopify inventory sync between two stores
+Secondary language: overselling across channels, shared stock two stores
+Troubleshooting. Merchant threads ask which app to install. Provide a diagnostic timeline before discussing replacements. This is the weakest archive match.
+
+EVIDENCE
+J1021 mentions programmatic inventory operations. The warehouse job below concerns bundles, a different scenario. Store-specific pain is clearer in the community links.
+6 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+Additional buyer or community context
+Shopify Bundle Inventory Setup for 2 Warehouses - Freelance Job in Ecommerce Development - $500.00 Fixed Price, posted September 8, 2026 - Upwork
+https://www.upwork.com/freelance-jobs/apply/Shopify-Bundle-Inventory-Setup-for-Warehouses_~022097388079211756606/
+
+READER PROFILE
+Mode: Operator
+Reader: Multi-store manager handling cancellations after two stores sold the same item. Knows stock counts and product codes.
+Question: Why did both stores sell the last item, and what should I check first?
+Short answer: Match the item and location in both stores before blaming a delay. If they match, compare when each store recorded the sale.
+First action: Compare the two order histories for one oversold item.
+Comprehension test: Can the manager decide when faster updates would still leave the wrong stock count?
+
+WORKING OUTLINE
+1. Show two buyers and one unit
+2. Match product codes and locations
+3. Identify which count each store trusts
+4. Reconstruct the sales and cancellations
+5. Compare a stock buffer with fixing the underlying mismatch
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Use a clearly simulated two-store timeline. Give the manager one completed example and a blank record to fill from order histories. Show how to distinguish a mismatch from a delay. Chart only measured delays.
+Check current Shopify inventory states and location docs. Validate against an isolated fixture. Replace this topic if interviews reveal no recurring cross-store pain.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+Does faster syncing prevent all overselling?
+How do bundles change the count?
+
+Proof and next action
+Krafted establishes platform familiarity only. Offer a Shopify integration review if discrepancies recur.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/shopify-flow-or-custom-app
+/blog/shopify-ai-catalog-review
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+How can I sync inventory between two different e
+https://community.shopify.com/t/how-can-i-sync-inventory-between-two-different-e-commerce-accounts/176262
+
+Overselling across channels
+https://community.shopify.com/t/overselling-across-channels/582127
+
+Sync several stores in inventory and orders
+https://community.shopify.com/t/sync-several-stores-in-inventory-and-orders/288573
+
+How to sync inventory between two stores in real time?
+https://community.shopify.com/t/how-to-sync-inventory-between-two-stores-in-real-time/65643
+
+How do multi
+https://community.shopify.com/t/how-do-multi-store-merchants-handle-inventory-syncing-researching-the-real-pain/629499/2
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1:
+Competitor 2:
+Competitor 3:
+Competitor advantage:
+Reader advantage:
+Firsthand evidence:
+Unanswered questions:
+Offer fit:
+Editorial decisions:
+Reviewed revision:
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway:
+Decision exception:
+Usability check:
+Zero-context reader:
+Knowledge sequencing:
+Illustration comprehension:

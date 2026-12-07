@@ -7,6 +7,8 @@ Use this file for commands, metadata, block syntax and release checks.
 1. Run npm run blog:new -- my-article
 This also creates docs/article-briefs/my-article.txt unless a brief already exists for that URL.
 Complete its READER PROFILE before drafting. Use the reader's question to choose the opening, examples and level of detail.
+Apply HOW MUCH TECHNICAL DETAIL TO INCLUDE in docs/blog-editorial.txt. Explain the fix first and keep only terms the reader can use.
+Start with the reader’s task and compare recent articles. All body blocks are optional. Apply READ THE WHOLE PAGE AS ONE READER in docs/blog-editorial.txt before handoff.
 Edit content/blog/my-article.md. Replace all sample metadata, cover, alt text and body.
 Use a permanent lowercase slug. Put the headline in title and start body headings at ##.
 Use YYYY-MM-DD dates and a YAML list of strings for tags.
@@ -14,6 +16,10 @@ Choose category and service from src/lib/topics.mjs and a caseStudy slug from sr
 The service determines the destination. Update offers when new service pages go live.
 
 2. After each draft, automatically complete COMPETITIVE EDITORIAL REVIEW in docs/blog-editorial.txt.
+Check the opening without prior context, trace the order of ideas and inspect each illustration at a glance on mobile and desktop.
+Record Zero-context reader, Knowledge sequencing and Illustration comprehension in each edition’s brief.
+Repeat after changing the cover, diagram or card even if the article text stays the same.
+The review and release commands require these observations. They cannot judge whether the writing is clear.
 Preview freely while working. After the competitive and comprehension reviews, run npm run blog:review -- my-article.
 This records the current article revision against your written findings. It does not research pages, judge answers or approve publication.
 Run npm run blog:validate -- my-article before handing off a finished draft. It rejects missing or outdated reviews.

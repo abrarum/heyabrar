@@ -1,0 +1,89 @@
+HEYABRAR / 09 / Batch 3
+When should an n8n workflow move to custom code?
+/blog/n8n-vs-custom-code
+Category and service: ai-automation
+Case study: /work/ai-guest-assistant
+Commercial destination: /#contact (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Operations lead whose retries create duplicate CRM records. Decide which step to replace while preserving working automation.
+Primary query: n8n vs custom code
+Secondary language: n8n CRM duplicate leads, n8n maintenance cost
+Operations comparison. Compare three ways to keep one lead from triggering duplicate work.
+
+EVIDENCE
+J225 requested an n8n lead pipeline. J224 needed CRM scoring and follow-up. The retry issue is a community signal, not attributed to either buyer.
+37 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+Additional buyer or community context
+How to make an n8n lead-intake workflow safe to retry without creating duplicates - English 🇬🇧 - n8n Community
+https://community.n8n.io/t/how-to-make-an-n8n-lead-intake-workflow-safe-to-retry-without-creating-duplicates/308047?tl=de
+
+READER PROFILE
+Mode: Operator
+Reader: Operations lead using n8n who sees duplicate sales records and knows the workflow steps. A developer can run tests.
+Question: Do I have to replace my entire automation to stop duplicate follow-ups?
+Short answer: Find the first repeated action and fix it there if possible. Consider custom code for that step when existing tools cannot reliably recognize a repeat.
+First action: Ask the workflow owner to show what happens when the same lead arrives twice in a test account.
+Comprehension test: Can the operator describe what must happen once and what can safely be repeated?
+
+WORKING OUTLINE
+1. Show one lead receiving two emails
+2. Locate the repeated step
+3. Compare a workflow fix, a small custom step and replacement
+4. Ask for a repeat test
+5. Compare maintenance and handover costs
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Give the operator a table of expected records and follow-ups after the same lead arrives twice. Put reproducible inputs and code in an optional engineering note. Label untested designs.
+Check n8n execution, retry and pricing docs and CRM API semantics. Retest on version changes.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+Can I keep n8n as the orchestrator?
+What if the CRM lacks idempotency support?
+
+Proof and next action
+Guest assistant demonstrates routing and external-system constraints, not an n8n deployment. Invite a workflow review.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/agent-or-workflow
+/blog/ai-support-human-handoff
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+n8n vs custom code: when should you build your own automation? | Teklick
+https://teklick.com/en/guides/n8n-vs-custom-code-automation
+
+n8n vs Custom Code: How to Choose for Production Automation
+https://www.itechguides.com/should-you-use-n8n-or-custom-code-a-production-decision-guide/
+
+How to Choose Between No-Code Automation and Custom AI Agents | Red Brick Labs Blog
+https://www.redbricklabs.io/blog/how-to-choose-between-no-code-automation-and-custom-ai-agents
+
+n8n vs Zapier vs Make vs Custom Code | Mesh Flow
+https://www.mesh-flow.com/blog/which-ai-automation-platform-should-you-build-on
+
+n8n vs custom code for automation: how I decide - Hammad Yousuf | AI Marketing Automation Engineer
+https://withhammad.com/blog/n8n-vs-custom-code-for-business-automation
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1:
+Competitor 2:
+Competitor 3:
+Competitor advantage:
+Reader advantage:
+Firsthand evidence:
+Unanswered questions:
+Offer fit:
+Editorial decisions:
+Reviewed revision:
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway:
+Decision exception:
+Usability check:
+Zero-context reader:
+Knowledge sequencing:
+Illustration comprehension:

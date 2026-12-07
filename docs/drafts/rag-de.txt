@@ -1,0 +1,4 @@
+KI-Wissensdatenbank für Ihr Unternehmen
+Ihre Mitarbeitenden finden das richtige Handbuch und bekommen trotzdem den falschen Preis? Ich prüfe, wo zwischen Dokument und Antwort die Information verloren geht.
+Eine Frage als erster Test
+Nehmen wir eine Preisliste mit zwei Tarifen. Fehlt beim Einlesen die Spaltenüberschrift, kann die KI den richtigen Betrag dem falschen Tarif zuordnen. Ich vergleiche die Originaltabelle mit dem Text, der die KI erreicht, und teste die Korrektur mit denselben Fragen.

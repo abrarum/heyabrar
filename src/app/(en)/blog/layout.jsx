@@ -9,7 +9,7 @@ export default function Layout({ children }) {
     <>
       <Header blogPairs={blogPairs} />
       <main className="journal">{children}</main>
-      <Footer />
+      <Footer blogPairs={blogPairs} />
     </>
   )
 }

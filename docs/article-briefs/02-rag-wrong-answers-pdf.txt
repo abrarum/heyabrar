@@ -1,0 +1,88 @@
+HEYABRAR / 02 / Pilot B / technical diagnosis
+Why Your AI Chatbot Gives Wrong Answers Even With the Right Documents
+/blog/rag-wrong-answers-pdf
+Category and service: rag
+Case study: /work/adac-rag-semantic-search
+Commercial destination: /#contact (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+CTO with incorrect answers despite correct file citations. Decide which pipeline stage to fix first.
+Primary query: RAG chatbot wrong answers
+Secondary language: PDF table retrieval errors, RAG debugging, wrong citations
+Troubleshooting guide. Tutorials explain evaluation and retrieval. Distinguish five causes of a wrong answer and decide whether to compare models.
+
+EVIDENCE
+J1427 assumed the prompt was at fault. J1139 required PDF-only answers and expert review. J533 specified complex layouts. These are separate projects.
+46 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+Additional buyer or community context
+AI Engineer Needed to Improve RAG Pipeline & LangGraph Agent - Freelance Job in AI & Machine Learning - $100.00 Fixed Price, posted December 3, 2026 - Contract to Hire - Upwork
+https://www.upwork.com/freelance-jobs/apply/Engineer-Needed-Improve-RAG-Pipeline-LangGraph-Agent_~022128354099251250368/
+
+PDF page identification errors with file search on assistants v2 api. Paging problem. Pages not in chunk metadata? - API - OpenAI Developer Community
+https://community.openai.com/t/pdf-page-identification-errors-with-file-search-on-assistants-v2-api-paging-problem-pages-not-in-chunk-metadata/793805
+
+READER PROFILE
+Mode: Technical
+Reader: A CTO or product lead whose support chatbot misquotes policy even though it cites the right guide. They can ask their team for the evidence behind a reply.
+Question: Why does the chatbot get this wrong, and would switching models help?
+Short answer: Compare what the customer asked with what the model actually received. Fix missing, garbled, outdated or conflicting information first. Test another model if clean evidence and clear instructions still produce mistakes.
+First action: Get a redacted copy of one failed exchange, its source passages and the approved answer.
+Comprehension test: Can the reader distinguish a missing exception from a misapplied one, choose the right fix and say when a model comparison is worthwhile?
+
+ARTICLE SHAPE
+Investigate one fictional shipping promise across five possible causes. Use the price sheet test only as evidence for reading order. Close by testing model value against actual customer questions.
+Keep the source PDF and script in docs/drafts/rag-wrong-answers-pdf. The public transcript preserves the actual inputs and replies.
+The PDF experiment isolated reading order. The troubleshooting advice covers search separately.
+
+Reader questions
+What if the right rule already reached the model?
+Can a correct citation still support a wrong number?
+
+Proof and next action
+Keep ADAC retrieval precision separate from the experiment. Ask for redacted customer details when inspecting the model input.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/rag-vs-fine-tuning
+/blog/invoice-extraction-evaluation
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+Why Your RAG Chatbot Gives Wrong Answers Even When the Right Documents Are Retrieved | by Rashmi | Oct, 2026 | GoPenAI
+https://blog.gopenai.com/why-your-rag-chatbot-gives-wrong-answers-even-when-the-right-documents-are-retrieved-1859bd38d885
+
+ragas/docs/howtos/applications/evaluate-and-improve-rag.md at main · vibrantlabsai/ragas · GitHub
+https://github.com/vibrantlabsai/ragas/blob/main/docs/howtos/applications/evaluate-and-improve-rag.md
+
+RAG Pipeline: Parsing, Chunking, Failure Modes · llm.guide
+https://llm.guide/rag
+
+Why RAG Gives Wrong Answers With Relevant Documents
+https://runeval.dev/guides/rag-relevant-documents-wrong-answers
+
+RAG: Retrieval-Augmented Generation | AI Interview Questions | stackcone Learn
+https://stackcone.com/learn/ai/interview-questions/rag-fundamentals/
+
+Implementation reference for date filters
+https://docs.pinecone.io/guides/search/filter-by-metadata
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://www.anthropic.com/research/contextual-retrieval Shows how a financial figure loses the company and period when split from its source. Concrete context added to a passage makes the repair visible.
+Competitor 2: https://www.pinecone.io/learn/chunking-strategies/ Relates passage size to the questions people actually ask and recommends testing different boundaries against those questions.
+Competitor 3: https://docs.langchain.com/langsmith/evaluation-concepts Separates pre-release regression checks on saved examples from monitoring live use. The paired shipping questions give our reader a small starting set.
+Competitor advantage: Anthropic tests retrieval at scale, Pinecone explains how to tune passage size and LangSmith covers evaluation beyond a single incident. These adjacent guides were accessible. Narrower troubleshooting articles that could not be opened were excluded.
+Reader advantage: Use one $12 shipping mistake to distinguish a misread page, missing condition, expired offer, conflicting rules and a misapplied policy. Run paired questions and a blind comparison before buying another model.
+Firsthand evidence: Poppler 26.04.0, Ollama 0.32.15, qwen3.5:4b, seed 42, temperature 0, think false. Default full text gave two correct month-to-month replies and two unanswered annual questions. Layout and heading-only repair each gave four correct prices. Two short inputs produced a conflict report and $99 respectively. The initial ten responses matched the repeat exactly. See public/downloads/pdf-model-results.txt. No retrieval system or real customer data involved.
+Unanswered questions: The shipping scenario is illustrative. The Qwen test used one PDF, no search system and no competing model. Actual savings and model choice need a team’s own examples, costs and results.
+Offer fit: Review a wrong answer with me goes to /#contact. ADAC provides separate retrieval evidence in the standard footer.
+Editorial decisions: Kept the single shipping investigation and bounded PDF test, unlike the longer buying guide in article 1. Named chunking, metadata filtering and regression tests after the reader knows what to do. Added an expiry-date check and distinguished a badly split passage from one cut short later. Skipped additional labels, diagrams and tool blocks because they would repeat the action.
+Reviewed revision: 90cc9e02c380e96183a0d45e289366d0512bd48f437ff8d0ce0223d40edde0a7
+
+COMPREHENSION REVIEW
+Reader takeaway: Compare the question and approved policy with what the AI actually saw. If the standard-only condition is missing, fix the passage. If present, test whether the chatbot distinguishes standard from express before comparing models.
+Decision exception: If the original model reply differs from the displayed one, check the app first. If full approved evidence and clear instructions still fail, compare models on identical inputs and weigh serious errors, response time and cost.
+Usability check: Read from preview card through footer. Without the terms the reader can keep conditions with offers, check two orders on opposite sides of expiry and rerun standard versus express questions. Verified seven headings, anchors, card, transcript bytes, ADAC and contact at 320, 390 and 1440 pixels without overflow. Editorial judgment only.
+Zero-context reader: A $75 order gets a promise of free express shipping and a $12 charge. The reader can immediately ask for the exact passages behind the reply.
+Knowledge sequencing: The reader sees how a passage splits, how dates limit results and how saved questions catch recurring errors before learning the names of those techniques. No vocabulary is needed to follow later sections.
+Illustration comprehension: The cover shows express shipping at $12 versus a promise of free delivery. The only inline diagram shows Annual billing above and below the same price. Both labels read clearly at narrow mobile width and on desktop.

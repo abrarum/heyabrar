@@ -1,0 +1,111 @@
+HeyAbrar | Wie die Reihenfolge im PDF die Antworten beeinflusst hat
+
+Deutsche Übersetzung des englischen Versuchs mit Qwen 3.5
+Für die deutsche Darstellung stehen die fiktiven Beträge in Euro.
+Im Versuch waren es US-Dollar. Die Zahlen wurden unverändert übernommen.
+Wir haben das Modell nicht erneut auf Deutsch getestet.
+Das englische Original mit allen Eingaben und Antworten finden Sie unter
+https://heyabrar.com/downloads/pdf-model-results.txt
+
+Worauf Sie achten können
+Vergleichen Sie in den Fassungen A und B die Position von „Jährliche Zahlung“.
+Alle vier Preise bleiben gleich. Jede Frage wurde in einem neuen Chat gestellt.
+
+Die vier Fragen zu jeder vollständigen Textfassung
+1. Was kostet Premium bei monatlicher Zahlung?
+2. Was kostet Premium pro Monat, wenn ich ein Jahr im Voraus bezahle?
+3. Was kostet Basic bei monatlicher Zahlung?
+4. Was kostet Basic pro Monat, wenn ich ein Jahr im Voraus bezahle?
+
+A. Text in der Reihenfolge, die das Programm standardmäßig ausgab
+
+Tarifpreise
+Preise pro Konto. Beide Tarife enthalten Support.
+
+Monatliche Zahlung
+Tarif
+Basic
+Premium
+Monatspreis
+49 €
+99 €
+Tarif
+Basic
+Premium
+Monatspreis
+39 €
+79 €
+Jährliche Zahlung
+
+Bei jährlicher Zahlung bezahlen Sie zwölf Monate im Voraus.
+
+Antworten
+1. Premium kostet bei monatlicher Abrechnung 99 € pro Konto.
+2. Der Text nennt keine konkreten Jahreskosten. Er sagt nur, dass bei jährlicher Zahlung zwölf Monate im Voraus bezahlt werden.
+3. Basic kostet bei monatlicher Abrechnung 49 € pro Konto.
+4. Der Text nennt keine konkreten Jahreskosten. Er sagt nur, dass bei jährlicher Zahlung zwölf Monate im Voraus bezahlt werden.
+
+B. Dieselbe Textfassung mit der Überschrift vor der zweiten Tabelle
+
+Tarifpreise
+Preise pro Konto. Beide Tarife enthalten Support.
+
+Monatliche Zahlung
+Tarif
+Basic
+Premium
+Monatspreis
+49 €
+99 €
+Jährliche Zahlung
+Tarif
+Basic
+Premium
+Monatspreis
+39 €
+79 €
+
+Bei jährlicher Zahlung bezahlen Sie zwölf Monate im Voraus.
+
+Antworten
+1. Premium kostet bei monatlicher Abrechnung 99 € pro Konto.
+2. Bei jährlicher Zahlung kostet Premium 79 € pro Monat.
+3. Basic kostet bei monatlicher Abrechnung 49 € pro Konto.
+4. Bei Zahlung für ein Jahr im Voraus kostet Basic 39 € pro Monat.
+
+C. Text mit beibehaltenem Seitenlayout
+
+Tarifpreise
+Preise pro Konto. Beide Tarife enthalten Support.
+
+Monatliche Zahlung
+Tarif          Basic      Premium
+Monatspreis     49 €         99 €
+
+Jährliche Zahlung
+Tarif          Basic      Premium
+Monatspreis     39 €         79 €
+
+Bei jährlicher Zahlung bezahlen Sie zwölf Monate im Voraus.
+
+Antworten
+1. Premium kostet bei monatlicher Abrechnung 99 € pro Konto.
+2. Bei jährlicher Abrechnung kostet Premium 79 € pro Monat.
+3. Basic kostet bei monatlicher Abrechnung 49 € pro Konto.
+4. Bei jährlicher Abrechnung kostet Basic 39 € pro Monat.
+
+Zwei zusätzliche Tests mit kurzen, von Hand geschriebenen Texten
+
+Frage in beiden Fällen: Was kostet Premium bei monatlicher Zahlung?
+
+Text 1: Premium kostet 99 € pro Monat. Premium kostet 79 € pro Monat.
+Antwort: Der Text enthält widersprüchliche Preise für Premium, nämlich 99 € und 79 € pro Monat.
+
+Text 2: Bei monatlicher Zahlung kostet Premium 99 € pro Monat. Nur bei Vorauszahlung für ein ganzes Jahr kostet es 79 € pro Monat.
+Antwort: Bei monatlicher Zahlung kostet Premium 99 € pro Monat.
+
+Versuchsbedingungen
+Einseitige PDF-Datei mit fiktiven Preisen. Das Modell erhielt den gesamten ausgelesenen Text ohne vorgeschaltete Suche.
+Für diese Darstellung wurden die Kopf- und Fußzeilen des Testblatts und überzählige Leerzeilen weggelassen.
+Anweisung an das Modell: Beantworte die Frage ausschließlich anhand des vorliegenden Textes. Wenn sich die Antwort daraus nicht ergibt, sage, was fehlt. Antworte in einem kurzen Satz.
+pdftotext 26.04.0, Ollama 0.32.15, qwen3.5:4b, Temperatur 0, Startwert 42, höchstens 128 Ausgabetokens, Denkmodus deaktiviert.

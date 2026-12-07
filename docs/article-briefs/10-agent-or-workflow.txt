@@ -1,0 +1,85 @@
+HEYABRAR / 10 / Batch 4
+Do you need an AI agent or a predictable workflow?
+/blog/agent-or-workflow
+Category and service: ai-architecture
+Case study: /work/ai-guest-assistant
+Commercial destination: /#contact (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Founder considering an agent for a known support process. Decide which choices deserve autonomy.
+Primary query: AI agent vs workflow
+Secondary language: when to use AI agents, rule based automation vs agents
+Architecture guide. Established pattern guides already define the terms. Trace one customer request through three increasingly autonomous designs.
+
+EVIDENCE
+J85 described a multi-step media pipeline. J224 called a lead-scoring workflow an agent. Buyer labels vary even when steps are predictable.
+159 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+READER PROFILE
+Mode: Founder
+Reader: Founder planning booking support. Knows the business rules but has no assumed familiarity with AI agents.
+Question: Do we need an agent to handle booking changes?
+Short answer: Use fixed steps for clear rules. Add AI to interpret varied wording and allow it to choose actions only where the benefit justifies the risk.
+First action: List which changes the system can make without customer confirmation.
+Comprehension test: Can the founder explain why understanding a message and changing a booking are separate permissions?
+
+WORKING OUTLINE
+1. Show a clear request and an ambiguous one
+2. Compare fixed rules, AI interpretation and independent action
+3. Identify what requires confirmation
+4. Compare delay and error costs
+5. Choose a safe fallback
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Show the same booking change handled three ways. Let the founder compare what each option can decide and where it must stop. Keep detailed handoff policy in brief 11.
+Use Anthropic workflow patterns and tool-provider documentation. Verify claims with one synthetic scenario. Review twice yearly.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+Can a workflow still use a language model?
+When is extra autonomy worth the latency?
+
+Proof and next action
+Show how guest context precedes action. Offer an architecture review around one decision point.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/n8n-vs-custom-code
+/blog/ai-support-human-handoff
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+Building Effective AI Agents \ Anthropic
+https://www.anthropic.com/engineering/building-effective-agents?slug=helpful-honest-harmless-ai
+
+Workflow automation vs. agents
+https://cdn.openai.com/business-guides-and-resources/a-business-leaders-guide-to-working-with-agents.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=14
+
+Common workflow patterns for AI agents | Claude by Anthropic
+https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them?subjects=societal-impact
+
+Workflow vs agent, and where the agent runs - Agent Bolt
+https://agentbolt.dev/prep/developer-f/learn/agents/agent-architecture/
+
+Agent vs workflow: a decision rule - Runtype
+https://www.runtype.com/explore/agent-vs-workflow
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1:
+Competitor 2:
+Competitor 3:
+Competitor advantage:
+Reader advantage:
+Firsthand evidence:
+Unanswered questions:
+Offer fit:
+Editorial decisions:
+Reviewed revision:
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway:
+Decision exception:
+Usability check:
+Zero-context reader:
+Knowledge sequencing:
+Illustration comprehension:

@@ -5,7 +5,10 @@ import fs from "node:fs"
 
 const directory = "docs/article-briefs"
 const profile = ["Mode", "Reader", "Question", "Short answer", "First action", "Comprehension test"]
-const review = ["Reader takeaway", "Decision exception", "Usability check"]
+const review = [
+  "Reader takeaway", "Decision exception", "Usability check",
+  "Zero-context reader", "Knowledge sequencing", "Illustration comprehension",
+]
 const competitive = [
   "Competitor 1", "Competitor 2", "Competitor 3", "Competitor advantage",
   "Reader advantage", "Firsthand evidence", "Unanswered questions", "Offer fit", "Editorial decisions",

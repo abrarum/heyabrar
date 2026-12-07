@@ -1,0 +1,40 @@
+HEYABRAR / TRACE ONE WRONG ANSWER
+Use with the person who can inspect the failed request.
+Work in an approved environment. Remove personal data and secrets.
+Do not paste complete customer logs into this worksheet.
+
+EXAMPLE
+Question      What is the monthly cost of Premium if I pay for a year up front?
+Expected      $79 per account per month, paid annually
+Source        Plan prices, page 1, Annual billing, Premium
+Observed      Qwen said the text did not give the annual cost.
+First fault   The Annual billing heading followed its prices.
+Retest        Moving only that heading restored all four answers.
+
+YOUR CASE
+Question and date ___________________________________________________
+Expected answer, unit and conditions ________________________________
+Actual answer _______________________________________________________
+Source version, page, section, row and column ________________________
+
+Mark each line OK, wrong, missing or unknown. Stop at the first failure.
+[ ] Source matches the customer's product, date and terms.
+[ ] Extracted text preserves the heading, row, column and units.
+[ ] The saved passage makes sense on its own.
+[ ] Search returned that passage for the actual question.
+[ ] The final model input retained those facts without contradictions.
+[ ] The raw answer matches the source or asks for missing information.
+[ ] The displayed answer and citation match the raw result and evidence.
+
+First failing step and evidence _____________________________________
+One change to test __________________________________________________
+What stays fixed ____________________________________________________
+
+RETEST
+                            Evidence reached model?    Answer correct?
+Original question           Before ____ After ____     Before ___ After ___
+Similar but different case  Before ____ After ____     Before ___ After ___
+Missing detail or exception Before ____ After ____     Before ___ After ___
+
+What should trigger a clarification instead of a guess? ______________
+Remaining failures, owner and next check _____________________________

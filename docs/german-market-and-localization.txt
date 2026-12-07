@@ -1,0 +1,136 @@
+HEYABRAR / PHASE 1 / 7 DECEMBER 2026
+German market research and multilingual implementation plan
+
+DECISION
+
+Keep the independent AI product architect and engineer positioning.
+Launch one German experience for Germany, Austria and German-speaking Switzerland.
+Lead acquisition with a specific problem: employees find the right PDF but get the wrong answer.
+Give buyers a route from that symptom to the ADAC evidence and a German project inquiry.
+Keep the founder rebuild guide as a second path. Preserve the English site, including for Australia.
+No regional lookalike pages, new domains or mandatory redirects.
+
+EVIDENCE AND LIMITS
+
+Qualitative German-language search, reviewed project descriptions, service pages and repository case studies.
+The sample supports a pilot. It does not measure keyword volume, country rankings, budgets, conversion or market size.
+No verified first-party Search Console baseline or keyword-volume export was available.
+Examples are snapshots, not claims of open opportunities. No assumption of German office, credentials or local hosting.
+
+Buyer evidence A. A team sought an internal knowledge MVP using Confluence, PDF and DOCX, with internal ownership after delivery.
+https://www.freelancermap.de/projekt/aufbau-einer-internen-ki-wissensbasis-mvp
+Buyer evidence B. A company group sought takeover, migration and operation of an existing platform answering from hundreds of thousands of passages. Handover and documentation mattered.
+https://www.freelancermap.de/projekt/rag-wissensdatenbank-uebernahme-umzug-ins-rechenzentrum-und-betrieb-podman-pgvector-claude-code
+Distinguish a buyer starting from documents from one inheriting a system. Both can start with representative questions and permitted sources.
+The searches for Lovable takeovers and custom Shopify work yielded weaker direct buyer evidence in this sample. Do not infer lower overall demand.
+
+COMPETITOR NOTES / OBSERVATION AND RESPONSE
+
+Germany | Joshua Heller groups consulting, building and leadership with entry prices.
+https://joshuaheller.de/leistungen/
+Explain exactly what the buyer brings to a first conversation and what decision it helps them make. Avoid unsupported pricing.
+Germany | Philipp Noller leads with business operations and familiar enterprise systems.
+https://philipp-noller.de/de
+Lead with a recognizable failure before introducing architecture terms.
+Germany | EXORD explains answers with sources and setup through operations.
+https://exord.de/services/rag
+Differentiate with one worked table error and a reproducible check for whether the right passage arrived.
+Austria | Adyzen describes scanned documents, access rights and hosting choices.
+https://adyzen.at/leistungen/ki-wissensdatenbank
+Show how to check who can see a document and how to hand the pilot over. Never promise an unverified compliance outcome.
+Switzerland | Datascale discusses authoritative versions, roles and who maintains sources.
+https://datascale.ch/angebot/ki-wissensdatenbank
+Demonstrate an outdated policy alongside its replacement. Keep one German page until actual regional needs diverge.
+Adjacent offers | SaaSMade sells fixed-price Lovable builds. Platzdorsch spans full Shopify store projects.
+https://saasmade.app/de
+https://www.platzdorsch.de/shopify-agentur/
+Use an independent second opinion for Lovable and custom workflows for Shopify. Avoid competing on generic store setup.
+
+QUERY MAP / HYPOTHESES TO VALIDATE
+Each path is proposed. Publish links only when the destination exists.
+
+1. /de
+KI-Entwickler Freelancer | freiberuflicher KI-Berater | KI-Software entwickeln lassen
+Buyer comparing independent experts. Show who does the work, scope, proof and German contact form.
+Suggested H1: Unabhängiger KI-Architekt und Softwareentwickler
+Opening: Ich unterstütze Unternehmen dabei, KI-Produkte zu entwickeln und bestehende Anwendungen zuverlässiger zu machen.
+CTA: Projekt besprechen
+Use professional Sie consistently. Keep German copy and contact follow-up quality under review.
+
+2. /de/ki-wissensdatenbank
+KI-Wissensdatenbank für Unternehmen | RAG-System entwickeln lassen | interne KI-Suche verbessern
+Buyer commissioning or taking over a system. Use two short paths on one page.
+H1: Eine KI-Wissensdatenbank für Ihre internen Dokumente
+New system: choose five real questions, expected passages, access rules and a handover owner.
+Existing system: trace a wrong answer, distinguish document extraction, search and answer errors, agree on a repeat test.
+Show a sample evaluation sheet. Ask for a redacted question and expected source, never confidential files through the form.
+CTA: KI-Suche prüfen lassen
+This is a proposed first specialist page. If deferred, use a homepage section at /de#ki-suche before creating a thin page.
+
+3. /de/projekte/adac
+ADAC KI-Suche | semantische Suche Fallstudie
+Use src/lib/work.js as the source. Two million documents. Benchmark retrieval precision rose from 61% to 84%, an increase of 23 percentage points.
+Explain that this measures retrieval on one benchmark. It cannot establish answer accuracy, sales impact or guaranteed outcomes.
+Link directly to the knowledge service and inquiry. Localize the project index when enough case studies are ready.
+
+4. /de/blog/ki-findet-pdf-falsche-antwort
+KI findet Dokument aber antwortet falsch | RAG falsche Antworten | PDF Tabellen KI Fehler
+Adapt planned article 02 with its own German competitor review. Use a fictional two-column price table, expected cell and a missing heading.
+Open with the symptom. Preserve technical reproduction steps for the CTO. Route to the knowledge service and ADAC.
+Do not claim this is already published. If the English counterpart is unfinished, omit its alternate.
+
+5. /de/blog/ki-app-reparieren-oder-neu-entwickeln
+Lovable App weiterentwickeln lassen | Vibe Coding App retten | Lovable Entwickler finden
+First translation pipeline test using the existing ai-mvp-audit guide. Keep the quote comparison illustrative.
+Translate cover, worksheet, interactions, FAQs and second-opinion CTA. Check German phrasing with a fluent reviewer.
+Pair with /de/projekte/marc-o-polo for the migration trial. Label any still-English links clearly.
+Preserve the distinction between the real migration and the fictional booking app.
+
+6. /de/shopify-app-entwicklung
+Shopify App entwickeln lassen | individuelle Shopify Schnittstelle | Shopify ERP Anbindung
+Localize the existing specialist page and Krafted evidence after the core pilot. Explain custom development versus an existing connector.
+Verify exact capabilities before naming specific integrations. Keep general shop setup out of scope.
+
+PILOT SEQUENCE
+
+A. Establish the baseline, locale routing and shared interface. Preserve unprefixed English paths.
+B. Release /de, localized contact and navigation, ADAC proof and the knowledge offer together. Include /de/blog once one German article exists.
+C. Test article 01 with its German assets and Marc O’Polo proof. Prioritize article 02 for new commercial traffic as soon as its evidence is ready.
+D. Validate the Shopify offer separately. Compare qualified inquiries per editorial hour before localizing the remaining backlog.
+Arabic, French and Spanish use the same infrastructure. Enable each only with usable localized destinations. Test RTL and mixed-direction numbers before Arabic.
+
+IMPLEMENTATION CONTRACT FOR PHASE 2
+
+Current state: src/app/layout.js fixes lang=en. src/app/page.jsx and AbrarOrganic.jsx own English home content.
+src/lib/work.js contains project evidence. src/lib/topics.mjs owns service links. scripts/blog.mjs reads flat Markdown keyed by slug.
+src/app/sitemap.js and blog routes use generated posts. Do not manually edit generated JSON.
+Keep /, /work/*, /blog/*, /blog/feed.xml, /shopify-custom-app-development and /api/* stable.
+Use separate English and localized root layouts via Next.js route groups with shared providers and fonts. Keep API and metadata routes outside localized groups.
+Generate only enabled locale paths. Use localized static route segments via an explicit route map, reject unknown locales and slugs with 404.
+Set lang and dir in initial HTML. Keep one shared component tree, locale dictionaries for chrome, localized content for each page and shared evidence identifiers.
+Use a registry keyed by stable content ID and locale, with slug, published status, reviewed source revision and asset references.
+Existing flat English articles default to en and use their original slug as ID. Localized content/blog/de/*.md uses translationKey, language and local slug.
+Make the generator, CLI, brief lookup, duplicate detection, links, review hashes and generated output locale-aware before adding nested Markdown.
+Key each review by content ID plus locale. A changed source queues translation review without silently replacing approved copy.
+Filter blog index, topics, feed, pagination, related cards and reading time by locale. Localize controls, metadata, structured data, emails and validation messages.
+Resolve offers via locale plus service ID. Preserve the contact API and existing analytics event names. Verify localized paths and anchors in ConversionMetrics.jsx before relying on them.
+Each published equivalent gets a self-canonical and reciprocal absolute hreflang links including itself. Use en, de and x-default pointing to English when equivalent English exists.
+A German-only service has no English alternate until an equivalent exists. Never map an article to an unrelated homepage.
+Use HTML alternates and a single sitemap listing every published canonical URL once with meaningful modification dates. Keep previews and drafts out.
+Add crawlable language links. Explicit URL wins, then saved preference, browser language and optional country hint for a dismissible suggestion.
+Keep static HTML independent of IP. No forced redirects or shared cache personalization. Show only real equivalents in the page switcher.
+Google guidance: https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
+Alternates: https://developers.google.com/search/docs/specialty/international/localized-versions
+Next.js implementation reference: node_modules/next/dist/docs/01-app/02-guides/internationalization.md
+
+RELEASE AND MEASUREMENT
+
+Before launch export 28 and 90 days from Search Console for DE, AT and CH by page, query and country. Separate brand terms and flag missing or sparse data.
+Use Keyword Planner if available to compare the proposed terms by country. Report ranges as ranges. Verify native search results again before selecting final titles.
+Test production HTML without JS, language switcher and deep links, mobile overflow, form validation and routing, alternate reciprocity, translated downloads and absence of draft leaks.
+Compare the English URL inventory before and after. Verify the sitemap, robots, feed, canonical, noindex behavior and analytics paths. Check Search Console URL Inspection after launch.
+Days 7 and 14: check discovery, chosen canonicals and localized snippets. Fix indexing issues before judging demand.
+Days 28 and 56: filter /de and /de/ paths by country. Review non-brand impressions, clicks, relevant queries, landing sessions, CTA clicks and form completions.
+Manually count qualified consultations and proposals by language and service. CTA clicks are not leads. Compare equal-age pages and account for small samples.
+If impressions are relevant but clicks weak, revisit titles. If visits lack inquiries, inspect proof, offer and form. If traffic is sparse, investigate indexing and query fit first.
+Only split de-AT or de-CH when recurring local buyer needs justify distinct material. Avoid city or country clones.

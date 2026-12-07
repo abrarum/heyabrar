@@ -1,0 +1,103 @@
+HEYABRAR / KEYWORD AND BUYER RESEARCH / 6 DECEMBER 2026
+
+Evidence trail
+Previous Codex chat: Analyze Upwork jobs CSV (01a0911f-dd70-76c0-827a-b5b0246f2993).
+The earlier Collect Upwork AI job data chat discussed a sampling plan. Its suggested sample sizes are not observations.
+Local source folder: ~/Documents/Codex/2026-09-11/analyze-the-attached-upwork-jobs-csv/work/
+Use summary.json and report.py for the previous methodology, final_data.json for this reanalysis, rag_chatbot_niche_analysis.json for the separate niche screen.
+The source data stays outside this repository. J numbers in briefs identify the ref field, not usernames or URLs.
+1,499 raw records minus 15 duplicates, 105 rows with repeated descriptions across different titles and 9 missing descriptions = 1,370 usable records.
+I checked 1,370 distinct job URLs and 1,370 distinct whitespace-normalized description strings. Similar projects may still recur.
+This is a September analysis of an AI job export, not a representative market survey or a dated time series. Posting ages are partly relative or missing.
+The original analysis classified 245 jobs as web/app/software, 226 workflow/CRM, 123 ML/data/AI engineering, 70 consulting/training/architecture and 56 chatbots/voice. These are primary categories.
+A separate inclusive topic analysis found 90 RAG and 124 chatbot-related records, 181 unique across both. These labels overlap and use tags as well.
+This pass used the recovered archive plus indexed public Upwork examples, not a new authenticated Upwork export. A listing is intent to hire, not proof of a hire, an attainable rate or a signed contract.
+Only 33 rows had closed hourly rates/ranges in the earlier analysis. Do not infer consulting prices from the archive.
+
+What to do with the evidence
+Strongest starting bets: an audit-first founder offer, diagnosing document retrieval errors and safer catalog publishing.
+37 records mentioned Shopify in titles or descriptions. Reviewing those contexts showed optional tool lists, design work and agency roles mixed with merchant operations.
+Keep catalog QA first among Shopify topics. The last-unit scenario needs merchant validation before investing in a live demo.
+J791 explicitly separated extraction from conversation. Do not merge document processing with a document chatbot guide.
+The 12 search screens below are discovery aids. Large counts often mean broad vocabulary. They do not determine priority.
+No paid search volumes, keyword difficulty, verified AI citation share, geographic rank or private Search Console data were obtained.
+The search references in each brief are a shortlist from result titles and snippets, not five full-page audits or evidence that those pages convert.
+Public examples may expire. Reopen and verify current sources before quoting claims. No job text should be republished.
+
+Reproduction
+For each rule below apply each semicolon-separated Python regex with re.I to title + space + description. Count a row once when all parts match.
+These broad terms allow false positives, including stock imagery, other kinds of agents and mentions in skills lists.
+Each brief separately identifies concrete buyer examples, which need not match its entire regex.
+Do not sum rows across screens.
+
+01 / AI MVP audit checklist
+Search: AI architecture review checklist hiring consultant technical audit AI app
+Screen: architecture|architect;review|audit|assess
+Matches: 173 of 1,370
+J539 explicitly wanted a review first for a Lovable SaaS with Supabase, Pinecone and Claude. J569 wanted existing components finished. Different jobs justify different engagements.
+
+02 / RAG chatbot wrong answers
+Search: RAG chatbot wrong answers PDF tables retrieval debugging ragas
+Screen: \brag\b;accuracy|quality|evaluat|retriev
+Matches: 46 of 1,370
+J1427 assumed the prompt was at fault. J1139 required PDF-only answers and expert review. J533 specified complex layouts. These are separate projects.
+
+03 / Shopify AI product listing automation
+Search: shopify ai product descriptions bulk catalog quality review variant Shopify
+Screen: shopify;catalog|listing|description|enrich
+Matches: 18 of 1,370
+J311 described a catalog enrichment bottleneck and J1197 required listing operations. Neither establishes demand for a custom app alone. The public listing below explicitly asks for automation.
+
+04 / AI SaaS MVP development cost
+Search: AI SaaS MVP development cost breakdown estimator agency
+Screen: \bsaas\b;\bmvp\b
+Matches: 25 of 1,370
+J146 asked for full-stack ownership across the app and AI layer. J569 already had a starter app. Their scope difference motivates two estimates, not a market price.
+
+05 / AI prototype to production checklist
+Search: AI prototype to production checklist AI product launch evaluation startup
+Screen: \b(prototype|mvp)\b;production|launch|deploy
+Matches: 80 of 1,370
+J156 sought a stable coaching pilot under a tight deadline. J569 needed deployment of an existing AI starter app.
+
+06 / RAG vs fine tuning for company documents
+Search: RAG vs fine tuning knowledge base company docs use cases
+Screen: \brag\b;fine.tun|knowledge base|documents?
+Matches: 47 of 1,370
+J469 wanted answers from internal documentation. J1139 needed expert-reviewed PDF answers. The comparison is an editorial inference from those constraints.
+
+07 / Shopify Flow vs custom app
+Search: shopify flow vs custom app order automation agency
+Screen: shopify;orders?|fulfil|shipping
+Matches: 14 of 1,370
+J127 needed order lookups for support. J1021 described inventory agents. These are adjacent needs. Merchant forum questions provide the more direct order handoff signal.
+
+08 / Shopify inventory sync between two stores
+Search: site:community.shopify.com multi store inventory sync overselling
+Screen: shopify;inventory|stock|warehouse
+Matches: 6 of 1,370
+J1021 mentions programmatic inventory operations. The warehouse job below concerns bundles, a different scenario. Store-specific pain is clearer in the community links.
+
+09 / n8n vs custom code
+Search: AI automation n8n vs custom code business workflows maintenance
+Screen: \bn8n\b;python|javascript|custom code|node\.js
+Matches: 37 of 1,370
+J225 requested an n8n lead pipeline. J224 needed CRM scoring and follow-up. The retry issue is a community signal, not attributed to either buyer.
+
+10 / AI agent vs workflow
+Search: AI agent vs workflow when to use anthropic
+Screen: \bagents?\b;workflows?
+Matches: 159 of 1,370
+J85 described a multi-step media pipeline. J224 called a lead-scoring workflow an agent. Buyer labels vary even when steps are predictable.
+
+11 / AI chatbot human handoff
+Search: AI customer support chatbot human handoff escalation Intercom
+Screen: chatbot|support agent|customer service;handoff|escalat|human
+Matches: 23 of 1,370
+J127 wanted automated order responses. J209 required WhatsApp scheduling with CRM integration. They establish workflow scope, not observed escalation rates.
+
+12 / invoice extraction accuracy benchmark
+Search: AI document extraction invoices accuracy benchmark manual review OCR
+Screen: \bocr\b|document extraction|invoice processing;invoice|receipt|document
+Matches: 17 of 1,370
+J791 explicitly requested structured extraction rather than Q&A. J533 needed complex table parsing. Invoices are a proposed test domain, not a claim about either client.

@@ -1,0 +1,89 @@
+HEYABRAR / 07 / Batch 3
+Shopify Flow or a custom app for warehouse order routing?
+/blog/shopify-flow-or-custom-app
+Category and service: shopify
+Case study: /work/krafted-ai-shopify-app
+Commercial destination: /shopify-custom-app-development (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Merchant forwarding orders to a warehouse. Decide whether to use Flow, a connector or a custom integration.
+Primary query: Shopify Flow vs custom app
+Secondary language: Shopify order routing automation, send orders to warehouse API
+Comparison. Competitors explain platform boundaries. Compare the same delayed warehouse acknowledgment across three options.
+
+EVIDENCE
+J127 needed order lookups for support. J1021 described inventory agents. These are adjacent needs. Merchant forum questions provide the more direct order handoff signal.
+14 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+Additional buyer or community context
+Can Shopify flow send Rest API to an external system for order placement?
+https://community.shopify.com/t/can-shopify-flow-send-rest-api-to-an-external-system-for-order-placement/196559
+
+READER PROFILE
+Mode: Operator
+Reader: Merchant who knows how orders reach the warehouse and needs to choose who will maintain the handoff.
+Question: Will a delayed warehouse reply cause us to ship an order twice?
+Short answer: Compare how Flow, a connector and a custom app confirm receipt before resending. Prefer the simplest supported option that can recover safely.
+First action: Ask the warehouse how staff can check whether an order already arrived.
+Comprehension test: Can the merchant decide what to check before sending the order again?
+
+WORKING OUTLINE
+1. Show an order accepted with no reply
+2. Compare the three options and their limits
+3. Explain how staff confirm receipt
+4. Assign responsibility for missing orders
+5. Compare upkeep and choose a provider
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Give the merchant a three-option table covering receipt, safe resending and support ownership. Walk through one sample order. Keep technical sequences optional and distinguish proposed behavior from verified tests.
+Verify Shopify Flow Send HTTP request availability and limits, connector documentation and warehouse contract. Recheck before publication and quarterly.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+What if the warehouse accepted the order but timed out?
+Who retries a failed delivery?
+
+Proof and next action
+Use Krafted only for Shopify app experience. Invite the reader to bring their current order flow to the Shopify page.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/shopify-ai-catalog-review
+/blog/shopify-shared-inventory
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+Shopify Flow vs a Custom App: Where Each One Stops | StoreFleet
+https://getstorefleet.com/blog/shopify-flow-vs-custom-app/
+
+When to Use Flow, Functions, or a Custom App | Starcodia
+https://starcodia.com/insights/when-use-flow-functions-custom-app/
+
+Shopify Flow vs Automation App: Which to Use | Actorly
+https://actorly.app/blog/shopify-flow-or-an-app-for-automating-tasks
+
+Custom Shopify app development vs another plugin | devinsta
+https://devinsta.com/blog/custom-shopify-app-vs-plugin/
+
+Shopify Flow vs Make: which to use for automations
+https://aedigitalagency.com/en/blog/shopify-flow-vs-make-when-to-use
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1:
+Competitor 2:
+Competitor 3:
+Competitor advantage:
+Reader advantage:
+Firsthand evidence:
+Unanswered questions:
+Offer fit:
+Editorial decisions:
+Reviewed revision:
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway:
+Decision exception:
+Usability check:
+Zero-context reader:
+Knowledge sequencing:
+Illustration comprehension:

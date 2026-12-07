@@ -1,0 +1,96 @@
+HEYABRAR / FIRST 12 ARTICLES / 6 DECEMBER 2026
+Planning only. Each numbered document is a brief, not article copy.
+Read blog-keyword-research.txt, blog-editorial.txt and blog-publishing.txt before drafting.
+All paths below are proposed. Never link to an unpublished URL. Add reverse links when the destination goes live.
+
+Editorial choice
+Start with three different buying decisions: audit an existing product, diagnose a retrieval failure and control a catalog import.
+Cost remains important, but prepare a defensible worked model before competing with price guides.
+Treat topic allocation as a hypothesis. The 12 slots cover 3 Shopify, 2 AI product, 2 architecture, 2 RAG, 2 automation and 1 agent article.
+Four pieces address the founder journey across categories (01, 04, 05 and 10).
+The earlier suggested split was provisional. Explicit extraction requests earn a benchmark slot here.
+Lead generation, generic video work and CRM setup are outside the core offer, even where the archive is large.
+
+01   Pilot A / buying guide   ai-architecture
+Should You Fix or Rebuild Your AI-Built App?
+Brief: article-briefs/01-ai-mvp-audit.txt
+Primary query: AI MVP audit checklist
+Reader outcome: Ask the developer to demonstrate the problem and price a smaller fix.
+
+02   Pilot B / technical diagnosis   rag
+Why your AI assistant finds the right PDF but gives the wrong answer
+Brief: article-briefs/02-rag-wrong-answers-pdf.txt
+Primary query: RAG chatbot wrong answers
+Reader outcome: Trace one redacted question from source cell to answer.
+
+03   Pilot C / merchant workflow   shopify
+How to catch AI product listing errors before a bulk Shopify update
+Brief: article-briefs/03-shopify-ai-catalog-review.txt
+Primary query: Shopify AI product listing automation
+Reader outcome: Compare one variant with its supplier record before approving the batch.
+
+04   Batch 2   ai-product-development
+What does an AI SaaS MVP cost to build and run?
+Brief: article-briefs/04-ai-saas-mvp-cost.txt
+Primary query: AI SaaS MVP development cost
+Reader outcome: Ask both vendors to price the same customer task and usage level.
+
+05   Batch 2   ai-product-development
+Is your AI prototype ready for its first paying customers?
+Brief: article-briefs/05-ai-prototype-production-checklist.txt
+Primary query: AI prototype to production checklist
+Reader outcome: Run one interrupted customer task with the team and agree who can pause access.
+
+06   Batch 2   rag
+RAG or fine-tuning for an internal knowledge assistant?
+Brief: article-briefs/06-rag-vs-fine-tuning.txt
+Primary query: RAG vs fine tuning for company documents
+Reader outcome: Ask a vendor to demonstrate a changed policy and a revoked permission.
+
+07   Batch 3   shopify
+Shopify Flow or a custom app for warehouse order routing?
+Brief: article-briefs/07-shopify-flow-or-custom-app.txt
+Primary query: Shopify Flow vs custom app
+Reader outcome: Ask the warehouse how staff can check whether an order already arrived.
+
+08   Batch 3   shopify
+Why two Shopify stores can sell the last unit twice
+Brief: article-briefs/08-shopify-shared-inventory.txt
+Primary query: Shopify inventory sync between two stores
+Reader outcome: Compare the two order histories for one oversold item.
+
+09   Batch 3   ai-automation
+When should an n8n workflow move to custom code?
+Brief: article-briefs/09-n8n-vs-custom-code.txt
+Primary query: n8n vs custom code
+Reader outcome: Ask the workflow owner to show what happens when the same lead arrives twice in a test account.
+
+10   Batch 4   ai-architecture
+Do you need an AI agent or a predictable workflow?
+Brief: article-briefs/10-agent-or-workflow.txt
+Primary query: AI agent vs workflow
+Reader outcome: List which changes the system can make without customer confirmation.
+
+11   Batch 4   ai-agents
+Which support tickets should an AI agent hand to a human?
+Brief: article-briefs/11-ai-support-human-handoff.txt
+Primary query: AI chatbot human handoff
+Reader outcome: Have two team members route the same difficult ticket and compare their reasons.
+
+12   Batch 4   ai-automation
+How to test AI invoice extraction before automating approvals
+Brief: article-briefs/12-invoice-extraction-evaluation.txt
+Primary query: invoice extraction accuracy benchmark
+Reader outcome: Ask each vendor to show missed fields and cases requiring manual review on the same sample.
+
+PRODUCTION AND REVIEW
+Use each brief’s reader profile to choose depth. Run the competitive review after every completed draft, then check comprehension and record the reviewed revision before handoff.
+Draft three at a time after the research review. Verify primary sources, reproduce claims, check mobile and confirm CTA routing before releasing.
+Launch 01-03 together once approved. Publish one subsequent reviewed piece per day for nine days if ready. Hold any unsupported piece.
+Link 01 to 04 and 05 for pricing and launch questions. Link 02 to 06 and 12 for architecture and extraction. Link 03 to 07 and 08 for store operations.
+Keep each article's decision separate. Route the three Shopify posts to the existing service. Route others to contact until a relevant offer exists.
+For 08, confirm the problem with merchants first. For 12, reserve time for an actual experiment. Never invent results to hit a date.
+At 28 and 56 days compare equal-age cohorts for relevant Search Console queries, GA4 landing sessions, article_read_90, blog_case_study_click and blog_cta_click.
+Manually reconcile qualified inquiries, confirmed calls and proposals. Do not treat CTA clicks as leads. Record article hours.
+High relevant impressions and few clicks: inspect the search result and title. Engaged readers and no inquiries: check offer fit. Sparse data: wait and collect more.
+Prioritize qualified conversations and eventual gross profit per editorial hour when choosing the next cluster.

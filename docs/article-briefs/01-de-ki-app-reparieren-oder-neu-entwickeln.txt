@@ -26,6 +26,9 @@ COMPREHENSION REVIEW
 Reader takeaway: Write down three workflows to preserve. Check whether the calendar shows one or two bookings, request a test with two accounts and compare total costs. Only the €4,500 repair fits the example budget.
 Decision exception: Pause expansion when other studios can see private records. Test whether one change closes the gap across search, reminders and downloads before considering a rewrite.
 Usability check: Editorial browser review at 320, 390 and 1440 pixels. Tested the checklist, repair and partial replacement paths, FAQ, worksheet, contact destination, contents links, search and language links. Verified German dates and that the full euro comparison fits at 320 pixels. The higher quote exceeds the budget by €2,750. No external reader test.
+Zero-context reader: The German opening identifies a six-week rebuild proposal and asks for a demonstration and the price of a safe repair.
+Knowledge sequencing: The German edition explains the choice before the double booking example, then explains MVP alongside the checklist.
+Illustration comprehension: Editorial assessment: Behalten, Reparieren and Neu planen each pair an action with one symptom. German labels fit the mobile cover.
 
 Existing edition requested directly by Abrar before the approval workflow was introduced.
 German translation source: ai-mvp-audit c8ab56c8004c3b517f9e5488d790ee693660712dd9714ba87a2dd55d6ac2ff37

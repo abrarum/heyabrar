@@ -3,6 +3,11 @@
 Read docs/blog-editorial.txt, docs/blog-publishing.txt and the matching reader brief before drafting.
 After writing or revising a draft, automatically perform the competitive editorial review in docs/blog-editorial.txt in the same task, before handoff.
 Open competing articles, record the comparison in the brief, apply worthwhile improvements within scope and check the final text against the findings.
+Read the rendered article from card to automatic footer as the primary reader. Compare recent posts and justify each link and optional block by what it helps that reader do.
+Record the shape and cuts under Editorial decisions. Never add components to satisfy a review checklist.
+Explain each fix before naming a technique. Check that the advice still works if a reader skips the technical term, and drop any label that adds no practical value.
+Run the zero-context reader, knowledge sequencing and five-second illustration checks from docs/blog-editorial.txt for each language, including after changes to art alone.
+Revise confusing material, retest it and record concrete findings in the matching brief before handoff.
 Complete the rendered comprehension review and run the documented review and validation commands.
 If research is blocked, keep the draft pending and report exactly what is missing.
 Never infer permission to publish from a review.

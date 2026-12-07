@@ -8,8 +8,8 @@ export default function PortfolioHeader({ blogPairs }) {
       <Link className="portfolio-brand" href="/" aria-label="HeyAbrar home">
         HeyAbrar
       </Link>
+      <LanguageSwitch blogPairs={blogPairs} />
       <nav className="portfolio-nav" aria-label="Primary navigation">
-        <LanguageSwitch blogPairs={blogPairs} />
         <Link href="/blog">Blog</Link>
         <Link href="/work">Selected work</Link>
         <PlatformMenu

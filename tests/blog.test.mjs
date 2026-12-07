@@ -97,6 +97,9 @@ Comprehension test: What evidence would justify replacing the app?
 Reader takeaway: Ask to see the failure before paying for a rebuild.
 Decision exception: Replacing it may cost less when every feature needs changes.
 Usability check: The comparison shows which quote includes migration.
+Zero-context reader: A founder needs to decide if a broken booking form warrants replacing the app.
+Knowledge sequencing: The reader sees the failed booking before comparing repair options.
+Illustration comprehension: The cover separates local repairs from whole-app problems at mobile size.
 Competitor 1: https://one.example/guide Explains repairs
 Competitor 2: https://two.example/guide Covers price
 Competitor 3: https://three.example/guide Compares risks
@@ -121,7 +124,10 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   const brief = path.join(cwd, "docs/article-briefs", slug + ".txt")
   const planned = path.join(cwd, "docs/article-briefs/01-first-draft.txt")
   assert.equal(run("article", "new", slug).status, 0)
-  assert.match(fs.readFileSync(brief, "utf8"), /Comprehension test:/)
+  const template = fs.readFileSync(brief, "utf8")
+  assert.match(template, /Comprehension test:/)
+  for (const field of ["Zero-context reader", "Knowledge sequencing", "Illustration comprehension"])
+    assert.ok(template.includes(field + ":"))
   assert.match(run("blog", "--preview", "--check").stderr, /needs Mode/)
   fs.renameSync(brief, planned)
   fs.unlinkSync(file)
@@ -141,6 +147,12 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.match(publish().stderr, /needs Usability check/)
   assert.equal(fs.readFileSync(file, "utf8"), review)
   const record = () => run("article", "review", slug)
+  for (const field of ["Zero-context reader", "Knowledge sequencing", "Illustration comprehension"]) {
+    assert.ok(pending.includes(field))
+    fs.writeFileSync(planned, reviewed(slug).replace(new RegExp("^" + field + ":.*", "m"), field + ": pending"))
+    assert.match(record().stderr, new RegExp("needs " + field))
+    assert.match(publish().stderr, new RegExp("needs " + field))
+  }
   fs.writeFileSync(planned, reviewed(slug).replace("three.example", "one.example"))
   assert.match(record().stderr, /different publishers/)
   fs.writeFileSync(planned, reviewed(slug).replace("Added an example", "pending"))

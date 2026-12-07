@@ -1,0 +1,89 @@
+HEYABRAR / 03 / Pilot C / merchant workflow
+How to catch AI product listing errors before a bulk Shopify update
+/blog/shopify-ai-catalog-review
+Category and service: shopify
+Case study: /work/krafted-ai-shopify-app
+Commercial destination: /shopify-custom-app-development (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Catalog manager importing supplier data. Decide which fields can be automated and which need approval.
+Primary query: Shopify AI product listing automation
+Secondary language: bulk product description quality control, Shopify variant errors
+Practical guide. App listings emphasize volume and editing. Show the acceptance process a merchant can use across tools.
+
+EVIDENCE
+J311 described a catalog enrichment bottleneck and J1197 required listing operations. Neither establishes demand for a custom app alone. The public listing below explicitly asks for automation.
+18 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+Additional buyer or community context
+AI-Powered Shopify Product Listing Automation - Freelance Job in AI Apps & Integration - Less than 30 hrs/week - 1 to 3 months - Upwork
+https://www.upwork.com/freelance-jobs/apply/Powered-Shopify-Product-Listing-Automation_~022127886264766956736/
+
+READER PROFILE
+Mode: Operator
+Reader: Catalog manager who edits products and imports spreadsheets. A supplier file is ready for bulk publication.
+Question: What can I approve in bulk without publishing invented product details?
+Short answer: Review changes to facts like size and material against supplier records. Hold conflicting items even when the copy reads well.
+First action: Compare one variant with its supplier record before approving the batch.
+Comprehension test: Can the manager spot a conflicting size and decide whether to hold the row?
+
+WORKING OUTLINE
+1. Show one plausible but false listing
+2. Separate copy edits from product facts
+3. Compare a small batch with the supplier file
+4. Set clear rules for holding a row
+5. Check what customers see after the import
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Prepare ten fictional items with missing materials, conflicting dimensions and duplicate options. Show one completed row, then give the catalog manager a sheet for marking approve, correct or hold before import.
+Verify current Shopify CSV and product variant behavior in official help. Test only with synthetic data. Recheck after import changes.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+Should AI rewrite product specifications?
+What happens to existing copy on a second import?
+
+Proof and next action
+Connect Krafted’s source-to-storefront workflow to the review stage. Send readers with repeat exceptions to Shopify development.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/shopify-flow-or-custom-app
+/blog/shopify-shared-inventory
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+Bulk AI Product Descriptions - AI rewrites with controlled approval and GSC analytics. | Shopify App Store
+https://apps.shopify.com/bulk-ai-product-descriptions
+
+AIBulk: Create & Edit Products - Create and improve products in bulk with AI you control. | Shopify App Store
+https://apps.shopify.com/ai-product-bulk-editor?surface_detail=store-design-content-product-content&surface_inter_position=1&surface_intra_position=1&surface_type=category&surface_version=redesign
+
+How to Bulk Edit Product Descriptions on Shopify - Catalog Cleanup AI
+https://catalogcleanup.app/guides/bulk-edit-shopify-product-descriptions
+
+Shopify Help Center | Bulk editing
+https://help.shopify.com/en/manual/shopify-admin/productivity-tools/bulk-editing?trk=article-ssr-frontend-pulse_little-text-block
+
+How to bulk edit product descriptions in Shopify safely | InkForge Blog
+https://getinkforge.com/blog/bulk-edit-product-descriptions-shopify/
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1:
+Competitor 2:
+Competitor 3:
+Competitor advantage:
+Reader advantage:
+Firsthand evidence:
+Unanswered questions:
+Offer fit:
+Editorial decisions:
+Reviewed revision:
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway:
+Decision exception:
+Usability check:
+Zero-context reader:
+Knowledge sequencing:
+Illustration comprehension:

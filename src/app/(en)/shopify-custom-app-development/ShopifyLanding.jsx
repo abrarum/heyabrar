@@ -370,6 +370,7 @@ export default function ShopifyLanding({ testimonials }) {
       <footer className={styles.footer}>
         <ShopifyMark />
         <div><Link href="/work">Selected work</Link><a href="mailto:info@heyabrar.com">info@heyabrar.com</a><a href="#top">Back to top</a></div>
+        <LanguageSwitch footer />
       </footer>
     </main>
   )

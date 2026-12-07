@@ -1,0 +1,34 @@
+HEYABRAR / ki-chatbot-falsche-antworten
+/blog/ki-chatbot-falsche-antworten
+Read docs/blog-editorial.txt before drafting.
+
+READER PROFILE
+Mode: Technical
+Reader: Produktverantwortliche und technische Leiter, deren KI-Chatbot trotz passender Quelle falsche Auskünfte gibt.
+Question: Warum gibt unser KI-Chatbot falsche Antworten, und lohnt sich ein anderes Modell?
+Short answer: Prüfen Sie zuerst, welche Textstellen die KI erhalten hat. Vergleichen Sie Modelle erst, wenn die Antwort trotz vollständiger Angaben und klarer Anweisungen falsch bleibt.
+First action: Lassen Sie sich die anonymisierte Kundenfrage, die übermittelten Textstellen und die ursprüngliche Antwort zeigen.
+Comprehension test: Kann der Leser unterscheiden, ob die Einschränkung beim Versand fehlt oder falsch angewendet wird, und den nächsten Test auswählen?
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://www.happysupport.ai/de/blog/de-ki-chatbot-falsche-antworten-wissensbasis Nutzt wiederkehrende Supportanfragen, um Lücken in der Wissensbasis zu finden.
+Competitor 2: https://www.techzeitgeist.de/rag-erklaert-warum-ki-chatbots-falsche-antworten-geben-und-was-hilft/ Trennt die Suche nach passenden Dokumenten von der Formulierung der Antwort durch das Sprachmodell.
+Competitor 3: https://www.informatik-aktuell.de/betrieb/kuenstliche-intelligenz/evaluationswerkzeuge-fuer-genai-ein-praxisleitfaden-fuer-entwickler-und-tester.html Zeigt, wie eine sinngleiche Antwort bei einem rein wörtlichen Vergleich schlecht abschneiden kann.
+Competitor advantage: HappySupport behandelt die laufende Dokumentationspflege, TechZeitGeist erklärt die Architektur und Informatik Aktuell vertieft die Grenzen automatischer Bewertungsverfahren.
+Reader advantage: Wer nach „KI-Chatbot gibt falsche Antworten“ sucht, kann anhand eines einzigen Versandfalls fünf Ursachen unterscheiden und mit zwei fast identischen Fragen die Auskunft prüfen.
+Firsthand evidence: Bestehender englischer Qwen-3.5-Versuch mit einer PDF-Seite. Erst zwei richtige Monatstarife und zwei fehlende Angaben bei jährlicher Zahlung, nach Verschieben der Überschrift vier richtige Preise. Alle 14 Antworten im deutschen Protokoll sind Übersetzungen. Versandfall und Europreise sind fiktiv.
+Unanswered questions: Keine erneute Messung mit deutschen Eingaben, kein Modellvergleich und keine Kostenschätzung für ein konkretes Unternehmen. Das PDF-Beispiel prüft keine Dokumentensuche.
+Offer fit: Eine falsche Antwort mit mir prüfen verweist auf /de#contact. Der separate ADAC-Fall führt zu /de/projekte/adac-rag-semantische-suche.
+Editorial decisions: Die Suche nach einer korrigierten Supportanfrage wird zum Einstieg in die Diagnose. Der Modellvergleich bewertet, ob Antworten für Kunden geeignet sind. Anders als der erste deutsche Kaufratgeber bleibt dieser Text bei einem Fall ohne FAQ oder Checkliste. Chunking, Metadatenfilter und Regressionstests folgen der praktischen Erklärung. Auf Metriken und Produktvergleiche verzichten wir.
+Reviewed revision: f9f735772d1c6ea27e0dfba89575ec7695a0ab67d2541623d435ad7181f60b5a
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway: Frage, übermittelte Textstellen und sichtbare Antwort vergleichen. Bei fehlender Einschränkung zuerst die Textauswahl prüfen. Bei vollständigen Angaben beide Versandarten einzeln testen.
+Decision exception: Weicht die Anzeige bereits von der ursprünglichen Antwort ab, die Anwendung prüfen. Erst bei wiederholten Fehlern trotz korrekter Textstellen und Anweisungen Modelle verdeckt vergleichen.
+Usability check: Deutsche Seite vom Vorschaubild bis zum Kontakt gelesen und mit der englischen Fassung verglichen. 75 € Bestellwert, über 50 € Mindestschwelle, 12 € Expressversand. Deutsches Datum, Blogsuche, Thema, Sprachwechsel in beide Richtungen, Canonicals, hreflang, noindex, Sprungziele, ADAC, Kontakt und beide Protokolle bei 320, 390 und 1440 Pixeln geprüft. Keine Überbreite. Eigene redaktionelle Prüfung.
+Zero-context reader: Der Chatbot verspricht kostenlosen Expressversand, an der Kasse kommen 12 € dazu. Die erste Frage an das Team ist ohne KI-Vorkenntnisse verständlich.
+Knowledge sequencing: Zuerst wird erklärt, dass nur ein Ausschnitt ankommen kann. Erst nach dem Versandbeispiel folgt der PDF-Versuch. Die drei Fachbegriffe sind für die Handlungsschritte entbehrlich.
+Illustration comprehension: Auf der mobilen Karte stehen 12 € und die Zusage „kostenlos“ direkt gegenüber. In der Grafik wechselt die Überschrift Jährliche Zahlung die Position, während 79 € pro Monat unverändert bleiben. Beschriftungen mobil und am Desktop lesbar.
+
+German translation source: rag-wrong-answers-pdf 90cc9e02c380e96183a0d45e289366d0512bd48f437ff8d0ce0223d40edde0a7
+Reviewed English source: rag-wrong-answers-pdf 90cc9e02c380e96183a0d45e289366d0512bd48f437ff8d0ce0223d40edde0a7

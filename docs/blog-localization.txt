@@ -43,6 +43,8 @@ REVIEW AND HANDOFF
 Search in German and open three relevant competing pages from different publishers.
 Complete the full competitive review in the German brief, including local search intent and decisions about changes or omissions.
 Apply worthwhile improvements and repeat the rendered comprehension review in German.
+Independently check the opening with no prior context, the sequence of ideas and each illustration at a five-second glance.
+Write fresh German-edition findings for all three checks, including mobile legibility.
 Compare both editions for missing evidence, incorrect claims, leftover English, wrong units and broken links.
 Preview the blog, topic and article on mobile and desktop. Exercise every interactive block and download.
 Check German search, language links in both directions, self-canonicals, hreflang, draft noindex and localized CTAs.

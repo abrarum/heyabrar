@@ -89,3 +89,6 @@ COMPREHENSION REVIEW / complete after reading the rendered article
 Reader takeaway: Challenge a rebuild quote by asking to see the failure, comparing the confirmations with the calendar, and pricing a safe fix or replacement of just that calendar.
 Decision exception: If privacy failures affect search, reminders and downloads, pause rollout and test whether a shared repair works before comparing wider replacement options.
 Usability check: Editorial browser review at 320, 390 and 1440 px. Tried the repair and partial rebuild choices, downloaded the three-option worksheet and checked the FAQ, checklist and contact destination. Shortened the CTA so the arrow stays on one line at 320 px. No external reader test.
+Zero-context reader: A founder faces a six-week rewrite quote and can ask the developer to show what fails before agreeing.
+Knowledge sequencing: The opening explains keeping working features before the booking example and cost comparison. Audit vocabulary comes later.
+Illustration comprehension: Editorial assessment of the cover: keep working parts, fix isolated trouble, reconsider widespread faults. The short labels pair with one symptom each.

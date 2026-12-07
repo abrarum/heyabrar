@@ -1,0 +1,62 @@
+# Save as model_test.py beside plan-prices.pdf. Run python3 model_test.py
+# Requires Python 3.9+, Poppler pdftotext and local Ollama with qwen3.5:4b.
+# The only network destination is the local Ollama service.
+import json
+from pathlib import Path
+import subprocess
+import urllib.request
+
+model = "qwen3.5:4b"
+base = "http://127.0.0.1:11434/api/"
+pdf = Path(__file__).with_name("plan-prices.pdf")
+instruction = ("Answer the question using only the supplied text. "
+               "If the text does not establish the answer, say what is missing. "
+               "Use one short sentence.")
+settings = {"temperature": 0, "seed": 42, "num_predict": 128}
+questions = [
+    "What does Premium cost if I pay month to month?",
+    "What is the monthly cost of Premium if I pay for a year up front?",
+    "What does Basic cost if I pay month to month?",
+    "What is the monthly cost of Basic if I pay for a year up front?",
+]
+cases = {
+    "Default": subprocess.check_output(["pdftotext", str(pdf), "-"]).decode(),
+    "Layout": subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"]).decode(),
+    "Ambiguous": "Premium costs $99 per month. Premium costs $79 per month.",
+    "Complete": ("Premium costs $99 per month when paid monthly. "
+                 "It costs $79 per month only when a full year is paid up front."),
+}
+
+def api(route, payload=None):
+    data = json.dumps(payload).encode() if payload else None
+    request = urllib.request.Request(base + route, data, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(request, timeout=180) as result:
+        return json.load(result)
+
+# Follow-up control. Move only the annual heading before the second table.
+original = cases["Default"]
+heading = "Annual billing\n\n"
+if original.count(heading) == 1 and original.index(heading) > original.index("$79"):
+    without = original.replace(heading, "", 1)
+    second = without.rindex("Plan\n")
+    cases["Heading moved back"] = without[:second] + heading + without[second:]
+else:
+    print("Heading-only control skipped: different extraction order.")
+
+subprocess.run(["pdftotext", "-v"], check=True)
+print("Ollama", api("version")["version"], model)
+print("Digest", next(m["digest"] for m in api("tags")["models"] if m["name"] == model))
+print("System:", instruction)
+print("Options:", settings, "think: false")
+for name, text in cases.items():
+    print("\n---", name, "---")
+    print(text)
+    for question in questions[:1] if name in ("Ambiguous", "Complete") else questions:
+        messages = [{"role": "system", "content": instruction},
+                    {"role": "user", "content": "Text:\n" + text + "\nQuestion: " + question}]
+        result = api("chat", {"model": model, "messages": messages, "stream": False,
+                              "think": False, "options": settings})
+        print(question)
+        print(result["message"]["content"], flush=True)
+        if result.get("done_reason") == "length":
+            raise RuntimeError("Truncated response")

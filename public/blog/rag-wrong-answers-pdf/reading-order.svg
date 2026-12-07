@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="t d">
+<title id="t">Where did the words Annual billing go?</title>
+<desc id="d">In the PDF, Annual billing comes before the Premium price. In the copied text, the price comes first and Annual billing comes last.</desc>
+<rect width="720" height="720" rx="24" fill="#f2e9dc"/>
+<g font-family="Arial,sans-serif" fill="#37192b">
+<text x="44" y="67" font-size="39" font-weight="bold">In the PDF</text>
+<rect x="42" y="94" width="636" height="202" rx="15" fill="#fffdf9"/>
+<path d="M42 109q0-15 15-15h606q15 0 15 15v81H42z" fill="#185744"/>
+<text x="74" y="156" font-size="42" font-weight="bold" fill="white">Annual billing</text>
+<text x="74" y="256" font-size="38">Premium</text><text x="640" y="256" font-size="38" text-anchor="end">$79 / month</text>
+<path d="M42 352H678" stroke="#d1bfae" stroke-width="3"/>
+<text x="44" y="426" font-size="39" font-weight="bold">In the text the AI got</text>
+<rect x="42" y="454" width="636" height="202" rx="15" fill="#fffdf9"/>
+<text x="74" y="520" font-size="38">Premium</text><text x="640" y="520" font-size="38" text-anchor="end">$79 / month</text>
+<path d="M42 560H678v81q0 15-15 15H57q-15 0-15-15z" fill="#883b24"/>
+<text x="74" y="622" font-size="42" font-weight="bold" fill="white">Annual billing</text>
+</g></svg>

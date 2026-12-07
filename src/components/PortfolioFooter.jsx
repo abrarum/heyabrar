@@ -1,6 +1,7 @@
 import Link from "next/link"
+import LanguageSwitch from "@/components/LanguageSwitch"
 
-export default function PortfolioFooter() {
+export default function PortfolioFooter({ blogPairs }) {
   return (
     <footer className="portfolio-footer">
       <p>© 2026 HeyAbrar</p>
@@ -13,6 +14,7 @@ export default function PortfolioFooter() {
         </Link>
         <Link href="/#contact">Contact</Link>
       </div>
+      <LanguageSwitch footer blogPairs={blogPairs} />
     </footer>
   )
 }

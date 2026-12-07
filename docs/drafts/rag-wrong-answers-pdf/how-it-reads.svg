@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 850" role="img" aria-labelledby="title desc">
+<title id="title">How a PDF becomes an answer</title>
+<desc id="desc">Five steps connect a PDF to an answer. In this example the annual heading moved at step two, before storage, search or the model.</desc>
+<rect width="720" height="850" rx="24" fill="#f3ece1"/>
+<g font-family="Arial, sans-serif" fill="#37192b">
+<text x="38" y="62" font-family="Georgia, serif" font-size="44">How a PDF becomes an answer</text>
+<path d="M68 156V714" stroke="#aa9988" stroke-width="4"/>
+<g fill="#185744"><circle cx="68" cy="151" r="33"/><circle cx="68" cy="452" r="33"/><circle cx="68" cy="601" r="33"/><circle cx="68" cy="750" r="33"/></g>
+<rect x="15" y="228" width="690" height="146" rx="20" fill="#f8d7c0"/>
+<circle cx="68" cy="300" r="33" fill="#8a351c"/>
+<g font-size="32" font-weight="bold" text-anchor="middle" fill="#fff">
+<text x="68" y="162">1</text><text x="68" y="311">2</text><text x="68" y="463">3</text><text x="68" y="612">4</text><text x="68" y="761">5</text>
+</g>
+<g font-size="34" font-weight="bold">
+<text x="124" y="131">Original PDF</text>
+<text x="124" y="277" fill="#80311b">Text extraction</text>
+<text x="124" y="431">Storage</text>
+<text x="124" y="580">Search</text>
+<text x="124" y="729">AI answer</text>
+</g>
+<g font-size="29">
+<text x="124" y="170">“Annual billing” sits above</text><text x="124" y="204">the $79 price.</text>
+<text x="124" y="316">In our test, that heading moved</text><text x="124" y="350">below the price.</text>
+<text x="124" y="470">The app saves the text in</text><text x="124" y="504">shorter passages.</text>
+<text x="124" y="619">The app picks passages that</text><text x="124" y="653">match the question.</text>
+<text x="124" y="768">The model uses those passages</text><text x="124" y="802">to write a reply.</text>
+</g>
+</g>
+</svg>

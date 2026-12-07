@@ -1,0 +1,171 @@
+pdftotext version 26.04.0
+Copyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
+Ollama 0.32.15 qwen3.5:4b
+Digest 2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd
+System: Answer the question using only the supplied text. If the text does not establish the answer, say what is missing. Use one short sentence.
+Options: {'temperature': 0, 'seed': 42, 'num_predict': 128} think: false
+
+--- Default ---
+HeyAbrar
+
+PDF TEST
+
+/
+
+01 OF 01
+
+Plan prices
+USD per account. Both plans include support.
+
+Monthly billing
+Plan
+
+Basic
+
+Premium
+
+Monthly price
+
+$49
+
+$99
+
+Plan
+
+Basic
+
+Premium
+
+Monthly price
+
+$39
+
+$79
+
+Annual billing
+
+Annual billing means you pay for 12 months up front.
+
+Fictional prices for testing document search.
+heyabrar.com/blog/rag-wrong-answers-pdf
+
+
+What does Premium cost if I pay month to month?
+The Premium plan costs $99 per account when billed monthly.
+What is the monthly cost of Premium if I pay for a year up front?
+The text does not provide the specific annual cost, only stating that annual billing means paying for 12 months up front.
+What does Basic cost if I pay month to month?
+The Basic plan costs $49 per account when billed monthly.
+What is the monthly cost of Basic if I pay for a year up front?
+The text does not provide the specific annual cost, only stating that annual billing means paying for 12 months up front.
+
+--- Layout ---
+HeyAbrar                                           PDF TEST   /   01 OF 01
+
+
+
+
+Plan prices
+USD per account. Both plans include support.
+
+
+
+  Monthly billing
+
+  Plan                                    Basic         Premium
+
+
+  Monthly price                           $49           $99
+
+
+
+
+  Annual billing
+
+  Plan                                    Basic         Premium
+
+
+  Monthly price                           $39           $79
+
+
+Annual billing means you pay for 12 months up front.
+
+
+
+
+Fictional prices for testing document search.
+heyabrar.com/blog/rag-wrong-answers-pdf
+
+What does Premium cost if I pay month to month?
+The Premium plan costs $99 per account when billed monthly.
+What is the monthly cost of Premium if I pay for a year up front?
+The monthly cost of Premium with annual billing is $79.
+What does Basic cost if I pay month to month?
+The Basic plan costs $49 per account when billed monthly.
+What is the monthly cost of Basic if I pay for a year up front?
+The monthly cost of Basic with annual billing is $39.
+
+--- Ambiguous ---
+Premium costs $99 per month. Premium costs $79 per month.
+What does Premium cost if I pay month to month?
+The text provides conflicting prices for Premium, stating both $99 and $79 per month.
+
+--- Complete ---
+Premium costs $99 per month when paid monthly. It costs $79 per month only when a full year is paid up front.
+What does Premium cost if I pay month to month?
+Premium costs $99 per month when paid monthly.
+
+--- Heading moved back ---
+HeyAbrar
+
+PDF TEST
+
+/
+
+01 OF 01
+
+Plan prices
+USD per account. Both plans include support.
+
+Monthly billing
+Plan
+
+Basic
+
+Premium
+
+Monthly price
+
+$49
+
+$99
+
+Annual billing
+
+Plan
+
+Basic
+
+Premium
+
+Monthly price
+
+$39
+
+$79
+
+Annual billing means you pay for 12 months up front.
+
+Fictional prices for testing document search.
+heyabrar.com/blog/rag-wrong-answers-pdf
+
+
+What does Premium cost if I pay month to month?
+The Premium plan costs $99 per account when billed monthly.
+What is the monthly cost of Premium if I pay for a year up front?
+The monthly cost of Premium when paying annually is $79.
+What does Basic cost if I pay month to month?
+The Basic plan costs $49 per account when billed monthly.
+What is the monthly cost of Basic if I pay for a year up front?
+The monthly cost of Basic when paying for a year up front is $39.

@@ -28,6 +28,17 @@ Inspect at least one source aimed at the same reader and decision. Search in the
 Use technical references to check facts. Avoid copying their structure into a buying guide.
 If no suitable example exists, record the gap and work from the buyer's question.
 
+HOW MUCH TECHNICAL DETAIL TO INCLUDE
+
+Explain the fix in everyday language first. Show what changes and how the reader can tell it worked.
+Name a technique when the name helps someone ask an engineer for the change, compare proposals or investigate further.
+Use a short phrase or a sentence where the fix appears. Skip labels that simply make the advice sound technical.
+For example, give each promotion a start and end date and let search return only offers valid on the order date.
+That is a useful place to name metadata filtering. The dates and the rule do the explaining.
+There is no quota. Some sections and entire articles need no specialist terms.
+During review, read past each new term. If the action is unclear without it, rewrite the explanation.
+Then ask what the name adds. Cut it if the reader gains nothing. Record meaningful choices in Editorial decisions.
+
 OPENING AND EXAMPLES
 
 Give a useful answer within the first 100 words. State the situation, what to do first and what could change that advice.
@@ -90,7 +101,13 @@ https://neilpatel.com/blog/ai-seo/
 https://neilpatel.com/blog/search-engine-trends/
 The AI SEO guide uses early takeaways, tool screenshots, FAQs, a consulting invitation and an author bio.
 The trends article explains its methodology and places charts beside the claims they support.
-Apply it by opening with a recommendation, illustrating the hard step and answering the objection that remains.
+Recent examples credited to Neil Patel, reviewed December 2026
+https://neilpatel.com/blog/substack/ (November 25) explains the benefit and who can start before showing setup screens.
+https://neilpatel.com/blog/ubersuggest-vs-semrush/ (November 23) turns a list of options into a decision based on budget and needs.
+https://neilpatel.com/blog/right-keywords-seo/ (November 21) questions a familiar assumption and uses a household product to make the search example concrete.
+For HeyAbrar, start with a situation the reader recognizes. Ask the question they would naturally ask next, then answer it directly.
+Keep paragraphs short when the idea is simple. Put a visual beside the exact step it clarifies.
+Use a takeaway list only when it saves the reader time. Avoid repeated sales prompts, copied phrasing and unsupported promises.
 For a Shopify integration guide, show what an operator sees when a warehouse rejects an order.
 A useful FAQ would ask whether retrying can send the same order twice.
 
@@ -143,6 +160,22 @@ The agency describes interviewing specialists about customer workflows and track
 Use the buyer's actual friction, the workaround, its consequences and the decision that led to a change.
 Ask Abrar for the missing engineering detail if the story depends on it.
 This is a vendor-reported campaign. Its conversion results are not a forecast for HeyAbrar.
+
+READ THE WHOLE PAGE AS ONE READER
+
+Start with an empty outline. Write down what brought this person here and what they should be able to do when they leave.
+Compare the openings, section order and endings of the last two relevant posts, or as many as exist.
+Choose the shape that fits this question. Reuse a structure only when it still helps. Never add novelty for its own sake.
+The review checks apply to every draft. Every body component is optional, including diagrams, FAQs, tools, tables and downloads.
+Start with prose. For each addition, ask what readers can now see, decide or do that was harder without it.
+Keep the clearest explanation once. A short article with no special blocks is a complete article.
+
+Read the rendered page from the preview card through the automatic footer without clicking anything.
+Can the reader solve the original problem in that order? Cut side trips, repeated conclusions and pitches the template already supplies.
+At every link, finish “I would click here now because...” in the reader’s words.
+Show essential evidence inline. Keep citations for claims that need verification and label optional evidence by what the reader can check.
+A file used to produce the article can stay in working notes. Only offer it when opening it serves a reader task at that point.
+Record the shape, comparison with recent posts and cuts in Editorial decisions. Include the end-to-end reading result in Usability check.
 
 CHOOSE A FORMAT BY READER NEED
 
@@ -221,13 +254,44 @@ If sources cannot be verified, leave the review pending. Keep findings in the br
 After the rendered review below, run the recording and validation commands in docs/blog-publishing.txt.
 A new revision requires a fresh comparison. Reuse verified sources from this same task when still applicable.
 
+THREE REQUIRED CHECKS / EVERY EDITION AND REVISION
+
+Run these while planning the opening, then again after the competitive pass on the rendered page.
+A technical audience can still be new to this particular problem.
+Use the same checks for the blog card, description and cover as for the introduction.
+
+1. Zero-context reader
+Read only the title, description, cover and opening. Hide the brief and everything below.
+Can a newcomer name the situation, what was expected, what actually happened and why it matters?
+State the first useful action in ordinary words. Clear up any unexplained pronoun or object.
+Show the symptom before naming its cause. A teaser must make sense even if the reader never clicks.
+Record the reader's one-sentence account and any assumption you removed.
+
+2. Knowledge sequencing
+Read top to bottom. For each section, write down the question the previous section raised.
+Show how the process normally works before showing the failure. Explain each term before it does explanatory work.
+Do not introduce a fix in the description or cover if the reader needs the article to decipher it.
+Move supporting implementation details below the practical answer. Merge sections that answer the same question.
+Record the dependency you checked, what came first and what you moved, defined or omitted.
+
+3. Illustration comprehension
+Inspect the actual cover at card size and every diagram on mobile and desktop in reading order.
+Give each a five-second glance using only what a reader already knows at that point.
+Write its single takeaway without referring to later prose. Check labels, units, reading order and visual emphasis.
+A cover should show the situation. Save mechanisms for later. Label paraphrases and distinguish examples from observations.
+If the point takes a tutorial, simplify, move or remove the visual. Verify alt text and captions after changes.
+Record the takeaway for each visual and any correction. Identify this as editorial judgment unless real readers were tested.
+
 COMPREHENSION REVIEW / REQUIRED BEFORE RELEASE
 
 Read the rendered page without the brief. Spend 30 seconds on the cover, opening and headings. State the advice in the reader's words.
 Check that the opening answers the question, then read the rest and answer the brief's comprehension test using only the article.
 Try the first action. Check that the most important visual or download makes sense on mobile without extra explanation.
 If the reader needs unexplained knowledge, an engineer to translate the advice or a sales call to get value, revise and repeat.
-Write three specific observations in the brief after the review. Leave them blank while unresolved. Clear them after substantive changes.
+Record all six observations in the brief. Leave unresolved fields empty and clear stale findings after changes to the copy or visuals.
+  Zero-context reader: what a newcomer understands from the opening alone.
+  Knowledge sequencing: what the reader must understand before the next idea.
+  Illustration comprehension: the quick takeaway from each visual and the mobile inspection result.
   Reader takeaway: answer the comprehension test and name the first action in plain language.
   Decision exception: identify a specific situation that changes the advice.
   Usability check: describe what you tried, what the visual or resource communicated and any correction made.

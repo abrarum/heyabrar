@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 626" role="img" aria-labelledby="t d">
+<title id="t">From your PDF to an AI reply</title>
+<desc id="d">You upload a PDF. The app copies the text and saves it in sections. When you ask a question, the app finds relevant sections and the AI uses them to answer.</desc>
+<rect width="720" height="626" rx="24" fill="#f3ece1"/>
+<path d="M65 64V551" stroke="#b7a395" stroke-width="4"/>
+<g fill="#185744"><circle cx="65" cy="65" r="32"/><circle cx="65" cy="185" r="32"/><circle cx="65" cy="305" r="32"/><circle cx="65" cy="425" r="32"/><circle cx="65" cy="545" r="32"/></g>
+<g font-family="Arial,sans-serif" font-size="34">
+<g fill="#fff" font-weight="bold" text-anchor="middle">
+<text x="65" y="77">1</text><text x="65" y="197">2</text><text x="65" y="317">3</text><text x="65" y="437">4</text><text x="65" y="557">5</text>
+</g>
+<g fill="#37192b">
+<text x="124" y="77">You upload a PDF.</text>
+<text x="124" y="197">The app copies the text.</text>
+<text x="124" y="297">It saves the text in</text><text x="124" y="337">short sections.</text>
+<text x="124" y="417">You ask a question. The app</text><text x="124" y="457">finds the relevant sections.</text>
+<text x="124" y="537">The AI uses those sections</text><text x="124" y="577">to write its answer.</text>
+</g></g></svg>

@@ -1,0 +1,45 @@
+# HeyAbrar | Reproduce the PDF reading-order test
+# Save this file as price_test.py beside plan-prices.pdf.
+# Requires Python 3.9+ and Poppler's pdftotext on your PATH.
+# Run: python3 price_test.py
+# Uses only the local sample. No model, network request or API key.
+# This deliberately simple reader is tailored to the two sample tables.
+# It expects headings before rows, Basic first, then Premium.
+from pathlib import Path
+import re
+import subprocess
+
+pdf = Path(__file__).with_name("plan-prices.pdf")
+subprocess.run(["pdftotext", "-v"], check=True)
+expected = {
+    ("Monthly", "Basic"): "$49",
+    ("Monthly", "Premium"): "$99",
+    ("Annual", "Basic"): "$39",
+    ("Annual", "Premium"): "$79",
+}
+pattern = r"(Monthly|Annual) billing\b|Monthly price\s+(\$\d+)\s+(\$\d+)"
+
+for mode in ([], ["-layout"]):
+    print("\nEXTRACTION", mode or "default")
+    raw = subprocess.check_output(["pdftotext", *mode, str(pdf), "-"])
+    text = raw.decode("utf-8")
+    print(text)
+    # Only the table region, excluding the explanatory footer.
+    tables = text.split("Annual billing means")[0]
+    group = None
+    prices = {}
+    collisions = []
+    for heading, basic, premium in re.findall(pattern, tables):
+        if heading:
+            group = heading
+            continue
+        for plan, price in [("Basic", basic), ("Premium", premium)]:
+            key = (group, plan)
+            if key in prices:
+                collisions.append((key, prices[key], price))
+            # Deliberate failure mode. Never silently overwrite in production.
+            prices[key] = price
+    print("Overwrites:", collisions)
+    for key, price in expected.items():
+        print(*key, "expected", price, "got", prices.get(key, "missing"))
+    print("Correct lookups:", sum(prices.get(k) == v for k, v in expected.items()), "of 4")

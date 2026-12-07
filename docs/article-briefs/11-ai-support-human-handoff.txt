@@ -1,0 +1,85 @@
+HEYABRAR / 11 / Batch 4
+Which support tickets should an AI agent hand to a human?
+/blog/ai-support-human-handoff
+Category and service: ai-agents
+Case study: /work/ai-guest-assistant
+Commercial destination: /#contact (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Support manager seeing risky replies or repeated explanations. Decide when to transfer a conversation and what the next person needs.
+Primary query: AI chatbot human handoff
+Secondary language: AI customer support escalation rules, WhatsApp bot handover
+Operations playbook. Product docs explain settings. Give a vendor-independent test pack covering missing identity, unsupported requests and repeat contacts.
+
+EVIDENCE
+J127 wanted automated order responses. J209 required WhatsApp scheduling with CRM integration. They establish workflow scope, not observed escalation rates.
+23 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+READER PROFILE
+Mode: Operator
+Reader: Support manager handling repeat contacts and risky replies. Can change team procedures without writing code.
+Question: When should the assistant stop replying and bring in a person?
+Short answer: Transfer cases when identity, authority or the answer is uncertain. Send only the context staff need and give each transfer an owner.
+First action: Have two team members route the same difficult ticket and compare their reasons.
+Comprehension test: Can the manager name the owner and minimum information needed when identity is uncertain?
+
+WORKING OUTLINE
+1. Show a customer repeating a request
+2. Identify when to stop
+3. Draft a short handoff note
+4. Name the receiving team and fallback
+5. Check reopened cases
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Show a completed handoff note and two contrasting tickets. Give the support lead 20 fictional tickets with expected action, reason and owner to rehearse with staff. Exclude real guest data.
+Check current helpdesk and WhatsApp messaging documentation. Test the routing rubric with a reviewer. Revisit quarterly.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+What if no person is available?
+Should a customer request always trigger escalation?
+
+Proof and next action
+Use the guest assistant’s escalation design. Preserve the reporting period if citing resolution rates. Invite a review of anonymized failures.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/agent-or-workflow
+/blog/n8n-vs-custom-code
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+Manage Fin AI Agent's escalation guidance and rules | Intercom Help
+https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules
+
+Conversational Fin experience | Intercom Help
+https://www.intercom.com/help/en/articles/11433030-conversational-fin-experience
+
+Human Handoff Chatbot: What Actually Works - TideReply
+https://app.tidereply.com/blog/human-handoff-chatbot
+
+AI Customer Support Automations & AI Workflows | Zapier
+https://zapier.com/automations/customer-service-success/conversational-support/ai-customer-support
+
+AI-to-Human Handoff for Customer Support | Hyperloop
+https://hyperloop.so/features/support/needs-attention
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1:
+Competitor 2:
+Competitor 3:
+Competitor advantage:
+Reader advantage:
+Firsthand evidence:
+Unanswered questions:
+Offer fit:
+Editorial decisions:
+Reviewed revision:
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway:
+Decision exception:
+Usability check:
+Zero-context reader:
+Knowledge sequencing:
+Illustration comprehension:

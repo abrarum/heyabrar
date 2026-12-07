@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Ist der Expressversand kostenlos?</title>
+<desc id="d">Laut Versandbedingungen kostet der Expressversand 12 €. Der Chatbot sagt, er sei kostenlos.</desc>
+<rect width="1200" height="675" fill="#f2e9dc"/>
+<g font-family="Arial,sans-serif">
+<rect x="66" y="62" width="1068" height="291" rx="30" fill="#fffdf8"/>
+<path d="M125 110h42l22 22v56h-64zM167 110v22h22M139 151h35m-35 17h23" fill="none" stroke="#185744" stroke-width="6" stroke-linejoin="round"/>
+<text x="222" y="168" font-size="52" font-weight="bold" fill="#185744">Versandbedingungen</text>
+<text x="118" y="277" font-size="74" font-family="Georgia,serif" fill="#37192b">Expressversand</text>
+<text x="1066" y="258" text-anchor="end" font-size="77" font-weight="bold" fill="#185744">12 €</text>
+<path d="M96 388H1104Q1134 388 1134 418V572Q1134 602 1104 602H206L136 642V602H96Q66 602 66 572V418Q66 388 96 388" fill="#40182f"/>
+<text x="119" y="464" fill="#f7cd9b" font-size="48" font-weight="bold">Antwort des Chatbots</text>
+<text x="114" y="556" fill="#fffaf3" font-size="69" font-family="Georgia,serif">Expressversand ist kostenlos.</text>
+</g></svg>
