@@ -6,6 +6,7 @@ export default function PortfolioFooter() {
       <p>© 2026 HeyAbrar</p>
       <div>
         <Link href="/">Home</Link>
+        <Link href="/blog">Blog</Link>
         <Link href="/work">Selected work</Link>
         <Link href="/shopify-custom-app-development">
           Shopify app development

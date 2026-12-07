@@ -8,6 +8,7 @@ export default function PortfolioHeader() {
         HeyAbrar
       </Link>
       <nav className="portfolio-nav" aria-label="Primary navigation">
+        <Link href="/blog">Blog</Link>
         <Link href="/work">Selected work</Link>
         <PlatformMenu
           triggerClassName="portfolio-platform-trigger"

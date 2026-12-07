@@ -912,8 +912,14 @@ textarea:focus-visible {
     font-size: 11px;
   }
 
-  .portfolio-nav > a:first-child {
-    display: none;
+  .portfolio-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .portfolio-nav, .portfolio-footer > div {
+    flex-wrap: wrap;
+    gap: 10px 14px;
   }
 
   .portfolio-nav .portfolio-nav-cta {

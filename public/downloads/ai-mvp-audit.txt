@@ -1,0 +1,62 @@
+HEYABRAR  /  SHOULD I FIX MY APP OR START OVER?
+
+Use this sheet during a call with a developer. Open it in a text editor
+and save a copy for each proposal. Keep customer names and private data out.
+
+1. BEFORE THE CALL
+
+Example
+Customer task      Book the last appointment on Tuesday at 10.
+Problem            Two people get a confirmation for one opening.
+What to keep       Reminders, cancellation links and attendance history.
+A successful fix   Only one customer gets the slot. The other can pick
+                   another time. The trainer sees one booking.
+
+Your app
+Customer task      _________________________________________________
+Problem or goal    _________________________________________________
+What to keep       _________________________________________________
+A successful fix   _________________________________________________
+
+2. DURING THE CALL
+
+Ask for a demonstration. Note what you saw and what remains uncertain.
+What could happen to a customer? ____________________________________
+What should we pause, if anything? __________________________________
+What is the smallest safe fix? ______________________________________
+Where else does this problem occur? _________________________________
+What evidence would rule out a repair? _______________________________
+
+3. COMPARE THE SAME WORK
+
+Use one currency. Write "included", "not needed" or "unknown" where
+appropriate. Ask about every unknown before adding up the totals.
+Under PARTIAL, price replacing just the feature that keeps failing.
+
+                                   REPAIR      PARTIAL     FULL REBUILD
+Development                        __________  __________  __________
+Move and verify records            __________  __________  __________
+Test existing features             __________  __________  __________
+Support during the switch          __________  __________  __________
+Other one-time costs               __________  __________  __________
+TOTAL TO GO LIVE                   __________  __________  __________
+
+Time until ready                   __________  __________  __________
+Time customers lose access         __________  __________  __________
+Monthly running costs              __________  __________  __________
+Cost of the next planned change    __________  __________  __________
+Who can restore the old version?   __________  __________  __________
+
+4. BEFORE YOU SIGN
+
+Compare only options that meet the same safety and customer needs.
+If the issue affects most of the app, ask about replacing it in stages.
+If the evidence is unclear, agree on a small paid investigation first.
+
+Decision and reason     _____________________________________________
+Question still open     _____________________________________________
+Who will answer it?     _____________________________________________
+What will we test?      _____________________________________________
+Who will check it?      _____________________________________________
+
+heyabrar.com/blog/ai-mvp-audit

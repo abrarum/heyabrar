@@ -1,0 +1,91 @@
+HEYABRAR / 01 / Pilot A / buying guide
+Should You Fix or Rebuild Your AI-Built App?
+/blog/ai-mvp-audit
+Category and service: ai-architecture
+Case study: /work/marc-o-polo-cms-migration
+Commercial destination: /#contact (check src/lib/topics.mjs at release)
+
+BUYER AND SEARCH INTENT
+Founder with a working AI-built SaaS demo and a proposed rewrite. Commission a review, repair or rebuild.
+Primary query: AI MVP audit checklist
+Secondary language: Lovable app review, AI architecture audit, rebuild or repair
+Buying guide. Audit lists and technical due diligence guides compete here. Start with the founder’s spending decision. The app can serve any industry and need not sell AI features.
+
+EVIDENCE
+J539 explicitly wanted a review first for a Lovable SaaS with Supabase, Pinecone and Claude. J569 wanted existing components finished. Different jobs justify different engagements.
+173 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
+
+Additional buyer or community context
+Before you launch your Lovable app, here are the things I would double check
+https://www.reddit.com/r/lovable/comments/1usk7tx/before_you_launch_your_lovable_app_here_are_the/
+
+READER PROFILE
+Mode: Founder
+Reader: No coding knowledge. Has built a working app with AI tools and received a rebuild quote.
+Question: Am I about to pay to rebuild something I could keep?
+Short answer: Ask for a demonstration of what fails and a smaller repair estimate. Consider a rebuild when shared problems make separate fixes more expensive or unsafe.
+First action: Ask the developer to demonstrate the problem and price a smaller fix.
+Comprehension test: Can the founder challenge a rebuild quote without knowing how the app stores bookings?
+
+WORKING OUTLINE
+1. Compare a repair with a rebuild first
+2. Show a booking made twice and what the owner can observe
+3. Explain what would justify replacing more of the app
+4. Compare two proposals including migration and downtime
+5. Give the founder questions to send before signing
+
+ORIGINAL WORK REQUIRED BEFORE PUBLICATION
+Give the founder a copyable request for evidence, a smaller fix, cost and a way to confirm success. Show one answer that would change the decision. Keep technical findings optional.
+Verify any access or security claims against current provider guidance. Keep security detail out of the opening. Use a cover that explains the decision without a billing example.
+No proposed experiment or asset is complete merely because it appears here.
+
+Reader questions
+Can an audit be done without production access?
+What distinguishes an audit from a rewrite quote?
+
+Proof and next action
+Use Marc O’Polo for testing a proposed replacement and MintFit for preserving a workflow. Neither was a Lovable rescue. Invite a second opinion with a redacted quote.
+The template supplies the closing case study and CTA. Avoid repeating them in the body.
+
+Related pages to link once published
+/blog/rag-wrong-answers-pdf
+/blog/ai-saas-mvp-cost
+
+SEARCH LANDSCAPE / RESEARCH LEADS
+Check at least one source written for this reader before using technical references for verification.
+Founder perspectives to inspect first
+https://www.ironforge.co/blog/what-to-do-with-your-ai-built-mvp
+https://sdh.global/blog/development/ai-built-mvp-audit-refactor-rewrite/
+
+Technical background
+AI Architecture Audit Checklist: What to Review | ElegantMind
+https://www.elegantmind.ai/blog/ai-architecture-audit-checklist
+
+What Should Teams Test in an AI Architecture Review Checklist in 2026? | designedbyai.io
+https://designedbyai.io/knowledge/what_should_teams_test_in_an_ai_architecture_review_checklist_in_2026.php
+
+Technical audit checklist for startups · Elie Chaaban
+https://eliechaaban.com/blog/technical-audit-checklist-startups/
+
+The Enterprise Checklist for AI App Builders | Automo
+https://automo.build/learn/the-enterprise-checklist-for-ai-app-builders
+
+How to Evaluate AI/ML Development Partners: A Technical Audit Checklist?
+https://dianapps.com/blog/how-to-evaluate-ai-ml-development-partners/
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://www.milanparmar.com/blog/fix-or-rebuild-a-lovable-app Separates partial replacement from moving off Lovable and discusses continued editing.
+Competitor 2: https://www.ironforge.co/blog/what-to-do-with-your-ai-built-mvp Explains what a paid review delivers and why a line-item quote helps.
+Competitor 3: https://sdh.global/blog/development/ai-built-mvp-audit-refactor-rewrite/ Gives founders observable warning signs and a decision matrix.
+Competitor advantage: Milan shows Lovable-specific handover choices. SDH helps founders recognize a problem before a quote arrives.
+Reader advantage: A founder can check one appointment, compare two quotes with the same scope, and send a prepared request for proof.
+Firsthand evidence: src/lib/work.js documents the 48-hour Marc O’Polo prototype and 37-storefront migration, plus the MintFit vocabulary issue. Neither establishes a Lovable rescue or a typical timeline.
+Unanswered questions: Covered ongoing edits, account continuity, partial replacement and stopping repeated prompts. Detailed migration procedures belong in a developer guide.
+Offer fit: Request an independent second opinion on the quote via the homepage contact section. No fixed price or turnaround promised.
+Editorial decisions: Added seven symptoms with urgency, verified platform references and a prototype test. Omitted generic rebuild price ranges because the proposals need comparable scope.
+Reviewed revision: c8ab56c8004c3b517f9e5488d790ee693660712dd9714ba87a2dd55d6ac2ff37
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway: Challenge a rebuild quote by asking to see the failure, comparing the confirmations with the calendar, and pricing a safe fix or replacement of just that calendar.
+Decision exception: If privacy failures affect search, reminders and downloads, pause rollout and test whether a shared repair works before comparing wider replacement options.
+Usability check: Editorial browser review at 320, 390 and 1440 px. Tried the repair and partial rebuild choices, downloaded the three-option worksheet and checked the FAQ, checklist and contact destination. Shortened the CTA so the arrow stays on one line at 320 px. No external reader test.

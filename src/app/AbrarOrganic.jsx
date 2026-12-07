@@ -290,7 +290,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             { label: "Process",      href: "#process" },
             { label: "Services",     href: "#services" },
           ].map(({ label, href }) => (
-            <a key={label} href={href} onClick={(e) => handleSectionNav(e, href)} style={{ fontSize: isMobile ? 11 : 12, letterSpacing: "0.08em", textTransform: "uppercase", color: B.muted, textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
+            <a key={label} href={href} onClick={href.startsWith("#") ? (e) => handleSectionNav(e, href) : undefined} style={{ fontSize: isMobile ? 11 : 12, letterSpacing: "0.08em", textTransform: "uppercase", color: B.muted, textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
               {label}
             </a>
           ))}
@@ -303,11 +303,12 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             }}
           />
           {[
+            { label: "Blog", href: "/blog" },
             { label: "About", href: "#about" },
             { label: "References", href: "#reviews" },
             { label: "Contact",      href: "#contact" },
           ].map(({ label, href }) => (
-            <a key={label} href={href} onClick={(e) => handleSectionNav(e, href)} style={{ fontSize: isMobile ? 11 : 12, letterSpacing: "0.08em", textTransform: "uppercase", color: B.muted, textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
+            <a key={label} href={href} onClick={href.startsWith("#") ? (e) => handleSectionNav(e, href) : undefined} style={{ fontSize: isMobile ? 11 : 12, letterSpacing: "0.08em", textTransform: "uppercase", color: B.muted, textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
               {label}
             </a>
           ))}
@@ -1204,6 +1205,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         <div style={{ display: "flex", gap: 24, flexWrap: "wrap", width: isMobile ? "100%" : "auto" }}>
           {[
             { label: "Selected work", href: "/work" },
+            { label: "Blog", href: "/blog" },
             { label: "Shopify app development", href: "/shopify-custom-app-development" },
             { label: "Contact", href: "#contact" },
           ].map((l) => (
