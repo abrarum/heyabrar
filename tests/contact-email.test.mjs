@@ -16,6 +16,7 @@ const environment = {
 
 test("builds a trusted SES message for each contact form", () => {
   const cases = [
+    ["rag", "RAG consulting - audit enquiry"],
     ["general", "Abrar portfolio lead message"],
     ["feasibility", "Abrar portfolio - Free Feasibility Review"],
     ["shopify", "Shopify custom app development - feasibility review"],

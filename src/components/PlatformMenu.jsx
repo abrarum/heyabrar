@@ -5,6 +5,12 @@ import { useEffect, useId, useRef, useState } from "react"
 import styles from "./PlatformMenu.module.css"
 
 export const PLATFORMS = [
+  { href: "/#services", title: "All services" },
+  {
+    href: "/rag-consulting",
+    title: "RAG consulting",
+    description: "Improve chatbot answers and search",
+  },
   {
     href: "/shopify-custom-app-development",
     title: "Shopify",
@@ -16,7 +22,7 @@ const CLOSE_GRACE_MS = 150
 
 export default function PlatformMenu({
   platforms = PLATFORMS,
-  label = "Platforms",
+  label = "Services",
   currentPath,
   triggerClassName = "",
   triggerStyle,

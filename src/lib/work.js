@@ -520,6 +520,7 @@ const WORK_ITEMS = [
     },
     platform: {
       name: "RAG and semantic search",
+      href: "/rag-consulting",
     },
     summary:
       "I redesigned retrieval across two million ADAC documents, separating tables, legal guidance, vehicle tests, and editorial content into strategies that raised benchmark precision from 61% to 84%.",
@@ -599,8 +600,8 @@ const WORK_ITEMS = [
       title: "Need retrieval that works beyond a polished demo?",
       description:
         "I can help benchmark the corpus, design the retrieval architecture, and build answer controls around the evidence your users actually need.",
-      label: "Discuss your RAG system",
-      href: "/#contact",
+      label: "Explore the RAG audit",
+      href: "/rag-consulting",
     },
   },
   {

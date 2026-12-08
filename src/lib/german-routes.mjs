@@ -35,6 +35,7 @@ export const topicPath = key => "/de/blog/thema/" + topicSlug(key)
 
 export const localizedPaths = {
   "/": "/de",
+  "/rag-consulting": "/de/rag-beratung",
   "/work": "/de/projekte",
   "/shopify-custom-app-development": "/de/shopify-app-entwicklung",
   ...Object.fromEntries(Object.keys(projects).map(key => ["/work/" + key, projectPath(key)])),

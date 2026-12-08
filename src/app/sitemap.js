@@ -4,7 +4,7 @@ import { germanPath, topicPath } from "@/lib/german-routes.mjs"
 
 export default function sitemap() {
   const base = "https://heyabrar.com"
-  const pages = ["/", "/work", "/shopify-custom-app-development", ...WORK.map(w => "/work/" + w.slug)]
+  const pages = ["/", "/work", "/rag-consulting", "/shopify-custom-app-development", ...WORK.map(w => "/work/" + w.slug)]
   const entries = pages.flatMap(path => [
     { url: path === "/" ? base : base + path },
     { url: base + germanPath(path) },

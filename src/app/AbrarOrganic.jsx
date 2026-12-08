@@ -297,7 +297,6 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
           {[
             { label: "Selected Work", href: "#case-studies" },
             { label: "Process",      href: "#process" },
-            { label: "Services",     href: "#services" },
           ].map(({ label, href }) => (
             <a key={label} href={href} onClick={href.startsWith("#") ? (e) => handleSectionNav(e, href) : undefined} style={{ fontSize: isMobile ? 11 : 12, letterSpacing: "0.08em", textTransform: "uppercase", color: B.muted, textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
               {label}
@@ -1215,6 +1214,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
           {[
             { label: "Selected work", href: "/work" },
             { label: "Blog", href: "/blog" },
+            { label: "RAG consulting", href: "/rag-consulting" },
             { label: "Shopify app development", href: "/shopify-custom-app-development" },
             { label: "Contact", href: "#contact" },
           ].map((l) => (

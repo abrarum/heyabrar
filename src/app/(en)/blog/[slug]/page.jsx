@@ -131,7 +131,7 @@ export default async function Post({ params }) {
             teams from design through deployment.
           </p>
           <Link className="journal-action" href={href}>
-            {p.ctaLabel || label} →
+            {p.service === "rag" ? label : p.ctaLabel || label} →
           </Link>
         </article>
       </div>

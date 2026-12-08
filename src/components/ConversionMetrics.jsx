@@ -39,13 +39,14 @@ export default function ConversionMetrics() {
         record("blog_cta_click", url.pathname + url.hash)
       if (url.hostname === "cal.com") {
         const section = link.closest("section")
-        const placement =
-          route(location.pathname) === "/shopify-custom-app-development"
+        const placement = link.dataset.calNamespace === "rag"
+          ? "rag"
+          : route(location.pathname) === "/shopify-custom-app-development"
             ? "shopify"
             : section?.id || (section ? "hero" : "other")
         record(
           "booking_click",
-          ["hero", "about", "contact", "shopify"].includes(placement)
+          ["hero", "about", "contact", "shopify", "rag"].includes(placement)
             ? placement
             : "other",
         )
@@ -74,6 +75,8 @@ export default function ConversionMetrics() {
         record("booking_confirmed", "homepage")
       else if (e.detail?.event === "shopify_cal_bookingSuccessfulV2")
         record("booking_confirmed", "shopify")
+      else if (e.detail?.event === "rag_cal_bookingSuccessfulV2")
+        record("booking_confirmed", "rag")
     }
     window.addEventListener("article-read", read)
     document.addEventListener("click", click, true)

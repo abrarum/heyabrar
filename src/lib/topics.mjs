@@ -9,7 +9,7 @@ export const topics = {
 export const offers = {
   "ai-product-development": ["/#contact", "Discuss your AI product"],
   "ai-architecture": ["/#contact", "Review your architecture"],
-  rag: ["/#contact", "Improve your AI search accuracy"],
+  rag: ["/rag-consulting", "Explore the RAG audit"],
   "ai-agents": ["/#contact", "Discuss your AI agent"],
   shopify: ["/shopify-custom-app-development", "Discuss your Shopify app"],
   "ai-automation": ["/#contact", "Automate your workflow"],

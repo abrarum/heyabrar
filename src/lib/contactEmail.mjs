@@ -7,6 +7,7 @@ const DEFAULT_FROM_EMAIL = "info@heyabrar.com"
 const DEFAULT_TO_EMAIL = "info@heyabrar.com"
 
 const FORM_SUBJECTS = Object.freeze({
+  rag: "RAG consulting - audit enquiry",
   general: "Abrar portfolio lead message",
   feasibility: "Abrar portfolio - Free Feasibility Review",
   shopify: "Shopify custom app development - feasibility review",

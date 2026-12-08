@@ -8,6 +8,8 @@ const { blogPairs, germanPosts } = JSON.parse(fs.readFileSync("src/lib/posts.jso
 const hasGermanBlog = germanPosts.length > 0
 const files = [
   "lib/topics.mjs",
+  "app/(en)/rag-consulting/page.jsx",
+  "app/(en)/rag-consulting/Enquiry.jsx",
   ...["Library.jsx", "ArticleBody.jsx", "layout.jsx", "page.jsx", "[slug]/page.jsx",
     "page/[number]/page.jsx", "topic/[topic]/page.jsx", "feed.xml/route.js"
   ].map(file => "app/(en)/blog/" + file),
@@ -82,7 +84,7 @@ for (const f of files) {
       if (key === "/de" && field === "href") value = "/"
       else if (
         n.value === "/" ||
-        /^\/(work(?:\/|$)|#|shopify-custom-app-development)/.test(key)
+        /^\/(work(?:\/|$)|#|rag-consulting|shopify-custom-app-development)/.test(key)
       ) {
         const [route, fragment] = key.split("#")
         value = germanPath(route) + (fragment ? "#" + fragment : "")

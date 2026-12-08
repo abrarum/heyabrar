@@ -1,6 +1,7 @@
 const CONTACT_ENDPOINT = "/api/abrar-contact"
 
 export const CONTACT_FORM_TYPES = Object.freeze({
+  RAG: "rag",
   GENERAL: "general",
   FEASIBILITY: "feasibility",
   SHOPIFY: "shopify",
