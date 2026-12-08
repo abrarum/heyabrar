@@ -8,7 +8,6 @@ import {
   ArrowDown,
   ArrowRight,
   Check,
-  ExternalLink,
   ShieldCheck,
 } from "lucide-react"
 import {
@@ -143,7 +142,7 @@ export default function ShopifyLanding({ testimonials }) {
           <p className={styles.heroLead}>
             Work directly with Abrar on product strategy, architecture, embedded admin UX, GraphQL integrations, Shopify Functions, billing, AI workflows, infrastructure, launch, and long-term operation.
           </p>
-          <p className={styles.heroProof}>Founding AI engineer behind Krafted AI - built from scratch to $18K MRR and 530 active users.</p>
+          <p className={styles.heroProof}>I designed and built Krafted AI’s Shopify app. It reached $18K in monthly recurring revenue and 530 active users.</p>
           
           <div className={styles.heroActions}>
             <BookingLink placement="hero" className={styles.primaryButton}>
@@ -233,7 +232,7 @@ export default function ShopifyLanding({ testimonials }) {
             <p className={styles.eyebrow}>Flagship Shopify case study</p>
             <h2>Krafted AI went from product strategy to $18K MRR.</h2>
           </div>
-          <p>Founding AI Engineer responsible for product strategy, architecture, end-to-end product development, and deployment.</p>
+          <p>I defined the launch scope, designed the architecture and built the Shopify app, from importing product data to publishing the finished storefront.</p>
         </div>
 
         <div className={styles.metricGrid}>
@@ -263,10 +262,9 @@ export default function ShopifyLanding({ testimonials }) {
         </div>
 
         <div className={styles.kraftedFooter}>
-          <p><strong>5.0 on the Shopify App Store</strong> from 5 public reviews, checked August 4, 2026.</p>
+          <p>Krafted AI is currently unavailable in the Shopify App Store. The case study shows how merchants used the app, from the first product link to the published storefront.</p>
           <div>
-            <a href="https://apps.shopify.com/krafted-ai" target="_blank" rel="noreferrer">View App Store listing <ExternalLink size={15} aria-hidden="true" /></a>
-            <Link href="/work/krafted-ai-shopify-app">Read the full case study <ArrowRight size={15} aria-hidden="true" /></Link>
+            <Link href="/work/krafted-ai-shopify-app#screenshots">See the app screenshots <ArrowRight size={15} aria-hidden="true" /></Link>
             <BookingLink placement="krafted" className={styles.goldButton}>Discuss your Shopify app</BookingLink>
           </div>
         </div>

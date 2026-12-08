@@ -4,7 +4,8 @@ import path from "node:path"
 import { parse } from "@babel/parser"
 const dict = JSON.parse(fs.readFileSync("src/locales/de.json", "utf8"))
 const missing = new Set()
-const hasGermanBlog = JSON.parse(fs.readFileSync("src/lib/posts.json", "utf8")).germanPosts.length > 0
+const { blogPairs, germanPosts } = JSON.parse(fs.readFileSync("src/lib/posts.json", "utf8"))
+const hasGermanBlog = germanPosts.length > 0
 const files = [
   "lib/topics.mjs",
   ...["Library.jsx", "ArticleBody.jsx", "layout.jsx", "page.jsx", "[slug]/page.jsx",
@@ -82,8 +83,10 @@ for (const f of files) {
       else if (
         n.value === "/" ||
         /^\/(work(?:\/|$)|#|shopify-custom-app-development)/.test(key)
-      )
-        value = key.startsWith("/#") ? "/de" + key.slice(1) : germanPath(key)
+      ) {
+        const [route, fragment] = key.split("#")
+        value = germanPath(route) + (fragment ? "#" + fragment : "")
+      }
       if (key === "https://heyabrar.com/shopify-custom-app-development")
         value = "https://heyabrar.com" + germanPath("/shopify-custom-app-development")
       if (key === "@/lib/routes.mjs" || key === "./routes.mjs")
@@ -94,7 +97,7 @@ for (const f of files) {
       )
         value = key.replace("@/", "@/generated-de/")
       if ((hasGermanBlog || f.includes("/blog/")) && /^\/blog(?:\/|$)/.test(key))
-        value = key === "/blog/page/" ? "/de/blog/seite/" : "/de" + key
+        value = blogPairs[key] ?? (key === "/blog/page/" ? "/de/blog/seite/" : "/de" + key)
       if (key === "./blog.css") value = "@/app/(en)/blog/blog.css"
       if (key.endsWith(".module.css"))
         value = "@/" + path.posix.join(path.dirname(f), key)
@@ -116,7 +119,7 @@ for (const f of files) {
   for (const [a, b, v] of changes.sort((a, b) => b[0] - a[0]))
     out = out.slice(0, a) + v + out.slice(b)
   out = out
-    .replace(" case study | Abrar", " | Projekt von Abrar")
+    .replace('import { posts } from "@/lib/posts.json"', 'import { germanPosts as posts } from "@/lib/posts.json"')
     .replaceAll(" out of 5 stars", " von 5 Sternen")
     .replaceAll(" screenshot gallery", " – Bildergalerie")
     .replaceAll(": Link to ", ": Link zu ")

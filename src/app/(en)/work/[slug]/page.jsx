@@ -6,6 +6,7 @@ import { notFound } from "next/navigation"
 import PortfolioFooter from "@/components/PortfolioFooter"
 import PortfolioHeader from "@/components/PortfolioHeader"
 import { getWorkBySlug, WORK } from "@/lib/work"
+import { posts } from "@/lib/posts.json"
 import { getWorkGallery } from "@/lib/workMedia"
 
 
@@ -22,15 +23,15 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `${study.shortTitle} case study | Abrar`,
-    description: study.summary,
+    title: study.seo.title,
+    description: study.seo.description,
     alternates: {
       languages: languagesFor("/work/" + study.slug),
       canonical: projectPath(study.slug),
     },
     openGraph: {
-      title: study.title,
-      description: study.summary,
+      title: study.seo.title,
+      description: study.seo.description,
       type: "article",
       images: [
         {
@@ -53,17 +54,19 @@ export default async function WorkDetailPage({ params }) {
   const currentIndex = WORK.findIndex((item) => item.slug === study.slug)
   const nextStudy = WORK[(currentIndex + 1) % WORK.length]
   const gallery = getWorkGallery(study.slug)
+  const guide = posts.find((post) => post.caseStudy === study.slug && post.status === "published")
 
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: study.title,
-    description: study.summary,
+    description: study.seo.description,
     image: study.featuredImageUrl,
     author: {
       "@type": "Person",
-      name: "Abrar",
-      url: "https://heyabrar.com",
+      "@id": "https://heyabrar.com/#abrar",
+      name: "Abrar Ahmed",
+      url: "https://heyabrar.com/#about",
     },
     mainEntityOfPage: "https://heyabrar.com" + projectPath(study.slug),
   }
@@ -165,11 +168,16 @@ export default async function WorkDetailPage({ params }) {
               {study.contribution.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
+              {guide && (
+                <Link className="text-link" href={"/blog/" + guide.slug}>
+                  {guide.title} <span aria-hidden="true">→</span>
+                </Link>
+              )}
             </section>
           </div>
 
           {gallery && (
-            <section className="work-gallery" aria-labelledby="work-gallery-title">
+            <section className="work-gallery" id="screenshots" aria-labelledby="work-gallery-title">
               <div className="work-gallery-heading">
                 <div>
                   <p className="portfolio-eyebrow">{gallery.eyebrow}</p>
@@ -251,7 +259,7 @@ export default async function WorkDetailPage({ params }) {
 
           <blockquote className="work-reflection">
             <p>{study.reflection}</p>
-            <cite>Abrar</cite>
+            <cite><Link href="/#about">Abrar Ahmed</Link></cite>
           </blockquote>
 
           {study.cta && (

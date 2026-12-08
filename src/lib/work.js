@@ -2,21 +2,21 @@ import { projectPath } from "./routes.mjs"
 const WORK_ITEMS = [
   {
     slug: "krafted-ai-shopify-app",
+    seo: {
+      title: "AI Shopify App Development | Krafted AI",
+      description: "I built a Shopify app that turned a product link into a storefront merchants could edit and publish. Krafted AI reached $18,000 in monthly recurring revenue.",
+    },
     title: "One product link in. A Shopify storefront out.",
     shortTitle: "Krafted AI",
     client: "Krafted AI",
     industry: "AI-powered commerce",
-    role: "Founding AI Engineer",
+    role: "Independent AI Product Architect & Engineer",
     platform: {
       name: "Shopify",
       href: "/shopify-custom-app-development",
     },
     summary:
-      "I joined Krafted AI as the founding AI engineer and built the product from scratch - from product strategy and system architecture to the Shopify app, AI workflows, infrastructure, and production deployment. It grew from zero to $18,000 MRR with 530 active users.",
-    website: {
-      name: "Shopify App Store",
-      href: "https://apps.shopify.com/krafted-ai",
-    },
+      "For Krafted AI, I designed and built a Shopify app that turns a product link into a storefront. Merchants can review the generated copy and images before publishing. The app reached $18,000 in monthly recurring revenue and 530 active users.",
     featuredImageUrl:
       "https://cdn.sanity.io/images/10hjydtp/production/19116776369d13bbaab00a71d90a703c9f2ebb79-2222x1240.png",
     featuredImageAlt:
@@ -27,18 +27,18 @@ const WORK_ITEMS = [
       { value: "530", label: "active users" },
     ],
     highlightsNote:
-      "Commercial and usage figures are from Krafted AI's internal product analytics for the approved reporting period.",
+      "Krafted AI is currently unavailable in the Shopify App Store. These figures come from the first three months after launch. The screenshots below show the app in use.",
     contextLabel: "Product premise",
     contextTitle: "Make launching a store feel like one action",
     context: [
       "Krafted AI turns a product link into a branded, publish-ready Shopify storefront. Behind that single action is a workflow that extracts inconsistent marketplace data, understands the product, generates copy and images, composes the page, applies plan entitlements, and publishes into Shopify.",
       "The hard problem was not making a model produce something plausible. It was making the complete system predictable enough for merchants to trust with a live store.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Built from scratch, end to end",
     contribution: [
-      "I was hired as the founding AI engineer and owned product strategy, architecture, implementation, and deployment. This was a greenfield build, not an existing application I was brought in to adjust.",
-      "I shaped the launch scope, designed the domain model and generation workflow, built the embedded Shopify experience and backend services, integrated the AI and commerce systems, and took the product into production.",
+      "I defined the product strategy and designed the architecture for Krafted AI. I then built and launched the first version in three months.",
+      "I designed the data model that connects supplier information to the AI workflow. I also built the backend services and the interface merchants use to review and publish their storefront inside Shopify.",
     ],
     decisionEyebrow: "Architecture",
     decisionTitle: "Where model output stops and engineering starts",
@@ -101,6 +101,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "cryptozilla-mobile-wallet",
+    seo: {
+      title: "Non-Custodial Mobile Wallet Development | Cryptozilla",
+      description: "I built the mobile security features for Cryptozilla. More than 90% of users who started backing up their recovery phrase finished the process.",
+    },
     title: "Self-custody without sacrificing the mobile experience.",
     shortTitle: "Cryptozilla",
     client: "Cryptozilla",
@@ -130,7 +134,7 @@ const WORK_ITEMS = [
       "I owned work across the React Native application, secure key lifecycle, native platform behaviour, and the interaction problems created by screenshot protection.",
       "The hardest part was not implementing each requirement independently. It was resolving cases where a security control changed the rendering or gesture behaviour of otherwise stable UI code.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Owned the mobile security boundary",
     decisionEyebrow: "Architecture",
     decisionTitle: "Security controls had to survive real interaction",
@@ -201,6 +205,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "bsi-incident-reporting-platform",
+    seo: {
+      title: "Secure Incident Reporting Platform | BSI",
+      description: "How I built identity checks, encrypted reporting and deadline tracking for the German Federal Office for Information Security’s incident reporting platform.",
+    },
     title: "Every incident transition had to stand up to an audit.",
     shortTitle: "BSI MIP",
     client: "German Federal Office for Information Security (BSI)",
@@ -234,7 +242,7 @@ const WORK_ITEMS = [
       "I owned engineering work around workflow integrity, identity, encrypted payload handling, and operational edge cases across the platform.",
       "The engineering standard was shaped by federal infrastructure, formal penetration testing, and the requirement that audit evidence remain tamper-evident.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Engineered auditability into the platform",
     decisionEyebrow: "Architecture",
     decisionTitle: "Legal obligations became state-machine invariants",
@@ -305,6 +313,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "ai-guest-assistant",
+    seo: {
+      title: "Multilingual WhatsApp AI Assistant for Hospitality",
+      description: "How a WhatsApp assistant identified the right guest and property across 60+ locations and handed complex questions to staff.",
+    },
     title: "The right property context before the first WhatsApp reply.",
     shortTitle: "AI guest assistant",
     client: "Confidential short-term rental operator",
@@ -334,7 +346,7 @@ const WORK_ITEMS = [
       "I owned the session-routing logic, property-context pipeline, multilingual conversation flow, caching strategy, and escalation controls.",
       "The central engineering problem was the 45-millisecond decision before generation: deciding which operational context could safely be attached to a new conversation.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Built the context and escalation layer",
     decisionEyebrow: "Architecture",
     decisionTitle: "Identity and context were resolved before generation",
@@ -396,6 +408,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "talentfilter-ai-screening",
+    seo: {
+      title: "AI Candidate Screening and Interview Analysis | TalentFilter",
+      description: "How I combined video interviews and adaptive assessments in TalentFilter so hiring teams could review the evidence behind each evaluation.",
+    },
     title: "Three evaluation layers. No black-box hiring score.",
     shortTitle: "TalentFilter",
     client: "Confidential enterprise HR technology company",
@@ -425,7 +441,7 @@ const WORK_ITEMS = [
       "I owned work across the structured evaluation pipeline, audio and video quality controls, adaptive-exam model, and recruiter-facing intelligence brief.",
       "The design treated model output as reviewable evidence. Scores, reasons, confidence, and source quality travelled together through the system.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Made model output reviewable",
     decisionEyebrow: "Architecture",
     decisionTitle: "Evidence travelled with every score",
@@ -489,6 +505,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "adac-rag-semantic-search",
+    seo: {
+      title: "RAG Optimization Across 2 Million Documents | ADAC",
+      description: "I changed how ADAC searched tables, legal guidance and vehicle tests. Retrieval precision rose from 61% to 84% on its benchmark.",
+    },
     title: "Two million documents, retrieved with their structure intact.",
     shortTitle: "ADAC RAG",
     client: "ADAC",
@@ -522,7 +542,7 @@ const WORK_ITEMS = [
       "I owned work across corpus classification, chunking and retrieval strategy, reranking, answer guardrails, and the text-to-speech delivery path.",
       "The initial benchmark made the architectural mistake visible: two million indexed documents were not useful when the relevant passage structure had been destroyed during chunking.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Rebuilt retrieval around document structure",
     decisionEyebrow: "Architecture",
     decisionTitle: "Retrieval quality began with corpus architecture",
@@ -585,6 +605,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "sandoz-global-web-platform",
+    seo: {
+      title: "Pharmaceutical Web Platform for 100+ Markets | Sandoz",
+      description: "How I helped Sandoz teams manage translations, medical reviews and country-specific publishing approvals on one global web platform.",
+    },
     title: "One publishing platform for more than 100 regulated markets.",
     shortTitle: "Sandoz",
     client: "Sandoz Group AG",
@@ -618,7 +642,7 @@ const WORK_ITEMS = [
       "I owned work across the headless content architecture, market-variant model, approval workflow, search experience, and performance and accessibility controls.",
       "The architecture treated approval state as part of the content model rather than a process tracked outside the publishing system.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Encoded regulation into the publishing model",
     decisionEyebrow: "Architecture",
     decisionTitle: "Approval state belonged in the content model",
@@ -681,6 +705,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "mpidr-scientist-migration",
+    seo: {
+      title: "Mapping Researcher Migration with Scopus Data | MPIDR",
+      description: "How I used eight million Scopus records to distinguish researchers with similar names and track moves between countries for MPIDR.",
+    },
     title: "Eight million publications turned into migration evidence.",
     shortTitle: "MPIDR",
     client: "Max Planck Institute for Demographic Research",
@@ -714,7 +742,7 @@ const WORK_ITEMS = [
       "I owned the out-of-core data pipeline, author disambiguation, affiliation-change rules, gender-inference ensemble, and reproducible research environment.",
       "The goal was not merely to produce a dataset. Every transformation and modelling choice had to be rerunnable and inspectable by researchers.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Built the reproducible research pipeline",
     decisionEyebrow: "Architecture",
     decisionTitle: "Scientific claims required reproducible transformations",
@@ -778,6 +806,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "curvetrace-bezier-detection",
+    seo: {
+      title: "Detecting Bézier Curves in Maritime Images | CurveTrace",
+      description: "How I detected partially hidden curves in noisy maritime images and tested the computer vision system on a new set of 5,000 images.",
+    },
     title: "Detecting Bézier curves where polylines were not enough.",
     shortTitle: "CurveTrace",
     client: "Fraunhofer Institute for Computer Graphics Research",
@@ -811,7 +843,7 @@ const WORK_ITEMS = [
       "I owned the geometric detection pipeline, curvature-aware sampling, Levenberg-Marquardt refinement, occlusion recovery, benchmark generation, and Python and ROS integrations.",
       "The work focused on measuring the geometric property directly rather than relying on gradient orientation as an unreliable proxy.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Built the detector and its benchmark",
     decisionEyebrow: "Architecture",
     decisionTitle: "Evaluation and detection advanced together",
@@ -874,6 +906,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "mintfit-ai-coaching",
+    seo: {
+      title: "AI Workout Planning Software for Fitness Coaches | MintFit",
+      description: "I built MintFit to draft a training plan in under five minutes using each client’s history, assessment and the studio’s own exercise names.",
+    },
     title: "AI coaching that speaks the studio's own language.",
     shortTitle: "MintFit",
     client: "Mint Condition Fitness",
@@ -907,7 +943,7 @@ const WORK_ITEMS = [
       "I built the coach workspace, schema-driven assessments, AI program generator, client-aware assistant, retrieval layer, and managed AWS backend.",
       "The product kept the coach in control: AI generated a structured first draft, while a fast editing and drag-and-drop layer made review easier than starting from an empty plan.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Built the coaching platform end to end",
     decisionEyebrow: "Architecture",
     decisionTitle: "Domain knowledge had to shape generation",
@@ -971,6 +1007,10 @@ const WORK_ITEMS = [
   },
   {
     slug: "marc-o-polo-cms-migration",
+    seo: {
+      title: "Storyblok CMS Migration for 37 Storefronts | Marc O’Polo",
+      description: "How I tested a Storyblok prototype before migrating 37 storefronts in six languages to a shared set of content components.",
+    },
     title: "Thirty-seven storefronts migrated in fourteen days.",
     shortTitle: "Marc O'Polo",
     client: "Marc O'Polo SE",
@@ -1004,7 +1044,7 @@ const WORK_ITEMS = [
       "I owned work across the Storyblok component model, Nuxt storefront integration, migration tooling, visual-editor workflow, and coordination between content and frontend workstreams.",
       "A working prototype changed the decision from a theoretical platform debate into a side-by-side comparison of real editorial work.",
     ],
-    contributionLabel: "My ownership",
+    contributionLabel: "What I delivered",
     contributionTitle: "Proved and delivered the migration",
     decisionEyebrow: "Architecture",
     decisionTitle: "A prototype turned platform risk into evidence",
@@ -1096,7 +1136,7 @@ export const FEATURED_CASE_STUDIES = {
   hero: homepageStudy(
     "krafted-ai-shopify-app",
     "From a product link to a Shopify storefront",
-    "As Krafted AI’s founding AI engineer, I built the app that turns a product link into a storefront merchants can review and publish. The product reached $18K in monthly recurring revenue with 530 active users."
+    "I designed and built Krafted AI’s Shopify app so merchants could turn a product link into a storefront, review it and publish it. The app reached $18K in monthly recurring revenue with 530 active users."
   ),
   more: [
     homepageStudy(

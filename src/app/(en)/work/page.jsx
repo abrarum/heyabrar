@@ -7,9 +7,9 @@ import PortfolioHeader from "@/components/PortfolioHeader"
 import { WORK } from "@/lib/work"
 
 export const metadata = {
-  title: "Selected work | Abrar",
+  title: "AI Development & Software Engineering Case Studies | HeyAbrar",
   description:
-    "Selected AI, full-stack, mobile, and platform engineering work by Abrar, with the constraints, decisions, and outcomes behind each system.",
+    "Explore how Abrar Ahmed built a Shopify app, improved search across two million documents and helped fitness coaches draft training plans in minutes.",
   alternates: {
     canonical: "/work", languages: languagesFor("/work"),
   },
@@ -22,7 +22,7 @@ export default function WorkPage() {
       <main>
         <section className="work-index-hero">
           <p className="portfolio-eyebrow">Selected work</p>
-          <h1>Systems are easiest to judge by the decisions inside them.</h1>
+          <h1>AI and software projects I’ve built</h1>
           <p className="work-index-intro">
             These case studies focus on my contribution, the constraints that
             shaped the architecture, and what changed after the work shipped.

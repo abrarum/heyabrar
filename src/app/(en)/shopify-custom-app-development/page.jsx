@@ -10,7 +10,7 @@ import { CAL_EMBED_BOOTSTRAP } from "@/lib/calEmbedBootstrap.mjs"
 
 const title = "Shopify Custom App Development | Abrar"
 const description =
-  "Principal-level Shopify custom app development by Abrar. Embedded apps, integrations, AI workflows, launch, and long-term ownership, proven at $18K MRR."
+  "I build custom Shopify apps and integrations for merchants and software teams. See how I built Krafted AI and get a feasibility review for your project."
 const socialImage = "/work-media/krafted/02-page-builder.jpg"
 
 export const metadata = {
@@ -51,9 +51,9 @@ export default function ShopifyCustomAppDevelopmentPage() {
       {
         "@type": "Person",
         "@id": "https://heyabrar.com/#abrar",
-        name: "Abrar",
+        name: "Abrar Ahmed",
         url: "https://heyabrar.com/",
-        jobTitle: "Founding AI Engineer",
+        jobTitle: "Independent AI Product Architect & Engineer",
         knowsAbout: [
           "Shopify custom app development",
           "Shopify integrations",

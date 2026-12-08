@@ -13,14 +13,14 @@ const nord = localFont({
 export const metadata = {
   metadataBase: new URL("https://heyabrar.com"),
   title: {
-    default: "HeyAbrar | AI and Full-stack Engineer",
+    default: "AI Product Architect & Development Consultant | HeyAbrar",
     template: "%s",
   },
   description:
-    "Portfolio of Abrar, an AI and full-stack engineer focused on production systems and thoughtful technical decisions.",
+    "Work directly with Abrar Ahmed, an independent AI engineer who builds AI products, improves RAG systems and takes prototypes into production.",
   applicationName: "HeyAbrar",
-  authors: [{ name: "Abrar", url: "https://heyabrar.com" }],
-  creator: "Abrar",
+  authors: [{ name: "Abrar Ahmed", url: "https://heyabrar.com" }],
+  creator: "Abrar Ahmed",
   publisher: "HeyAbrar",
   openGraph: {
     siteName: "HeyAbrar",

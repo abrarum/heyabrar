@@ -473,7 +473,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: `radial-gradient(ellipse at 80% 50%, ${B.gold}18, transparent 60%)`, pointerEvents: "none" }} />
         {[
           { value: "100+",       label: "Clients Served",    sub: "10 countries · since 2014" },
-          { value: "$18K", label: "Monthly recurring revenue", sub: "Krafted AI" },
+          { value: "$18K", label: "Monthly recurring revenue", sub: "Krafted AI · first three months" },
           { value: "84%", label: "Retrieval precision", sub: "ADAC benchmark, up from 61%" },
           { value: "<5 min", label: "First program draft", sub: "MintFit" },
         ].map((s, i) => (
@@ -646,7 +646,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             The Process
           </p>
           <h2 style={{ fontFamily: SERIF, fontSize: "clamp(26px,3.8vw,48px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.ink, marginBottom: "clamp(48px,6.5vw,84px)", maxWidth: 480 }}>
-            Simple, transparent,<br />no surprises.
+            How I take AI products from idea to launch
           </h2>
         </FadeIn>
         <div style={{ display: "grid", gridTemplateColumns: isTablet ? "1fr" : "repeat(3,1fr)", gap: "clamp(24px,4vw,56px)", position: "relative", zIndex: 1 }}>
@@ -681,7 +681,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         <FadeIn>
           <p style={{ fontSize: 11, letterSpacing: "0.28em", textTransform: "uppercase", color: B.primary, fontWeight: 700, marginBottom: 12 }}>Services</p>
           <h2 style={{ fontFamily: SERIF, fontSize: "clamp(28px,4vw,50px)", fontWeight: 400, letterSpacing: "-0.022em", lineHeight: 1.15, color: B.ink, marginBottom: "clamp(32px,4vw,56px)" }}>
-            How can I help?
+            AI product development and consulting
           </h2>
         </FadeIn>
         <div className="home-services">
@@ -694,6 +694,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
                 <div className="service-example">
                   <p>{service.example}</p>
                   <Link href={service.href}>{service.link} <span aria-hidden="true">→</span></Link>
+                  <Link href={service.resource.href}>{service.resource.label} <span aria-hidden="true">→</span></Link>
                 </div>
               </article>
             </FadeIn>
@@ -767,7 +768,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             </h2>
           </div>
           <div style={{ color: B.inkSoft, fontSize: "clamp(16px,1.35vw,19px)", lineHeight: 1.7 }}>
-            <p>I’m Abrar, an independent AI product architect and engineer. Since 2014, I’ve worked with over 100 clients across 10 countries. When you hire me, you work directly with me from the first design decision through launch.</p>
+            <p>I’m Abrar Ahmed, an independent AI product architect and engineer. Since 2014, I’ve worked with over 100 clients across 10 countries. When you hire me, you work directly with me from the first design decision through launch.</p>
             <p style={{ margin: "18px 0 24px" }}>I start by watching how people do the work today. At MintFit, coaches passed over technically sound AI drafts because the exercise names were unfamiliar. Building their own vocabulary into the product mattered as much as the model choice.</p>
             <a {...bookingLink} target="_blank" rel="noreferrer" style={{ color: B.primary, fontWeight: 700, textUnderlineOffset: 5 }}>Book a 20-minute call with me →</a>
           </div>

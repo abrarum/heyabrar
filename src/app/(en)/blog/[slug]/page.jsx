@@ -56,7 +56,7 @@ export default async function Post({ params }) {
       datePublished: p.publishedAt,
       dateModified: p.updatedAt || p.publishedAt,
       mainEntityOfPage: url,
-      author: { "@type": "Person", name: "Abrar", url: base + "/#about" },
+      author: { "@type": "Person", "@id": "https://heyabrar.com/#abrar", name: "Abrar Ahmed", url: base + "/#about" },
     },
     {
       "@context": "https://schema.org",
@@ -92,7 +92,7 @@ export default async function Post({ params }) {
       <h1>{p.title}</h1>
       <p>{p.description}</p>
       <small>
-        By <Link href="/#about">Abrar</Link> · <time dateTime={p.publishedAt}>{p.displayDate}</time> · {p.minutes} min
+        By <Link href="/#about">Abrar Ahmed</Link> · <time dateTime={p.publishedAt}>{p.displayDate}</time> · {p.minutes} min
         read {p.updatedAt && " · " + "Updated" + " " + p.displayUpdated}
       </small>
       <Image
@@ -126,7 +126,7 @@ export default async function Post({ params }) {
             <Link href={projectPath(study.slug)}>Read the case study →</Link>
           </blockquote>
           <p>
-            <Link href="/#about">About Abrar</Link> · Independent AI product
+            <Link href="/#about">About Abrar Ahmed</Link> · Independent AI product
             architect and engineer. I work directly with founders and software
             teams from design through deployment.
           </p>
