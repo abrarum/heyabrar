@@ -31,7 +31,12 @@ const US_PHONE_TEL = "+16507708841"
 const US_PHONE_DISPLAY = "+1 (650)-770-8841"
 const DE_PHONE_TEL = "+4917642030519"
 const DE_PHONE_DISPLAY = "017642030519"
-const BOOKING_URL = "https://cal.com/aifantry/20min?overlayCalendar=true"
+const bookingLink = {
+  href: "https://cal.com/aifantry/20min?overlayCalendar=true",
+  "data-cal-link": "aifantry/20min",
+  "data-cal-namespace": "homepage",
+  "data-cal-config": JSON.stringify({ overlayCalendar: true, layout: "month_view" }),
+}
 const FEATURED_REVIEW_PREVIEW_LENGTH = 800
 const GRID_REVIEW_PREVIEW_LENGTH = 400
 
@@ -373,7 +378,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
             <FadeIn delay={0.12}>
               <div style={{ display: "flex", gap: 12, flexWrap: "wrap", flexDirection: isMobile ? "column" : "row", alignItems: isMobile ? "stretch" : "center" }}>
                 <a
-                  href={BOOKING_URL}
+                  {...bookingLink}
                   target="_blank"
                   rel="noreferrer"
                   style={{ display: "inline-flex", justifyContent: "center", width: isMobile ? "100%" : "auto", background: B.primary, color: B.white, padding: "14px 22px", borderRadius: 50, fontSize: 14, fontWeight: 600, textDecoration: "none", letterSpacing: "0.04em", transition: "transform 0.2s ease, box-shadow 0.2s ease", border: "none", cursor: "pointer" }}
@@ -764,7 +769,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
           <div style={{ color: B.inkSoft, fontSize: "clamp(16px,1.35vw,19px)", lineHeight: 1.7 }}>
             <p>I’m Abrar, an independent AI product architect and engineer. Since 2014, I’ve worked with over 100 clients across 10 countries. When you hire me, you work directly with me from the first design decision through launch.</p>
             <p style={{ margin: "18px 0 24px" }}>I start by watching how people do the work today. At MintFit, coaches passed over technically sound AI drafts because the exercise names were unfamiliar. Building their own vocabulary into the product mattered as much as the model choice.</p>
-            <a href={BOOKING_URL} target="_blank" rel="noreferrer" style={{ color: B.primary, fontWeight: 700, textUnderlineOffset: 5 }}>Book a 20-minute call with me →</a>
+            <a {...bookingLink} target="_blank" rel="noreferrer" style={{ color: B.primary, fontWeight: 700, textUnderlineOffset: 5 }}>Book a 20-minute call with me →</a>
           </div>
         </div>
       </section>
@@ -1126,7 +1131,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
               Send me a note about the problem you&apos;re solving. We&apos;ll figure out whether I&apos;m the right fit for what you need - and if not, I&apos;ll point you somewhere better.
             </p>
             <a
-              href={BOOKING_URL}
+              {...bookingLink}
               target="_blank"
               rel="noreferrer"
               style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", background: B.gold, color: B.ink, padding: "14px 28px", borderRadius: 50, fontSize: 14, fontWeight: 700, textDecoration: "none", letterSpacing: "0.04em", marginBottom: 34 }}

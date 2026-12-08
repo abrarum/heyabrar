@@ -70,18 +70,20 @@ export default function ConversionMetrics() {
       record("generate_lead", e.detail)
     }
     function booking(e) {
-      if (e.detail?.event === "shopify_cal_bookingSuccessfulV2")
-        record("booking_confirmed")
+      if (e.detail?.event === "homepage_cal_bookingSuccessfulV2")
+        record("booking_confirmed", "homepage")
+      else if (e.detail?.event === "shopify_cal_bookingSuccessfulV2")
+        record("booking_confirmed", "shopify")
     }
     window.addEventListener("article-read", read)
     document.addEventListener("click", click, true)
     window.addEventListener("inquiry-sent", inquiry)
-    window.addEventListener("shopify-booking-event", booking)
+    window.addEventListener("cal-booking-event", booking)
     return () => {
       window.removeEventListener("article-read", read)
       document.removeEventListener("click", click, true)
       window.removeEventListener("inquiry-sent", inquiry)
-      window.removeEventListener("shopify-booking-event", booking)
+      window.removeEventListener("cal-booking-event", booking)
     }
   }, [])
   return null

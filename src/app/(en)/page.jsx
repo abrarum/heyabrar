@@ -1,4 +1,6 @@
 import { languagesFor } from "@/lib/languages"
+import Script from "next/script"
+import { CAL_EMBED_BOOTSTRAP } from "@/lib/calEmbedBootstrap.mjs"
 import AbrarOrganic from "../AbrarOrganic"
 import { FEATURED_CASE_STUDIES } from "@/lib/work"
 
@@ -7,6 +9,7 @@ const description =
   "I work directly with founders and software teams to design, build, and launch AI products, from SaaS applications to enterprise search and automation."
 
 export const metadata = {
+  verification: { google: "JRMzw1C7gVnBldRG2dwuedsUf6jZWU5JtU47o_DDcX0" },
   title,
   description,
   alternates: {
@@ -34,6 +37,7 @@ export default function HomePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profile) }} />
+      <Script id="homepage-calendar">{CAL_EMBED_BOOTSTRAP}</Script>
       <AbrarOrganic featuredCaseStudies={FEATURED_CASE_STUDIES} />
     </>
   )
