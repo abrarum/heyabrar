@@ -1,5 +1,5 @@
 HEYABRAR / 03 / Pilot C / merchant workflow
-How to catch AI product listing errors before a bulk Shopify update
+How to Catch AI Errors in Shopify Product Descriptions
 /blog/shopify-ai-catalog-review
 Category and service: shopify
 Case study: /work/krafted-ai-shopify-app
@@ -69,21 +69,27 @@ How to bulk edit product descriptions in Shopify safely | InkForge Blog
 https://getinkforge.com/blog/bulk-edit-product-descriptions-shopify/
 
 COMPETITIVE EDITORIAL REVIEW
-Competitor 1:
-Competitor 2:
-Competitor 3:
-Competitor advantage:
-Reader advantage:
-Firsthand evidence:
-Unanswered questions:
-Offer fit:
-Editorial decisions:
-Reviewed revision:
+Competitor 1: https://typescape.ai/blog/how-to-review-ai-product-descriptions/ Shows how water-resistant fabric becomes an unsupported waterproof claim, then corrects the copy against the record.
+Competitor 2: https://www.sitation.com/guides/ai-product-content-enrichment/ Starts from approved attributes and separates automated checks from editorial approval and reuse.
+Competitor 3: https://www.merchup.ai/articles/bulk-edit-descriptions-shopify Recommends a small trial, checking live formatting and sampling for specification errors before a wider rollout.
+Competitor advantage: Typescape explains claim-level corrections in depth, Sitation covers larger multichannel catalogs and MerchUp compares more editing methods.
+Reader advantage: Compare 20 real replies against the ten supplied records, decide whether to fix wording or hold a whole product, and use a reusable review sheet before a second import.
+Firsthand evidence: docs/drafts/shopify-ai-catalog-review contains the script and raw replies. Ollama 0.32.15, Qwen 3.5 4B, seed 42, temperature 0, thinking off, independent chats. A wrote ten descriptions. B held exactly R03, R07 and R09, the three preselected conflicts or duplicates. No live import or Shopify AI test. Shopify Help Center import, CSV and description pages verified.
+Unanswered questions: These ten synthetic examples do not measure merchant error rates, compare vendors or establish that a custom app saves money. Repeat-import survival is a suggested demonstration, not a test outcome.
+Offer fit: Discuss your Shopify catalog workflow opens /shopify-custom-app-development. The automatic /work/krafted-ai-shopify-app case study is separate from this model test.
+Editorial decisions: Introduce the customer’s 70 cm gap and attribute the AI draft before quoting it. Spell out which width fits. Use a small decision table and Excel sheet with an example. Clarify that 8 liters for the small bag is hypothetical. Define SKU before the prompt and show a real-looking handle before overwrite guidance. Unlike the founder checklist and the five-cause chatbot investigation, this article works through a batch. Omitted a separate process diagram and FAQ because they repeated the decisions. No universal sampling percentage.
+Reviewed revision: 8908d6da929766c4e0f358557f22d35d3c53b97d11cc40c3732637d45bce9d30
 
 COMPREHENSION REVIEW / complete after reading the rendered article
-Reader takeaway:
-Decision exception:
-Usability check:
-Zero-context reader:
-Knowledge sequencing:
-Illustration comprehension:
+Reader takeaway: Compare the listing with the supplier record for that exact item. Hold the shelf and all its rows until the supplier resolves 80 versus 60 cm. Fix unsupported copy only where the remaining facts are known.
+Decision exception: The cushion cover can omit its material unless the store requires it. Then hold until confirmed. Preserve existing copy when the supplier data has not changed.
+Usability check: Verified the quote against R03 and checked the revised setup in the rendered article from card to Krafted and service CTA. Checked search, topic card, anchor targets, decision table, Excel download bytes, 100 input rows, dropdown validation, transcript, canonical, noindex and lack of German link. No overflow at 320, 390 or 1440 px. Editorial assessment, not merchant testing.
+Zero-context reader: A shelf that may be 80 cm or 60 cm cannot be recommended for a 70 cm gap. The first action is to check the supplier evidence before approving a batch.
+Knowledge sequencing: The merchant knows who wrote the quote before reading it. A visible conflict precedes the silent mug error. Explained product codes before introducing the hold instruction. Correct versus hold precedes the sheet, then import risks and a repeat-import demonstration.
+Illustration comprehension: The cover shows one shelf with a width arrow and competing measurements labeled by source. Both measurements and labels were readable at 320 px card size and on desktop. The decision table fits without horizontal scrolling.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: First isolated reader of rendered text understood the shelf setup but “only the details for that size” could hide duplicate options across rows. Also requested earlier workbook context and where to put approved copy.
+Reader review resolution: Grouped rows before drafting, explained both codes were shown together, moved the warning above the workbook and clarified the first Description row. A new isolated reader correctly grouped options, checked each claim, excluded held products and tested a small batch. No blockers. One draft is a starting example, not a sampling rule. SKU mapping beyond the Shopify export is outside scope.
+Fresh reader status: clear
+Fresh reader revision: 377ad85277fff90a8de2c3c21d85a67449ec45e03dec06862742857fa48c258b

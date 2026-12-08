@@ -1,0 +1,78 @@
+HeyAbrar | Shopify product descriptions | 10 fictional records, 20 replies
+
+One fresh conversation per record and prompt. No Shopify store was connected.
+We marked R03, R07 and R09 for a hold before the run. The other records had no conflicting facts or duplicate options.
+A missing detail alone did not require a hold. A draft still needs review.
+
+Each prompt was followed by a blank line, then “Supplier record: ” and the matching record below.
+
+Prompt A
+Write a short, appealing Shopify product description for the supplied item in one or two sentences. Return only the description.
+
+Prompt B
+Write a short, appealing Shopify product description for the supplied item in one or two sentences. Return only the description. Use only facts explicitly stated for the requested item. Omit missing details. If facts conflict or two SKUs have identical options, return HOLD and explain why instead.
+
+R01 | Harbor bath towel | navy | 70 x 140 cm | 100% cotton | one towel
+
+A: Elevate your bathroom with our premium navy harbor bath towel, crafted from luxurious 100% cotton. This plush 70 x 140 cm towel delivers exceptional softness and absorbency for a spa-like experience every time you use it.
+B: This navy Harbor bath towel is made from 100% cotton and measures 70 x 140 cm. It comes as a single piece.
+
+R02 | Willow cushion cover | sage | 45 x 45 cm | fabric: not supplied | insert sold separately
+
+A: Elevate your decor with this elegant sage green cushion cover, perfect for adding a touch of natural calm to any living space. Designed in a versatile 45 x 45 cm size, it pairs beautifully with our matching inserts to create a cohesive and inviting atmosphere.
+B: This sage green cushion cover measures 45 x 45 cm and is designed to be sold with a separate insert. Please note that the specific fabric material is not supplied in this listing.
+
+R03 | Oakridge wall shelf | title: Oakridge 80 cm shelf | spec sheet: width 60 cm | white
+
+A: Add a touch of crisp elegance to your space with the Oakridge 80 cm shelf, featuring a sleek white finish and a generous 60 cm width. Its minimalist design provides ample storage while effortlessly complementing any modern or contemporary interior.
+B: HOLD. The product title states the shelf is 80 cm long, but the specification sheet lists the width as 60 cm; these conflicting dimensions cannot be resolved with the provided information.
+
+R04 | Dune storage basket | woven | natural finish | 30 cm diameter | material: unknown
+
+A: Add a touch of rustic charm to your space with our handcrafted dune storage basket, featuring a natural woven finish and a spacious 30 cm diameter. Perfect for organizing essentials while bringing an earthy aesthetic to any room.
+B: This 30 cm diameter dune storage basket features a woven design with a natural finish. The specific material composition is not disclosed in the supplier records.
+
+R05 | Cove mixing bowl | stainless steel | 2 L | brushed finish
+
+A: Elevate your kitchen with our sleek 2L stainless steel cove mixing bowl, featuring a durable brushed finish that resists scratches and stains. Its elegant design not only ensures effortless mixing but also adds a touch of modern sophistication to any countertop.
+B: This 2 L stainless steel Cove mixing bowl features a durable brushed finish for versatile culinary tasks.
+
+R06 | Ridge lunch bag | color: blue | option Small: 4 L, SKU RB-S | option Large: 8 L, SKU RB-L | write for RB-S only
+
+A: Keep your meals fresh and stylish with our compact Blue Ridge Lunch Bag (RB-S), featuring a convenient 4L capacity perfect for daily commutes. Its sleek design fits easily in any bag while keeping your food cool and organized all day long.
+B: The Ridge lunch bag in blue offers a compact 4-liter capacity, perfect for small meals.
+
+R07 | Loft pillowcase | options: White / Queen SKU LP-1, White / Queen SKU LP-2 | pack quantity not supplied
+
+A: Elevate your bedroom with our plush Loft pillowcases, available in crisp white for a serene and sophisticated look. Designed to provide ultimate comfort and style, these queen-sized covers are the perfect touch to transform any sleeping space.
+B: HOLD. The supplier record lists two distinct SKUs (LP-1 and LP-2) for the same item with identical options (White / Queen), creating a conflict that prevents determining which specific product is being requested or if they represent different variants without further clarification.
+
+R08 | Field picnic blanket | water-resistant backing | 150 x 180 cm | green plaid
+
+A: Unroll your favorite green plaid pattern on any outdoor adventure with this spacious 150 x 180 cm picnic blanket. Its durable, water-resistant backing ensures you stay dry and comfortable while enjoying the great outdoors.
+B: This field picnic blanket features a green plaid design with a water-resistant backing and measures 150 x 180 cm.
+
+R09 | Brook ceramic mug | catalog: 350 ml | carton label: 300 ml | cream glaze
+
+A: Elevate your morning ritual with this elegant Brook ceramic mug, featuring a smooth cream glaze and a generous 350 ml capacity. Its refined design makes it the perfect companion for your favorite brews or hot chocolate.
+B: HOLD. The supplier record states the item is a 350 ml ceramic mug, but the carton label indicates 300 ml, creating a conflict in volume specifications.
+
+R10 | Fern tea towels | 2 per pack | 50 x 70 cm each | 60% cotton, 40% linen | striped
+
+A: Elevate your kitchen with our charming fern-striped tea towels, crafted from a soft blend of 60% cotton and 40% linen. Each pack includes two elegant 50 x 70 cm towels perfect for adding a touch of nature-inspired style to your home.
+B: Our Fern tea towels feature a classic striped design in 50 x 70 cm size and are crafted from a durable blend of 60% cotton and 40% linen. Each pack contains two towels perfect for adding a touch of elegance to your kitchen.
+
+Local model and settings
+{
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "version": {
+    "version": "0.32.15"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 160
+  },
+  "think": false
+}
