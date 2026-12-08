@@ -1,0 +1,40 @@
+HEYABRAR / shopify-ki-produktbeschreibungen-pruefen
+/blog/shopify-ki-produktbeschreibungen-pruefen
+Read docs/blog-editorial.txt before drafting.
+
+READER PROFILE
+Mode: Operator
+Reader: Wer in einem Shopify-Shop Lieferantendaten importiert und Produkttexte freigibt.
+Question: Welche KI-Texte darf ich übernehmen, ohne Kunden falsche Produkteigenschaften zu versprechen?
+Short answer: Jede Angabe mit der richtigen Variante abgleichen. Bei Widersprüchen das ganze Produkt zurückstellen.
+First action: Einen Entwurf neben die Lieferantendaten legen und die Angaben einzeln prüfen.
+Comprehension test: Kann die Person beim Regal alle Zeilen aus der Importkopie nehmen und die Kissenhülle je nach Pflichtangaben richtig behandeln?
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://ecommerceki.de/ Zeigt die Prüfung an Herstellerquellen und den direkten Vergleich mit bisherigem Text vor der Freigabe.
+Competitor 2: https://lorixen.com/de/resources/shopify-csv-import-umlaute-varianten/ Erklärt gemeinsame Handles, die erste Beschreibungszeile, UTF-8 und einen Testimport mit fünf Produkten.
+Competitor 3: https://sidecarsoft.com/de/ratgeber/shopify-csv-importfehler/ Zeigt, wie man anhand der Fehlermeldung einzelne CSV-Felder prüft und vor Änderungen eine Kopie sichert.
+Competitor advantage: Lorixen behandelt das Speichern in Excel ausführlicher. Sidecar zeigt Importfehler im Detail. EcommerceKI beschreibt die Freigabe in seinem Produkt.
+Reader advantage: An zwanzig übersetzten Modellantworten prüfen Händler, wann sie eine Behauptung streichen können und wann sie das ganze Produkt vorerst auslassen müssen. Die Beispieldatei lässt sich für die nächste Lieferung nutzen.
+Firsthand evidence: Englischer Test mit Qwen 3.5 4B, zehn fiktiven Datensätzen und zwei Anweisungen. Die zweite stellte R03, R07 und R09 zurück. Kein neuer deutscher Modelllauf, kein Test mit Shopify-KI und kein Live-Import. Originalprotokoll verlinkt.
+Unanswered questions: Keine Aussage zur Fehlerquote eines echten Shops oder zur Rentabilität einer App. Individuelle Zuordnungen zu einer Warenwirtschaft erfordern eine Prüfung der konkreten Dateien.
+Offer fit: Produktdaten in meinem Shopify-Shop besprechen führt zu /de/shopify-app-entwicklung. Krafted AI ist als separates Projekt verlinkt.
+Editorial decisions: Suchabsicht KI-Produktbeschreibungen prüfen und Shopify-Import absichern. Deutsche Shopify-Hilfe für das Überschreiben und die Varianten geprüft. Die schmale Tabelle durch drei kurze Entscheidungen ersetzt. Keine zusätzliche FAQ und kein Diagramm, da der Text bereits durch die Freigabe führt.
+Reviewed revision: 553eb95f7084961cc50cf594d0d114aa06eaa3c610fdff9e07e8607a6dbf9fd1
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway: Für jede Behauptung die passende Variante prüfen. Beim Regal die Breite erfragen und sämtliche Zeilen aus der Importkopie entfernen.
+Decision exception: Den unbelegten Sortimentshinweis bei der Kissenhülle streichen. Wenn das Material verlangt wird, vor dem Import nachfragen.
+Usability check: Deutsche Blogsuche, Themenkarte, Datum, Sprunglinks, Sprachwechsel in beide Richtungen, Vorschau mit noindex, CTA und beide Downloads bei 320, 390 und 1440 px geprüft. Keine Geldbeträge im Versuch. Die belegte Krafted-Angabe bleibt in US-Dollar. Prüfliste mit 100 Eingabezeilen, drei deutschen Auswahlwerten und identischen Beispieldaten geprüft.
+Zero-context reader: Das Regal mit 60 oder 80 cm passt nur bei einer Breite von 60 cm in die 70-cm-Lücke. Vor dem Zitat sind Urheber und Übersetzung klar.
+Knowledge sequencing: Die offensichtliche Unstimmigkeit am Regal führt zur unauffälligen Mengenangabe der Tasse. SKU steht nach der Artikelnummer und HOLD ist vor dem Prompt erklärt. Erst nach der Freigabe folgt der Import.
+Illustration comprehension: Produkttitel und Datenblatt am selben Regal sind auf Karte und Titelbild lesbar. Die Zahlen und Maßeinheiten sind klar. Bei 320 px trennte die Tabelle die Entscheidungen über mehrere Zeilen. Die neue Liste ist auf Mobilgerät und Desktop gut lesbar.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: Erste unabhängige Lesung bei „Tragen Sie pro Variante eine Entscheidung ein“ unklar, ob eine einzelne freigegebene Größe für alle übernommen werden könnte. Die zweite Lesung erkannte die Prüfung pro Variante und das Zurückstellen des ganzen Produkts bei einer offenen Frage. Keine Blocker.
+Reader review resolution: Vor dem Download steht jetzt die gemeinsame Beschreibung je Produkt. Die Prüfliste verlangt die Freigabe aller Varianten. Beim Taschenbeispiel werden die geprüften Angaben zusammengeführt. Wiederholte Browserprüfung und frische Lesung erfolgreich. Beispiel und Regeln bleiben zusammen, der gemeinsame Import wird direkt vor der praktischen Anwendung erklärt. Die Testdaten sind vor dem Ergebnis als fiktiv ausgewiesen.
+Fresh reader status: clear
+Fresh reader revision: 4053660a848f109013d5b24e43573277218011e4bbb4448e816e466e4a9cd383
+
+German translation source: shopify-ai-catalog-review 8908d6da929766c4e0f358557f22d35d3c53b97d11cc40c3732637d45bce9d30
+Reviewed English source: shopify-ai-catalog-review 8908d6da929766c4e0f358557f22d35d3c53b97d11cc40c3732637d45bce9d30

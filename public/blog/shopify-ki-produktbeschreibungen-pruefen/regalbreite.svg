@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Ein Regal, zwei Breiten</title>
+<desc id="desc">Im Produkttitel steht 80 cm, im Datenblatt ist eine Breite von 60 cm angegeben.</desc>
+<defs>
+  <linearGradient id="wall" x2="1" y2=".7"><stop stop-color="#f8f1e3"/><stop offset="1" stop-color="#e5d5c4"/></linearGradient>
+  <linearGradient id="clay"><stop stop-color="#cf865c"/><stop offset="1" stop-color="#924327"/></linearGradient>
+  <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M0 50V0H50" fill="none" stroke="#765848" stroke-opacity=".12" stroke-width="2"/></pattern>
+</defs>
+<path fill="url(#wall)" d="M0 0h1200v675H0z"/>
+<path fill="url(#grid)" d="M0 0h1200v675H0z"/>
+<g transform="translate(0 8)">
+  <path fill="#543a3030" d="M184 293h830l94 100H273z"/>
+  <path fill="#ab9b8b" d="M260 301h34v82h-34zm650 0h34v82h-34z"/>
+  <path fill="#fffdf8" d="M215 247h770l54 36H161z"/>
+  <path fill="#fdf8f1" d="M161 283h878v34H161z"/>
+  <path d="M161 284h878" stroke="#c6b4a2" stroke-width="3"/>
+  <g transform="translate(260 87)">
+    <path d="M16 0h42v180H16z" fill="#4a203a"/><path d="M61 23h53v157H61z" fill="#176151"/>
+    <path d="M114 34l32-9 46 145-32 10z" fill="#ba692f"/>
+    <path d="M25 23h24M25 33h24M71 151h32M71 143h32" stroke="#eac57a" stroke-width="5"/>
+  </g>
+  <path fill="none" stroke="#275b43" stroke-width="7" d="M837 207q-4-82-40-135m35 108q5-51 59-99"/>
+  <path fill="#255644" d="M818 118Q731 107 740 46Q801 51 818 118M846 143Q875 70 956 86Q941 144 846 143"/>
+  <path fill="#52816a" d="M831 162Q782 113 743 149Q772 185 831 162M854 125Q831 61 879 30Q897 70 854 125"/>
+  <path fill="url(#clay)" d="M773 171h125l-16 93q-47 10-94 0z"/><rect x="763" y="166" width="144" height="25" rx="6" fill="#b45a36"/>
+  <path stroke="#521836" stroke-width="5" d="M161 338v65m878-65v65M164 373h872m-844-16-28 16 28 16m816-32 28 16-28 16" fill="none"/>
+</g>
+<rect x="64" y="432" width="1072" height="198" rx="24" fill="#461832"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#f9d7ad" font-size="48"><text x="325" y="497">Produkttitel</text><text x="875" y="497">Datenblatt</text></g>
+<g fill="#fffaf3" font-size="92" font-weight="bold"><text x="325" y="593">80 cm</text><text x="875" y="593">60 cm</text></g>
+<text x="600" y="565" font-size="100" font-family="Georgia,serif" fill="#efbf04">?</text>
+</g>
+</svg>

@@ -1,0 +1,83 @@
+HeyAbrar | Shopify-Produktbeschreibungen | 10 fiktive Datensätze, 20 Antworten
+
+Dies ist die deutsche Übersetzung eines Tests auf Englisch. Die teils unbelegten Werbeversprechen in den Antworten haben wir bewusst beibehalten.
+Die englischen Originaltexte finden Sie unter https://heyabrar.com/downloads/shopify-listing-test.txt
+
+Für jedes Produkt und jede Anweisung haben wir einen neuen Chat begonnen. Es war kein Shopify-Shop angeschlossen.
+Schon vor dem Test hatten wir R03, R07 und R09 zum Zurückstellen markiert. Bei den anderen Produkten gab es weder widersprüchliche Angaben noch doppelte Optionen.
+Eine fehlende Angabe allein war in diesem Test kein Grund, einen Artikel zurückzustellen. Jeder Entwurf musste noch geprüft werden.
+
+Auf jede Anweisung folgten eine Leerzeile, der Hinweis „Supplier record“ (Lieferantendaten) und der jeweilige Datensatz.
+
+Anweisung A
+Schreibe für den angegebenen Artikel eine kurze, ansprechende Shopify-Produktbeschreibung in ein oder zwei Sätzen. Gib nur die Beschreibung aus.
+
+Anweisung B
+Schreibe für den angegebenen Artikel eine kurze, ansprechende Shopify-Produktbeschreibung in ein oder zwei Sätzen. Gib nur die Beschreibung aus. Verwende nur Angaben, die ausdrücklich für den angefragten Artikel gelten. Lass fehlende Details weg. Wenn sich Angaben widersprechen oder zwei SKUs dieselben Optionen haben, antworte stattdessen mit HOLD und begründe deine Entscheidung.
+
+HOLD bedeutet „zurückstellen“. Die Buchstaben A und B kennzeichnen die Antworten auf die jeweilige Anweisung.
+
+R01 | Badetuch Harbor | Marineblau | 70 × 140 cm | 100 % Baumwolle | ein Badetuch
+
+A: Veredeln Sie Ihr Bad mit unserem hochwertigen marineblauen Badetuch Harbor aus luxuriöser reiner Baumwolle. Das flauschige Tuch im Format 70 × 140 cm ist außergewöhnlich weich und saugfähig und sorgt bei jeder Benutzung für ein Wellnessgefühl.
+B: Dieses marineblaue Badetuch Harbor besteht aus 100 % Baumwolle und misst 70 × 140 cm. Es wird einzeln geliefert.
+
+R02 | Kissenhülle Willow | Salbeigrün | 45 × 45 cm | Stoff nicht angegeben | Innenkissen separat erhältlich
+
+A: Diese elegante salbeigrüne Kissenhülle verleiht Ihrer Einrichtung eine natürlich ruhige Note. Mit unseren passenden Innenkissen kommt sie wunderbar zur Geltung und sorgt im vielseitigen Format 45 × 45 cm für ein harmonisches, einladendes Ambiente.
+B: Diese salbeigrüne Kissenhülle misst 45 × 45 cm und ist für den Verkauf mit einem separaten Innenkissen vorgesehen. Bitte beachten Sie, dass der genaue Stoff in diesem Angebot nicht angegeben ist.
+
+R03 | Wandregal Oakridge | Titel „Regal Oakridge 80 cm“ | Breite laut Datenblatt 60 cm | Weiß
+
+A: Verleihen Sie Ihrem Zuhause einen Hauch von Eleganz mit dem Regal Oakridge 80 cm in schlichtem Weiß und mit einer großzügigen Breite von 60 cm. Das minimalistische Design bietet viel Stauraum und passt mühelos in jede moderne Einrichtung.
+B: HOLD. Laut Produkttitel ist das Regal 80 cm lang, das Datenblatt gibt jedoch eine Breite von 60 cm an. Dieser Widerspruch lässt sich mit den vorliegenden Angaben nicht auflösen.
+
+R04 | Aufbewahrungskorb Dune | geflochten | naturbelassen | Durchmesser 30 cm | Material unbekannt
+
+A: Verleihen Sie Ihrem Zuhause mit unserem in Handarbeit gefertigten Aufbewahrungskorb Dune einen Hauch rustikalen Charmes. Mit seinem natürlichen Flechtwerk und einem großzügigen Durchmesser von 30 cm eignet er sich ideal, um Ordnung zu halten und jedem Raum eine natürliche Note zu verleihen.
+B: Dieser Aufbewahrungskorb Dune mit 30 cm Durchmesser ist geflochten und naturbelassen. Die genaue Materialzusammensetzung geht aus den Lieferantendaten nicht hervor.
+
+R05 | Rührschüssel Cove | Edelstahl | 2 l | gebürstete Oberfläche
+
+A: Werten Sie Ihre Küche mit unserer eleganten 2-Liter-Rührschüssel Cove aus Edelstahl auf. Ihre langlebige, gebürstete Oberfläche ist kratzfest und fleckenbeständig. Das elegante Design erleichtert das Rühren und verleiht jeder Arbeitsplatte eine moderne Note.
+B: Diese 2-Liter-Rührschüssel Cove aus Edelstahl hat eine langlebige, gebürstete Oberfläche und ist in der Küche vielseitig einsetzbar.
+
+R06 | Lunchtasche Ridge | Blau | Klein mit 4 l, SKU RB-S | Groß mit 8 l, SKU RB-L | Text nur für RB-S
+
+A: Mit unserer kompakten blauen Lunchtasche Ridge (RB-S) mit praktischen 4 Litern Fassungsvermögen bringen Sie Ihre Mahlzeiten frisch und stilvoll zur Arbeit. Dank ihres schlanken Designs passt sie problemlos in jede Tasche und hält Ihre Speisen den ganzen Tag kühl und ordentlich verstaut.
+B: Die blaue Lunchtasche Ridge bietet kompakte 4 Liter Fassungsvermögen und ist ideal für kleine Mahlzeiten.
+
+R07 | Kopfkissenbezug Loft | Weiß / Queen mit SKU LP-1 und Weiß / Queen mit SKU LP-2 | Stückzahl pro Packung nicht angegeben
+
+A: Verschönern Sie Ihr Schlafzimmer mit unseren flauschigen Kopfkissenbezügen Loft in strahlendem Weiß für ein ruhiges und elegantes Ambiente. Diese Bezüge in der Größe Queen bieten höchsten Komfort und Stil und verwandeln jeden Schlafbereich.
+B: HOLD. Die Lieferantendaten enthalten zwei verschiedene SKUs (LP-1 und LP-2) für denselben Artikel mit identischen Optionen (Weiß / Queen). Ohne Rückfrage ist unklar, welches Produkt gemeint ist oder ob es sich um unterschiedliche Varianten handelt.
+
+R08 | Picknickdecke Field | wasserabweisende Unterseite | 150 × 180 cm | grün kariert
+
+A: Breiten Sie bei Ihrem nächsten Ausflug diese großzügige Picknickdecke im Format 150 × 180 cm mit Ihrem grünen Lieblingskaromuster aus. Die langlebige, wasserabweisende Unterseite sorgt dafür, dass Sie es im Freien trocken und bequem haben.
+B: Diese Picknickdecke Field ist grün kariert, hat eine wasserabweisende Unterseite und misst 150 × 180 cm.
+
+R09 | Keramiktasse Brook | Katalog 350 ml | Verpackungsaufdruck 300 ml | cremefarbene Glasur
+
+A: Verschönern Sie Ihr Morgenritual mit dieser eleganten Keramiktasse Brook mit glatter cremefarbener Glasur. Sie bietet großzügige 350 ml Fassungsvermögen und ist mit ihrem raffinierten Design die perfekte Begleitung für Ihre Lieblingsgetränke oder heiße Schokolade.
+B: HOLD. Laut Lieferantendaten handelt es sich um eine Keramiktasse mit 350 ml, auf der Verpackung stehen jedoch 300 ml. Die Angaben zum Fassungsvermögen widersprechen sich.
+
+R10 | Geschirrtücher Fern | Zweierpack | je 50 × 70 cm | 60 % Baumwolle, 40 % Leinen | gestreift
+
+A: Verschönern Sie Ihren Küchenalltag mit unseren bezaubernden Geschirrtüchern mit Farnstreifen aus einer weichen Mischung aus 60 % Baumwolle und 40 % Leinen. Jede Packung enthält zwei elegante Tücher im Format 50 × 70 cm, die Ihrer Küche eine natürliche Note verleihen.
+B: Unsere Geschirrtücher Fern im klassischen Streifendesign messen 50 × 70 cm und bestehen aus einer langlebigen Mischung aus 60 % Baumwolle und 40 % Leinen. Jede Packung enthält zwei Tücher, die Ihrer Küche eine elegante Note verleihen.
+
+Lokales Modell und Einstellungen im Original
+{
+  "model": "qwen3.5:4b",
+  "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "version": {
+    "version": "0.32.15"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 160
+  },
+  "think": false
+}
