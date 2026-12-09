@@ -32,3 +32,9 @@ Illustration comprehension: Auf der mobilen Karte stehen 12 € und die Zusage �
 
 German translation source: rag-wrong-answers-pdf 90cc9e02c380e96183a0d45e289366d0512bd48f437ff8d0ce0223d40edde0a7
 Reviewed English source: rag-wrong-answers-pdf 90cc9e02c380e96183a0d45e289366d0512bd48f437ff8d0ce0223d40edde0a7
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: Independent German preview reader would compare the customer view, reply and model input. The earlier saved reply could sound like a sixth cause before “fünf Ursachen”. No blocker.
+Reader review resolution: The earlier check already separates display issues. Keep live copy unchanged and clarify the transition on the next edit.
+Fresh reader status: clear
+Fresh reader revision: 137b5077ceaec7ce28a5e3ce61d077a768135a62746a16ae311278b85461216d

@@ -87,3 +87,9 @@ Usability check:
 Zero-context reader:
 Knowledge sequencing:
 Illustration comprehension:
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings:
+Reader review resolution:
+Fresh reader status: pending
+Fresh reader revision:

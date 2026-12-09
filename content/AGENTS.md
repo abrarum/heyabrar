@@ -8,6 +8,9 @@ Record the shape and cuts under Editorial decisions. Never add components to sat
 Explain each fix before naming a technique. Check that the advice still works if a reader skips the technical term, and drop any label that adds no practical value.
 Run the zero-context reader, knowledge sequencing and five-second illustration checks from docs/blog-editorial.txt for each language, including after changes to art alone.
 Revise confusing material, retest it and record concrete findings in the matching brief before handoff.
+After the rendered checks, automatically run INDEPENDENT FRESH-READER REVIEW in docs/blog-editorial.txt before recording review for each language.
+Use a new agent with fork_turns="none". Give it only a neutral reader role, the rendered edition and the reader instructions.
+Resolve blockers, regenerate the preview and repeat with another new reader after changes. Never certify your own draft as an independent reader.
 Complete the rendered comprehension review and run the documented review and validation commands.
 If research is blocked, keep the draft pending and report exactly what is missing.
 Never infer permission to publish from a review.

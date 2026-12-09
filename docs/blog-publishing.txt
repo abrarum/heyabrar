@@ -20,6 +20,10 @@ Check the opening without prior context, trace the order of ideas and inspect ea
 Record Zero-context reader, Knowledge sequencing and Illustration comprehension in each edition’s brief.
 Repeat after changing the cover, diagram or card even if the article text stays the same.
 The review and release commands require these observations. They cannot judge whether the writing is clear.
+After those checks, run INDEPENDENT FRESH-READER REVIEW in docs/blog-editorial.txt with a new isolated agent.
+Record the findings, resolution and clear status only after the reader can act without missing context.
+Copy the line printed by node scripts/article.mjs reader-revision my-article for the edition that reader saw.
+Repeat independently after edits to the article, its cover, inline visuals or local downloads. The command does not perform a review.
 Preview freely while working. After the competitive and comprehension reviews, run npm run blog:review -- my-article.
 This records the current article revision against your written findings. It does not research pages, judge answers or approve publication.
 Run npm run blog:validate -- my-article before handing off a finished draft. It rejects missing or outdated reviews.

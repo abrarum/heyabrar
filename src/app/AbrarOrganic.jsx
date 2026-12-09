@@ -5,8 +5,8 @@ import Image from "next/image"
 import Link from "next/link"
 import { TESTIMONIALS } from "@/lib/testimonials"
 import { SERVICES } from "@/lib/services"
-import PlatformMenu from "@/components/PlatformMenu"
-import LanguageSwitch from "@/components/LanguageSwitch"
+import PortfolioHeader from "@/components/PortfolioHeader"
+import PortfolioFooter from "@/components/PortfolioFooter"
 import {
   CONTACT_FORM_TYPES,
   submitContactForm,
@@ -27,10 +27,6 @@ const B = {
 }
 
 const SERIF = "Georgia, 'Palatino Linotype', serif"
-const US_PHONE_TEL = "+16507708841"
-const US_PHONE_DISPLAY = "+1 (650)-770-8841"
-const DE_PHONE_TEL = "+4917642030519"
-const DE_PHONE_DISPLAY = "017642030519"
 const bookingLink = {
   href: "https://cal.com/aifantry/20min?overlayCalendar=true",
   "data-cal-link": "aifantry/20min",
@@ -43,16 +39,6 @@ const GRID_REVIEW_PREVIEW_LENGTH = 400
 function truncateReview(text, maxLength) {
   if (text.length <= maxLength) return text
   return `${text.slice(0, maxLength).trimEnd()}...`
-}
-
-function useScrolled(threshold = 60) {
-  const [scrolled, setScrolled] = useState(false)
-  useEffect(() => {
-    const h = () => setScrolled(window.scrollY > threshold)
-    window.addEventListener("scroll", h, { passive: true })
-    return () => window.removeEventListener("scroll", h)
-  }, [threshold])
-  return scrolled
 }
 
 function useBreakpoint(maxWidth) {
@@ -84,6 +70,7 @@ function FadeIn({ children, delay = 0, y = 28, style }) {
   return (
     <motion.div
       ref={ref}
+      className="home-reveal"
       style={style}
       initial={{ opacity: 0, y }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -150,6 +137,7 @@ function Field({ label, type = "text", name, value, onChange, placeholder, multi
         name={name}
         value={value}
         onChange={onChange}
+        className="home-contact-field"
         placeholder={placeholder}
         required
         suppressHydrationWarning={name === "email"}
@@ -176,15 +164,19 @@ function Field({ label, type = "text", name, value, onChange, placeholder, multi
 }
 
 export default function AbrarOrganic({ featuredCaseStudies }) {
-  const scrolled = useScrolled(60)
   const isTablet = useBreakpoint(960)
   const isMobile = useBreakpoint(640)
+  // A link from another page can scroll before the mobile columns have stacked.
+  const initialAnchorHandled = useRef(false)
+  useEffect(() => {
+    if (initialAnchorHandled.current || isTablet !== window.matchMedia("(max-width: 960px)").matches) return
+    initialAnchorHandled.current = true
+    const target = document.getElementById(window.location.hash.slice(1))
+    if (target) target.scrollIntoView({ behavior: "instant" })
+  }, [isTablet])
+
   const heroCaseStudy = featuredCaseStudies?.hero || null
   const supportingCaseStudies = featuredCaseStudies?.more || []
-  useEffect(() => {
-    document.documentElement.style.scrollBehavior = "smooth"
-    return () => { document.documentElement.style.scrollBehavior = "" }
-  }, [])
   const [form, setForm] = useState({ firstName: "", lastName: "", email: "", message: "" })
   const [formStatus, setFormStatus] = useState(null)
   const [leadForm, setLeadForm] = useState({ email: "", idea: "", users: "", budget: "", features: "" })
@@ -194,38 +186,6 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
 
   function toggleReview(id) {
     setExpandedReviewIds((prev) => ({ ...prev, [id]: !prev[id] }))
-  }
-
-  function scrollToSection(href) {
-    if (!href.startsWith("#")) return
-
-    const target = document.querySelector(href)
-    if (!target) return
-
-    const navHeight = document.querySelector("nav")?.getBoundingClientRect().height ?? 0
-    const top = window.scrollY + target.getBoundingClientRect().top - navHeight - 16
-
-    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" })
-  }
-
-  useEffect(() => {
-    const handleHashNavigation = () => {
-      if (!window.location.hash) return
-      scrollToSection(window.location.hash)
-    }
-
-    handleHashNavigation()
-    window.addEventListener("hashchange", handleHashNavigation)
-    return () => window.removeEventListener("hashchange", handleHashNavigation)
-  }, [])
-
-  function handleSectionNav(e, href) {
-    if (!href.startsWith("#")) return
-
-    e.preventDefault()
-
-    window.history.pushState(null, "", href)
-    scrollToSection(href)
   }
 
   async function handleLeadSubmit() {
@@ -267,80 +227,15 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
   return (
     <div style={{ background: B.cream, color: B.ink, overflowX: "clip", fontFamily: "var(--font-space-global)" }}>
 
-      {/* NAV */}
-      <nav
-        style={{
-          position: "fixed",
-          top: 0,
-          left: 0,
-          right: 0,
-          zIndex: 100,
-          padding: isTablet ? (isMobile ? "12px 5vw" : "14px 6vw") : "18px 8vw",
-          display: "flex",
-          alignItems: isTablet ? "flex-start" : "center",
-          justifyContent: "space-between",
-          flexWrap: "wrap",
-          rowGap: isTablet ? 10 : 0,
-          background: scrolled ? "rgba(250,247,242,0.92)" : "transparent",
-          backdropFilter: scrolled ? "blur(18px)" : "none",
-          borderBottom: scrolled ? "1px solid rgba(102,0,51,0.10)" : "1px solid transparent",
-          transition: "background 0.4s, border-bottom 0.4s",
-        }}
-      >
-        <div className="home-brand-row">
-          <Link href="/" aria-label="HeyAbrar home" style={{ display: "flex", alignItems: "center", textDecoration: "none" }}>
-            <span style={{ fontFamily: SERIF, fontSize: 24, fontWeight: 400, color: B.ink, letterSpacing: "-0.035em", lineHeight: 1 }}>HeyAbrar</span>
-          </Link>
-          <LanguageSwitch />
-        </div>
-        <div style={{ display: "flex", gap: isTablet ? 10 : "clamp(14px,1.8vw,26px)", alignItems: "center", flexWrap: "wrap", width: isTablet ? "100%" : "auto" }}>
-          {[
-            { label: "Selected Work", href: "#case-studies" },
-            { label: "Process",      href: "#process" },
-          ].map(({ label, href }) => (
-            <a key={label} href={href} onClick={href.startsWith("#") ? (e) => handleSectionNav(e, href) : undefined} style={{ fontSize: isMobile ? 11 : 12, letterSpacing: "0.08em", textTransform: "uppercase", color: B.muted, textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
-              {label}
-            </a>
-          ))}
-          <PlatformMenu
-            triggerClassName="home-platform-trigger"
-            triggerStyle={{
-              fontSize: isMobile ? 11 : 12,
-              letterSpacing: "0.08em",
-              textTransform: "uppercase",
-            }}
-          />
-          {[
-            { label: "Blog", href: "/blog" },
-            { label: "About", href: "#about" },
-            { label: "References", href: "#reviews" },
-          ].map(({ label, href }) => (
-            <a key={label} href={href} onClick={href.startsWith("#") ? (e) => handleSectionNav(e, href) : undefined} style={{ fontSize: isMobile ? 11 : 12, letterSpacing: "0.08em", textTransform: "uppercase", color: B.muted, textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
-              {label}
-            </a>
-          ))}
-          <div style={{ display: "flex", gap: 6, alignItems: "center", width: isMobile ? "100%" : "auto" }}>
-            <a
-              href="#contact"
-              onClick={(e) => handleSectionNav(e, "#contact")}
-              style={{ display: "inline-flex", justifyContent: "center", width: isMobile ? "100%" : "auto", background: B.primary, color: B.white, padding: isTablet ? "10px 18px" : "9px 22px", borderRadius: 50, fontSize: 13, letterSpacing: "0.07em", textDecoration: "none", fontWeight: 600, whiteSpace: "nowrap", transition: "transform 0.2s ease, box-shadow 0.2s ease", border: "none", cursor: "pointer" }}
-              onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-2px)"; e.currentTarget.style.boxShadow = "0 6px 18px rgba(102,0,51,0.35)" }}
-              onMouseLeave={(e) => { e.currentTarget.style.transform = "translateY(0)"; e.currentTarget.style.boxShadow = "none" }}
-            >
-              Contact me →
-            </a>
-
-          </div>
-        </div>
-      </nav>
-
+      <PortfolioHeader contactHref="#contact" />
+      <main>
       {/* HERO - introduction + engineering lens */}
       <section
         style={{
           position: "relative",
           padding: isTablet
-            ? `${isMobile ? 190 : 166}px ${isMobile ? "5vw" : "6vw"} ${isMobile ? 72 : 92}px`
-            : "clamp(134px,16vh,160px) 8vw clamp(72px,10vw,110px)",
+            ? `${isMobile ? 42 : 60}px ${isMobile ? "5vw" : "6vw"} ${isMobile ? 72 : 92}px`
+            : "clamp(54px,7vh,90px) 8vw clamp(72px,10vw,110px)",
           overflow: "hidden",
         }}
       >
@@ -758,7 +653,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         </div>
       </section>
 
-      <section id="about" aria-labelledby="about-title" style={{ background: B.cream, padding: "clamp(72px,9vw,120px) 8vw", scrollMarginTop: 150 }}>
+      <section id="about" aria-labelledby="about-title" style={{ background: B.cream, padding: "clamp(72px,9vw,120px) 8vw" }}>
         <div style={{ display: "grid", gridTemplateColumns: isTablet ? "1fr" : "1fr 1.25fr", gap: "clamp(24px,5vw,80px)", maxWidth: 1200, margin: "auto" }}>
           <div>
             <p style={{ color: B.primary, fontWeight: 700, letterSpacing: "0.22em", fontSize: 12, marginBottom: 16 }}>ABOUT ABRAR</p>
@@ -775,7 +670,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
       </section>
 
       {/* TESTIMONIALS */}
-      <section id="reviews" style={{ padding: "clamp(72px,10vw,130px) 8vw", background: B.ink, position: "relative", overflow: "hidden", scrollMarginTop: isTablet ? 120 : 110 }}>
+      <section id="reviews" style={{ padding: "clamp(72px,10vw,130px) 8vw", background: B.ink, position: "relative", overflow: "hidden" }}>
         <div aria-hidden="true" style={{ position: "absolute", top: -50, left: "2vw", fontFamily: SERIF, fontSize: "clamp(200px,28vw,380px)", color: "rgba(239,191,4,0.06)", lineHeight: 1, userSelect: "none", pointerEvents: "none" }}>&quot;</div>
         <FadeIn>
           <p style={{ fontSize: 11, letterSpacing: "0.28em", textTransform: "uppercase", color: B.gold, fontWeight: 700, marginBottom: "clamp(22px,3.2vw,40px)" }}>
@@ -1170,7 +1065,7 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
                     <Field label="Last Name"  name="lastName"  value={form.lastName}  onChange={handleChange} placeholder="Last" />
                   </div>
                   <Field label="Email" type="email" name="email" value={form.email} onChange={handleChange} placeholder="you@example.com" />
-                  <Field label="What are you building?" name="message" value={form.message} onChange={handleChange} placeholder="Tell me about your project…" multiline />
+                  <Field label="Message" name="message" value={form.message} onChange={handleChange} placeholder="How can I help?" multiline />
                   {formStatus === "error" && (
                     <p style={{ color: B.gold, fontSize: 13 }}>Something went wrong. Please try again or call me directly.</p>
                   )}
@@ -1190,45 +1085,8 @@ export default function AbrarOrganic({ featuredCaseStudies }) {
         </div>
       </section>
 
-      {/* FOOTER */}
-      <footer style={{ padding: "26px 8vw", background: B.primaryDark, color: B.white, display: "flex", alignItems: isTablet ? "flex-start" : "center", justifyContent: "space-between", flexWrap: "wrap", flexDirection: isTablet ? "column" : "row", gap: 14 }}>
-        <div style={{ display: "flex", alignItems: isMobile ? "flex-start" : "center", gap: 24, flexWrap: "wrap", flexDirection: isMobile ? "column" : "row" }}>
-          <Link href="/" style={{ color: B.white, fontFamily: SERIF, fontSize: 21, letterSpacing: "-0.03em", textDecoration: "none" }}>HeyAbrar</Link>
-          <span style={{ fontSize: 12, color: "rgba(255,255,255,0.32)", letterSpacing: "0.04em" }}>© 2026</span>
-          <a href={`tel:${US_PHONE_TEL}`} style={{ textDecoration: "none" }}
-            onMouseEnter={(e) => e.currentTarget.querySelector("span").style.color = B.white}
-            onMouseLeave={(e) => e.currentTarget.querySelector("span").style.color = "rgba(255,255,255,0.75)"}
-          >
-            <span style={{ display: "block", fontSize: 10, color: "rgba(255,255,255,0.4)", letterSpacing: "0.16em", textTransform: "uppercase", marginBottom: 2 }}>USA</span>
-            <span style={{ display: "block", fontSize: 16, fontWeight: 600, color: "rgba(255,255,255,0.75)", letterSpacing: "0.02em", transition: "color 0.2s" }}>{US_PHONE_DISPLAY}</span>
-          </a>
-          <a href={`tel:${DE_PHONE_TEL}`} style={{ textDecoration: "none" }}
-            onMouseEnter={(e) => e.currentTarget.querySelector("span").style.color = B.white}
-            onMouseLeave={(e) => e.currentTarget.querySelector("span").style.color = "rgba(255,255,255,0.75)"}
-          >
-            <span style={{ display: "block", fontSize: 10, color: "rgba(255,255,255,0.4)", letterSpacing: "0.16em", textTransform: "uppercase", marginBottom: 2 }}>Germany</span>
-            <span style={{ display: "block", fontSize: 16, fontWeight: 600, color: "rgba(255,255,255,0.75)", letterSpacing: "0.02em", transition: "color 0.2s" }}>{DE_PHONE_DISPLAY}</span>
-          </a>
-        </div>
-        <div style={{ display: "flex", gap: 24, flexWrap: "wrap", width: isMobile ? "100%" : "auto" }}>
-          {[
-            { label: "Selected work", href: "/work" },
-            { label: "Blog", href: "/blog" },
-            { label: "RAG consulting", href: "/rag-consulting" },
-            { label: "Shopify app development", href: "/shopify-custom-app-development" },
-            { label: "Contact", href: "#contact" },
-          ].map((l) => (
-            <Link
-              key={l.label}
-              href={l.href}
-              style={{ fontSize: 13, color: "rgba(255,255,255,0.32)", textDecoration: "none", letterSpacing: "0.06em" }}
-            >
-              {l.label}
-            </Link>
-          ))}
-        </div>
-        <LanguageSwitch footer />
-      </footer>
+      </main>
+      <PortfolioFooter contactHref="#contact" />
     </div>
   )
 }

@@ -51,6 +51,10 @@ Check German search, language links in both directions, self-canonicals, hreflan
 Record actual findings in the German brief, including the currency and mobile checks.
 If research or verification is blocked, report the specific gap and leave the draft pending.
 
+Run INDEPENDENT FRESH-READER REVIEW from docs/blog-editorial.txt with a new German-speaking reviewer.
+Provide only the reader role, rendered German edition and neutral review instructions. Withhold the English source and prior findings.
+Resolve blockers and repeat with a fresh reader after changes. Record the German findings, resolution, status and the line from node scripts/article.mjs reader-revision german-slug.
+Do not reuse the English review.
 Set the finished draft to review and run the following commands.
 npm run blog:review -- german-slug
 npm run blog:validate -- german-slug

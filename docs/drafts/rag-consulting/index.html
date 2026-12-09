@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>RAG Consulting &amp; Chatbot Accuracy Audits | Abrar Ahmed</title>
+<meta name="description" content="Your chatbot cites the right document but gives the wrong answer. I trace the error, recommend what to fix first and give your team tests to check the result.">
+<style>
+@font-face{font-family:Space;src:url("../../../public/fonts/space-grotesk/space-grotesk-latin.woff2") format("woff2");font-display:swap}
+:root{--wine:#660033;--ink:#1a1714;--cream:#faf7f2;--gold:#efbf04;--soft:#514841;--rule:#d9d1c7;--display:Georgia,"Palatino Linotype",serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--cream);font:17px/1.58 Space,Arial,sans-serif}
+a{color:var(--wine);font-weight:650;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #1f84b6;outline-offset:5px}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2{font:400 clamp(38px,4vw,60px)/1.06 var(--display);letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(48px,5.1vw,78px)}
+h1 em{color:var(--wine)}
+p{color:var(--soft);max-width:63ch}
+p+p{margin-top:16px}
+.wrap{width:min(1160px,88%);margin:auto}
+header,nav,.actions,footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;font-size:14px}
+header{border-bottom:1px solid var(--rule)}
+.brand{font:bold 26px var(--display);letter-spacing:-1px}
+.brand,nav a{text-decoration:none}
+nav a:hover,.brand:hover{text-decoration:underline}
+.tag{font-size:12px;line-height:1.45;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--wine);margin:0 0 20px}
+.split{display:grid;grid-template-columns: .87fr 1.13fr;gap:8%;align-items:start}
+section{padding:clamp(58px,7.5vw,112px) 0}
+.hero{grid-template-columns:1.22fr 1fr;gap:7%;align-items:center;padding:clamp(54px,6.3vw,100px) 0}
+.intro{font-size:clamp(18px,1.4vw,21px);margin:24px 0 0;max-width:49ch}
+.actions{margin-top:30px;font-size:15px;gap:18px 24px}
+.btn{display:inline-flex;gap:16px;border-radius:40px;padding:14px 22px;align-items:center;justify-content:center;background:var(--wine);color:white;text-decoration:none}
+.btn:hover{background:#470025}
+.paper{position:relative;background:white;padding:clamp(24px,3vw,44px);border:1px solid var(--rule);border-radius:6px;box-shadow:0 15px 42px #5024190c,6px 6px 0 -1px #eee6db,6px 6px 0 var(--rule)}
+.paper figcaption{display:flex;align-items:center;gap:10px;color:var(--soft);font-size:14px;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+.paper figcaption:before{content:"";width:9px;height:9px;background:var(--gold);border-radius:50%}
+.paper dt{font-weight:650;font-size:14px;margin:20px 0 4px;color:var(--wine)}
+.paper dd{font:clamp(21px,1.85vw,27px)/1.23 var(--display);letter-spacing:-.015em}
+.paper .policy{font:500 16px/1.65 Space,Arial,sans-serif;letter-spacing:0}
+mark{background:#ffec9c;padding:0 2px;color:inherit}
+.paper .total{display:flex;align-items:baseline;justify-content:space-between;margin-top:24px;padding-top:17px;border-top:1px dashed #aea396;font-weight:650;color:var(--ink);gap:12px}
+.total strong{font-size:28px;line-height:1.2;color:var(--wine)}
+.trace{border-top:1px solid var(--rule)}
+.split h2+p{margin-top:22px}
+.choices{margin-top:22px;display:flex;gap:8px;flex-wrap:wrap}
+button{background:transparent;border:1px solid #bfaeab;padding:10px 16px;font:600 15px Space,Arial,sans-serif;color:var(--wine);border-radius:28px;cursor:pointer}
+button[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:white}
+button:hover{border-color:var(--wine)}
+.reason{margin:24px 0 18px;border-left:3px solid var(--gold);padding-left:22px}
+h3,summary{font-size:20px;line-height:1.35;font-weight:650;letter-spacing:-.02em}
+h3+p{margin-top:7px}
+.minor{font-size:15px;line-height:1.55}
+.hero .minor{margin-top:14px}
+.hero .proof{border-left:3px solid var(--gold);padding-left:14px;margin-top:24px;max-width:50ch}
+.fit{border-top:1px solid var(--rule);padding:clamp(38px,4.5vw,68px) 0}
+.fit h2{font-size:clamp(34px,3.3vw,48px)}
+.fit ul{margin:0;padding-left:20px}
+.fit li{padding-left:4px}
+.fit li+li{margin-top:10px}
+.fit li::marker{color:var(--wine)}
+.case{background:#31081f;color:var(--cream)}
+.case .tag,.case a,.case strong{color:var(--gold)}
+.case strong{display:block;font:400 clamp(62px,6.5vw,94px)/1.06 var(--display);letter-spacing:-.055em;margin-bottom:12px}
+.case p{color:#eee5df}
+.case h2{font-size:clamp(32px,3vw,44px);margin-bottom:18px}
+.case a,.trace a{display:inline-block;margin-top:22px}
+.deliver{border-bottom:1px solid var(--rule)}
+.deliver li{padding:22px 0 22px 8px;border-top:1px solid var(--rule)}
+.deliver li:first-child{border:0;padding-top:0}
+.deliver li:last-child{padding-bottom:0}
+.deliver li::marker{color:var(--wine);font-weight:650}
+ol{margin:0;padding-left:25px}
+details{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;padding:20px 0;display:flex;gap:16px;justify-content:space-between;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--wine);font-size:24px;font-weight:400}
+details[open] summary:after{content:"−"}
+details p{padding-bottom:22px}
+details:first-child summary{padding-top:0}
+#contact{background:var(--wine);color:white}
+#contact .tag,#contact a{color:white}
+#contact p{color:#f8ecef}
+#contact .btn{color:var(--ink);background:var(--gold)}
+#contact .btn:hover{background:#ffdc49}
+#contact .minor{margin-top:20px}
+footer{color:var(--soft);gap:8px}
+@media(max-width:880px){
+.split{grid-template-columns:1fr;gap:30px}
+.hero{gap:40px}
+.wrap{width:min(88%,650px)}
+h1{font-size:clamp(41px,7.9vw,60px)}
+h2{font-size:clamp(34px,6vw,46px)}
+nav{gap:16px}
+.paper{padding:26px}
+}
+@media(max-width:560px){
+body{font-size:16px}
+header{gap:10px;padding:17px 0}
+nav a:not(:last-child){display:none}
+.actions{align-items:flex-start;flex-direction:column}
+h3,summary{font-size:18px}
+.paper{padding:20px}
+.tag{font-size:11px;letter-spacing:.11em}
+.choices{display:grid;grid-template-columns:1fr 1fr}
+button{padding:10px 6px;font-size:14px}
+}
+@media print{.choices,nav{display:none}.reason[hidden]{display:block}.split{display:block}.case,#contact{background:white;color:black}.case p,.case strong,.case a,#contact p,#contact a{color:black}section{padding:24px 0}.paper{margin:24px 0}details>p{display:block!important}}
+</style>
+<noscript><style>.choices{display:none}</style></noscript>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="https://heyabrar.com/">HeyAbrar</a>
+  <nav aria-label="On this page">
+    <a href="#adac">ADAC case study</a>
+    <a href="#audit">What you get</a>
+    <a href="#contact">Contact Abrar ↓</a>
+  </nav>
+</header>
+<main>
+  <section class="wrap split hero">
+    <div>
+      <p class="tag">RAG consulting · Abrar Ahmed</p>
+      <h1>Your chatbot cites the right policy. <em>Why is the answer wrong?</em></h1>
+      <p class="intro">I help teams find out why their chatbot missed or misunderstood a key passage. I’ll show you what to fix first and how to test it.</p>
+      <div class="actions">
+        <a class="btn" href="https://cal.com/aifantry/20min">Book a free 20-minute call <span aria-hidden="true">↗</span></a>
+        <a href="#audit">How the audit works</a>
+      </div>
+      <p class="minor">Describe one wrong answer. I’ll suggest where to look first. No documents needed.</p>
+      <p class="minor proof">At <a href="#adac">ADAC</a>, I improved search across two million documents. Retrieval precision rose from <strong>61% to 84%</strong> on ADAC’s benchmark.</p>
+    </div>
+    <figure class="paper">
+      <figcaption>Illustrative example · Shipping policy</figcaption>
+      <dl>
+        <dt>Customer</dt>
+        <dd>“My order is $75. Is express shipping free?”</dd>
+        <dt>Chatbot</dt>
+        <dd>“Yes! Orders over $50 qualify for free shipping.”</dd>
+        <dt>The policy it cited</dt>
+        <dd class="policy">Standard shipping is free on orders over $50.<br><mark>Express shipping always costs $12.</mark></dd>
+      </dl>
+      <p class="total">Express shipping at checkout <strong>$12</strong></p>
+    </figure>
+  </section>
+  <section class="wrap split fit" aria-labelledby="fit-title">
+    <div>
+      <h2 id="fit-title">Does this sound familiar?</h2>
+      <p>I work with teams building customer support chatbots and internal search tools.</p>
+    </div>
+    <ul>
+      <li>Your chatbot quotes an old policy even after you’ve updated it.</li>
+      <li>It can’t find an answer your team can see in the handbook.</li>
+      <li>Rephrase the same question and you get a different answer.</li>
+      <li>The demo went well, but real users keep reporting mistakes.</li>
+      <li>You’ve changed prompts or tried another model. The same errors keep coming back.</li>
+    </ul>
+  </section>
+  <section class="wrap split trace" aria-labelledby="trace-title">
+    <div>
+      <p class="tag">Back to the shipping example</p>
+      <h2 id="trace-title">Did the AI see the $12 rule?</h2>
+      <p>Your customer can open the whole policy. The AI might have seen just one sentence.</p>
+      <p>Many chatbots search your documents, pick a few passages and use them to write a reply. That’s how retrieval-augmented generation (RAG) works.</p>
+    </div>
+    <div>
+      <p>The first thing I ask your team to show me is the text the AI received. Try both possibilities below.</p>
+      <div class="choices" role="group" aria-label="Which shipping rules did the AI receive?">
+        <button type="button" aria-pressed="true" aria-controls="partial">Only the standard rule</button>
+        <button type="button" aria-pressed="false" aria-controls="both">Both shipping rules</button>
+      </div>
+      <div aria-live="polite">
+        <div id="partial" class="reason">
+          <noscript>Only the standard rule reached the AI.</noscript>
+          <h3>I’d check where the express rule went missing.</h3>
+          <p>First, I’d check whether the app split the two rules apart. If it did, I’d test keeping them together. If search found the express rule but ranked it too low, I’d test moving the most relevant passages up the list (reranking).</p>
+        </div>
+        <div id="both" class="reason">
+          <noscript>Both rules reached the AI.</noscript>
+          <h3>I’d check how the AI applied the rule.</h3>
+          <p>I’d ask about standard and express delivery separately for the same $75 order. If the model still says both are free, I’d test an instruction to match the delivery method before applying the discount.</p>
+        </div>
+      </div>
+      <a href="https://heyabrar.com/blog/rag-wrong-answers-pdf">See five reasons a chatbot can get an answer wrong →</a>
+    </div>
+  </section>
+  <section id="adac" class="case">
+    <div class="wrap split">
+      <div>
+        <p class="tag">From my work · ADAC</p>
+        <strong>61% → 84%</strong>
+        <p>Retrieval precision on ADAC’s benchmark</p>
+      </div>
+      <div>
+        <h2>How I improved search across two million documents</h2>
+        <p>ADAC’s search system split vehicle tests, tables and legal guidance into pieces of the same length. A figure could end up in one piece and the heading that explained it in another.</p>
+        <p>I changed how the system divided each type of document and ranked the results. On ADAC’s test questions, the share of retrieved passages judged relevant rose from 61% to 84%.</p>
+        <a href="https://heyabrar.com/work/adac-rag-semantic-search">Read the ADAC case study →</a>
+      </div>
+    </div>
+  </section>
+  <section id="audit" class="wrap split deliver">
+    <div>
+      <p class="tag">The paid RAG audit</p>
+      <h2>How the audit works</h2>
+      <p>You get a written diagnosis, a list of fixes in priority order and tests your team can run after each release.</p>
+      <p class="minor"><a href="#pricing">What affects the price?</a></p>
+    </div>
+    <ol>
+      <li><h3>Talk through one mistake for free</h3><p>In 20 minutes, we’ll look at what went wrong and decide whether a quick check by your team is enough.</p></li>
+      <li><h3>Agree on the scope and fee</h3><p>Your team helps choose real questions, trusted sources and the answers you expect. I’ll put the work, fee, timeline and what I need from your team in writing. Paid work starts only with your approval.</p></li>
+      <li><h3>See what failed and what to fix first</h3><p>I’ll show what the AI saw, how it answered and what I couldn’t verify. Each proposed fix comes with a suggested owner and an effort estimate. You keep the questions, expected answers and sources for future tests.</p></li>
+      <li><h3>Choose who makes the fixes</h3><p>Your engineers can take it from here. If you’d like me to implement the changes, I’ll quote that separately and rerun the same tests so you can compare results.</p></li>
+    </ol>
+  </section>
+  <section class="wrap split" aria-labelledby="questions">
+    <div>
+      <p class="tag">Before you decide</p>
+      <h2 id="questions">Questions about the audit</h2>
+    </div>
+    <div>
+      <details id="pricing" open>
+        <summary>How much does a RAG audit cost?</summary>
+        <p>The first call is free. I quote the audit based on how many tasks and sources we need to check and whether we can review past conversations. We can start small, for example by testing just the shipping questions your support team keeps correcting.</p>
+      </details>
+      <details>
+        <summary>Do you need access to our documents or code?</summary>
+        <p>For the first call, a description is enough. For the audit, we’ll agree on the minimum access needed. We can start with anonymized examples or a screen share. If I need to inspect code or a test environment, I’ll explain why first.</p>
+      </details>
+      <details>
+        <summary>What if we didn’t save what the model saw?</summary>
+        <p>We can run the question again and capture what happens today. That can reveal a repeatable problem. It can’t prove exactly what happened in the original conversation.</p>
+      </details>
+      <details>
+        <summary>Would a better AI model solve this?</summary>
+        <p>I’d check what the model saw before spending more. If the right text reaches the model and the answer is still wrong, I can compare models on the same questions and weigh any improvement against the extra cost.</p>
+      </details>
+      <details>
+        <summary>Why does our chatbot still quote an old policy?</summary>
+        <p>Updating the document may leave the old copy in search results. I’d check when the search index last updated and whether it uses effective dates to exclude expired policies from questions about new orders. That date check is a metadata filter.</p>
+      </details>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap split">
+      <div>
+        <p class="tag">Free AI project consultation</p>
+        <h2>Bring one answer your team had to correct.</h2>
+      </div>
+      <div>
+        <p>You’ll speak directly with me, Abrar Ahmed, an independent AI product architect and engineer. Tell me what someone asked, what the chatbot said and what it should have said.</p>
+        <p>I’ll suggest where to look first. There’s no obligation to book an audit.</p>
+        <div class="actions">
+          <a class="btn" href="https://cal.com/aifantry/20min">Book a free 20-minute call <span aria-hidden="true">↗</span></a>
+          <a href="mailto:info@heyabrar.com?subject=RAG%20audit%20enquiry">Send a written enquiry</a>
+        </div>
+        <p class="minor">Please leave out customer details, confidential documents and login credentials.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 HeyAbrar</span><a href="https://heyabrar.com/#about">About Abrar Ahmed →</a></footer>
+<script>
+document.querySelector('a[href="#pricing"]').addEventListener('click', () => {
+  document.getElementById('pricing').open = true
+})
+const choices = document.querySelector('.choices')
+const buttons = choices.querySelectorAll('button')
+function showExample(selected) {
+  for (const button of buttons) {
+    button.setAttribute('aria-pressed', String(button === selected))
+    document.getElementById(button.getAttribute('aria-controls')).hidden = button !== selected
+  }
+}
+for (const button of buttons) button.addEventListener('click', () => showExample(button))
+showExample(buttons[0])
+</script>
+</body>
+</html>

@@ -66,19 +66,7 @@ export default function LanguageHint() {
   return (
     <aside
       lang={hint.other}
-      style={{
-        position: "fixed",
-        bottom: 16,
-        left: 16,
-        zIndex: 9999,
-        background: "#fffaf2",
-        color: "#660033",
-        border: "1px solid #dbcac3",
-        borderRadius: 24,
-        padding: "10px 16px",
-        boxShadow: "0 6px 24px #38152522",
-        fontSize: 16,
-      }}
+      className="language-hint"
     >
       <a
         style={{ color: "inherit" }}

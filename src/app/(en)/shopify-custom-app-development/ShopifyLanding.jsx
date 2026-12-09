@@ -1,6 +1,7 @@
 "use client"
 
-import LanguageSwitch from "@/components/LanguageSwitch"
+import PortfolioHeader from "@/components/PortfolioHeader"
+import PortfolioFooter from "@/components/PortfolioFooter"
 import Image from "next/image"
 import Link from "next/link"
 import { useState } from "react"
@@ -87,14 +88,6 @@ function BookingLink({ placement, className = "", children }) {
   )
 }
 
-function ShopifyMark() {
-  return (
-    <Link className={styles.brand} href="/" aria-label="HeyAbrar home">
-      HeyAbrar
-    </Link>
-  )
-}
-
 export default function ShopifyLanding({ testimonials }) {
   const [formState, setFormState] = useState("idle")
 
@@ -119,21 +112,17 @@ export default function ShopifyLanding({ testimonials }) {
   }
 
   return (
-    <main className={styles.page} id="top">
-      <nav className={styles.nav} aria-label="Shopify service navigation">
-        <ShopifyMark /><LanguageSwitch />
-        <div className={styles.navLinks}>
+    <>
+      <PortfolioHeader contactHref="#contact" />
+      <main className={styles.page} id="top">
+        <nav className={styles.sections} aria-label="Shopify service navigation">
           <a href="#capabilities">Capabilities</a>
           <a href="#krafted">Krafted AI</a>
           <a href="#approach">Approach</a>
           <a href="#security">Security</a>
           <a href="#reviews">Reviews</a>
           <a href="#faq">FAQ</a>
-        </div>
-        <BookingLink placement="navigation" className={styles.navCta}>
-          Book a call <ArrowRight size={15} aria-hidden="true" />
-        </BookingLink>
-      </nav>
+        </nav>
 
       <header className={styles.hero}>
         <div className={styles.heroCopy}>
@@ -365,11 +354,8 @@ export default function ShopifyLanding({ testimonials }) {
         </form>
       </section>
 
-      <footer className={styles.footer}>
-        <ShopifyMark />
-        <div><Link href="/#services">All services</Link><Link href="/work">Selected work</Link><a href="mailto:info@heyabrar.com">info@heyabrar.com</a><a href="#top">Back to top</a></div>
-        <LanguageSwitch footer />
-      </footer>
-    </main>
+      </main>
+      <PortfolioFooter contactHref="#contact" />
+    </>
   )
 }

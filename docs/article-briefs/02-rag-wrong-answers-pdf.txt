@@ -86,3 +86,9 @@ Usability check: Read from preview card through footer. Without the terms the re
 Zero-context reader: A $75 order gets a promise of free express shipping and a $12 charge. The reader can immediately ask for the exact passages behind the reply.
 Knowledge sequencing: The reader sees how a passage splits, how dates limit results and how saved questions catch recurring errors before learning the names of those techniques. No vocabulary is needed to follow later sections.
 Illustration comprehension: The cover shows express shipping at $12 versus a promise of free delivery. The only inline diagram shows Annual billing above and below the same price. Both labels read clearly at narrow mobile width and on desktop.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: Independent English reader could request the actual passages and compare both rates. “The exact passages we sent” leaves a team without logs unable to reconstruct the original incident.
+Reader review resolution: For the stated reader with access to the saved exchange the action is clear. A replay cannot prove what happened originally. Record a follow-up for teams without saved inputs to capture a new test conversation and distinguish it from the incident. No change to published copy.
+Fresh reader status: clear
+Fresh reader revision: d3b2eeac57d79943f35497b741ff896f34127629f70571a62ea8985e2a668958

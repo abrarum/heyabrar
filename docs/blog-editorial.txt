@@ -274,6 +274,10 @@ Do not introduce a fix in the description or cover if the reader needs the artic
 Move supporting implementation details below the practical answer. Merge sections that answer the same question.
 Record the dependency you checked, what came first and what you moved, defined or omitted.
 
+Read one paragraph at a time. Without looking ahead, ask what the reader knows right now and what they still need.
+Before each quote, screenshot, table, diagram, example, result or download, make its origin, purpose and relevance clear.
+If the next paragraph supplies missing context, move that context earlier. Existing framing can be enough. Avoid formulaic introductions.
+
 3. Illustration comprehension
 Inspect the actual cover at card size and every diagram on mobile and desktop in reading order.
 Give each a five-second glance using only what a reader already knows at that point.
@@ -296,6 +300,37 @@ Record all six observations in the brief. Leave unresolved fields empty and clea
   Decision exception: identify a specific situation that changes the advice.
   Usability check: describe what you tried, what the visual or resource communicated and any correction made.
 Do not record a real reader test unless one happened. Software checks for a written review only. Editorial judgment remains essential.
+
+INDEPENDENT FRESH-READER REVIEW / REQUIRED FOR EVERY EDITION
+
+After the competitive pass and rendered comprehension checks, the writing agent automatically requests an independent reading in the same task.
+Start a new reviewer with fork_turns="none" or an equivalent isolated session.
+Send only a neutral description of the intended reader and their situation, the rendered preview URL or rendered text and screenshots, and the instructions below.
+Do not send the whole brief, desired answer, research, English original of a German edition, previous reviews, chat history or suggested fixes.
+If a preview is inaccessible, provide the rendered content in reading order, including captions and relevant screenshots. Record any limitations.
+The writer remains responsible for checking controls, visual layout and sources. The independent agent is not a human usability panel.
+
+Reviewer instructions
+  Read once in order as the intended reader. Do not look ahead, research the topic or consult the repository.
+  At each transition, say what you know so far. Stop mentally before each quote, example, result, graphic or download.
+  Is it clear who produced it, what it shows and why it matters now? Flag any explanation that came too late.
+  Quote the first confusing words, describe the missing assumption and state the practical consequence.
+  Identify unnecessary complexity and separate blocking misunderstandings from optional refinements.
+  State the takeaway and first action in your own words. Report no blockers if none exist. Do not edit the article.
+
+Check the returned action against the comprehension test. A wrong or unsafe action, unresolved ambiguity about evidence or an unusable next step blocks handoff.
+Evaluate suggestions on their merits. Record what changed or why a suggestion was declined.
+After changes, refresh the preview, recheck affected research and comprehension, then repeat with a different isolated reader who has not seen the feedback.
+Keep the original finding and the final result together in the brief. If no independent reader is available, leave review pending and say so.
+Review of a live page does not authorize edits or publication. Record follow-ups separately and obtain approval for any publication.
+
+Record these four fields in the matching brief, one line per field.
+  Fresh reader findings: isolated reviewer, exact passage or transition, what the reader understood, first action and any confusion.
+  Reader review resolution: fixes, retest outcome and reasons for any deferred suggestions.
+  Fresh reader status: pending, blocked or clear. Use clear only after all blocking issues are resolved.
+  Fresh reader revision: copy the output of node scripts/article.mjs reader-revision SLUG for the version actually read.
+The revision command only identifies the content. Never copy a new fingerprint to refresh an old review.
+The checks verify the record and edition, not the independence or quality of the judgment.
 
 Before handing off, verify that the reader can answer these questions.
   What should I do first, and when would I choose differently?

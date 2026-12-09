@@ -1,4 +1,4 @@
-import { createBrief, readBriefs, competitiveReview, recordTranslationApproval, checkTranslationApproval } from "./briefs.mjs"
+import { createBrief, readBriefs, competitiveReview, readerRevision, recordTranslationApproval, checkTranslationApproval } from "./briefs.mjs"
 import fs from "node:fs"
 import assert from "node:assert/strict"
 import { parse } from "yaml"
@@ -38,7 +38,7 @@ Describe the evidence.
     { flag: "wx" },
   )
 } else {
-  assert(["check", "review", "publish", "approve-translation"].includes(action))
+  assert(["check", "review", "reader-revision", "publish", "approve-translation"].includes(action))
   const original = fs.readFileSync(file, "utf8")
   const meta = parse(original.split(/^---\s*$/m)[1])
   assert(meta.slug === slug)
@@ -48,6 +48,10 @@ Describe the evidence.
     })
   const brief = readBriefs().get(slug)
   checkTranslationApproval(meta, brief)
+  if (action === "reader-revision") {
+    console.log("Fresh reader revision: " + readerRevision(original))
+    process.exit(0)
+  }
   if (action === "approve-translation") {
     const target = process.argv[4]
     assert(process.argv.includes("--approve-translation"), "Requires explicit --approve-translation")

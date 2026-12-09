@@ -92,3 +92,9 @@ Usability check: Editorial browser review at 320, 390 and 1440 px. Tried the rep
 Zero-context reader: A founder faces a six-week rewrite quote and can ask the developer to show what fails before agreeing.
 Knowledge sequencing: The opening explains keeping working features before the booking example and cost comparison. Audit vocabulary comes later.
 Illustration comprehension: Editorial assessment of the cover: keep working parts, fix isolated trouble, reconsider widespread faults. The short labels pair with one symptom each.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: A separate English reader would request a demo and compare total cost. “Both estimates” appeared when only the rebuild was introduced. The calendar might conceal duplicate saved records. No reading blocker.
+Reader review resolution: The reader understood the comparison and next action. Keep the published version unchanged. Name both quotes earlier and check stored bookings in a future revision.
+Fresh reader status: clear
+Fresh reader revision: b444564c24022d0f75bdd7f6d5522f0e9a0fc30cd44337a85777fcf00d1d4160

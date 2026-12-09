@@ -1,4 +1,4 @@
-import { reviewRevision } from "../scripts/briefs.mjs"
+import { readerRevision, reviewRevision } from "../scripts/briefs.mjs"
 import test from "node:test"
 import assert from "node:assert/strict"
 import fs from "node:fs"
@@ -30,7 +30,7 @@ test("publication gates, duplicate titles, and broken internal links", (t) => {
         .replace(/^publishedAt:.*/m, "publishedAt: " + date) + extra,
     )
     const source = fs.readFileSync(path.join(cwd, "content/blog", slug + ".md"), "utf8")
-    fs.writeFileSync(path.join(cwd, "docs/article-briefs", slug + ".txt"), reviewed(slug) + reviewRevision(source))
+    fs.writeFileSync(path.join(cwd, "docs/article-briefs", slug + ".txt"), reviewed(slug, source) + reviewRevision(source))
   }
   write("example", "published", "2020-01-01")
   write("later", "scheduled", "2099-01-01")
@@ -86,7 +86,7 @@ test("publication gates, duplicate titles, and broken internal links", (t) => {
   assert.match(run().stderr, /Invalid tags/)
 })
 
-function reviewed(slug) {
+function reviewed(slug, source) {
   return `/blog/${slug}
 Mode: Founder
 Reader: Founder comparing quotes
@@ -109,6 +109,10 @@ Firsthand evidence: A verified migration
 Unanswered questions: Pricing varies
 Offer fit: Review a quote
 Editorial decisions: Added an example
+Fresh reader findings: The reader understood the quote but asked who would test the repair.
+Reader review resolution: Clarified ownership and a new reader could follow the example.
+Fresh reader status: clear
+Fresh reader revision: ${source ? readerRevision(source) : ""}
 Reviewed revision: `
 }
 
@@ -126,7 +130,7 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.equal(run("article", "new", slug).status, 0)
   const template = fs.readFileSync(brief, "utf8")
   assert.match(template, /Comprehension test:/)
-  for (const field of ["Zero-context reader", "Knowledge sequencing", "Illustration comprehension"])
+  for (const field of ["Zero-context reader", "Knowledge sequencing", "Illustration comprehension", "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"])
     assert.ok(template.includes(field + ":"))
   assert.match(run("blog", "--preview", "--check").stderr, /needs Mode/)
   fs.renameSync(brief, planned)
@@ -147,9 +151,9 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.match(publish().stderr, /needs Usability check/)
   assert.equal(fs.readFileSync(file, "utf8"), review)
   const record = () => run("article", "review", slug)
-  for (const field of ["Zero-context reader", "Knowledge sequencing", "Illustration comprehension"]) {
+  for (const field of ["Zero-context reader", "Knowledge sequencing", "Illustration comprehension", "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"]) {
     assert.ok(pending.includes(field))
-    fs.writeFileSync(planned, reviewed(slug).replace(new RegExp("^" + field + ":.*", "m"), field + ": pending"))
+    fs.writeFileSync(planned, reviewed(slug, review).replace(new RegExp("^" + field + ":.*", "m"), field + ": pending"))
     assert.match(record().stderr, new RegExp("needs " + field))
     assert.match(publish().stderr, new RegExp("needs " + field))
   }
@@ -157,12 +161,19 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.match(record().stderr, /different publishers/)
   fs.writeFileSync(planned, reviewed(slug).replace("Added an example", "pending"))
   assert.match(record().stderr, /needs Editorial decisions/)
-  fs.writeFileSync(planned, reviewed(slug))
+  fs.writeFileSync(planned, reviewed(slug, review).replace("status: clear", "status: blocked"))
+  assert.match(record().stderr, /unresolved independent/)
+  assert.match(publish().stderr, /unresolved independent/)
+  fs.writeFileSync(planned, reviewed(slug, review))
   assert.match(publish().stderr, /missing or stale/)
   assert.equal(record().status, 0)
   fs.writeFileSync(file, review + "\nA new claim.")
   assert.match(run("article", "check", slug).stderr, /missing or stale/)
   assert.match(publish().stderr, /missing or stale/)
+  assert.match(record().stderr, /fresh reader review missing or stale/)
+  const edited = fs.readFileSync(file, "utf8")
+  assert.equal(run("article", "reader-revision", slug).stdout.trim(), "Fresh reader revision: " + readerRevision(edited))
+  fs.writeFileSync(planned, reviewed(slug, edited))
   assert.equal(record().status, 0)
   const result = publish()
   assert.equal(result.status, 0, result.stderr)
@@ -186,7 +197,7 @@ test("German work requires approval for the reviewed English revision and never 
   const sample = fs.readFileSync("content/blog/first-draft.md", "utf8")
   const english = sample.replace("status: draft", "status: review")
   fs.writeFileSync(file(en), sample)
-  fs.writeFileSync(brief(en), reviewed(en))
+  fs.writeFileSync(brief(en), reviewed(en, english))
   const approve = ["approve-translation", en, de, "--approve-translation"]
   assert.match(run(...approve).stderr, /reviewed English/)
   fs.writeFileSync(file(en), english)
@@ -200,7 +211,11 @@ test("German work requires approval for the reviewed English revision and never 
   const german = english.replace(/^title:.*/m, "title: Ein Beispiel").replace("slug: " + en,
     "slug: " + de + "\nlanguage: de\ntranslationOf: " + en)
   fs.writeFileSync(file(de), german)
-  fs.writeFileSync(brief(de), reviewed(de) + "\n" + source + "\n")
+  fs.writeFileSync(brief(de), reviewed(de, german) + "\n" + source + "\n")
+  const germanBrief = fs.readFileSync(brief(de), "utf8")
+  fs.writeFileSync(brief(de), germanBrief.replace("status: clear", "status: blocked"))
+  assert.match(run("review", de).stderr, /unresolved independent/)
+  fs.writeFileSync(brief(de), germanBrief)
   ok("review", de)
   ok("check", de)
   assert.match(run("publish", de, "--approve-translation").stderr, /explicit --approve/)
@@ -208,6 +223,8 @@ test("German work requires approval for the reviewed English revision and never 
   fs.writeFileSync(file(en), english + "\nUpdated example.")
   assert.match(run("review", de).stderr, /stale English approval/)
   assert.match(run("publish", de, "--approve").stderr, /stale English approval/)
+  assert.match(run("review", en).stderr, /fresh reader review missing or stale/)
+  fs.writeFileSync(brief(en), reviewed(en, fs.readFileSync(file(en), "utf8")))
   ok("review", en)
   ok(...approve)
   assert.match(run("check", de).stderr, /Repeat the German review/)
@@ -217,4 +234,43 @@ test("German work requires approval for the reviewed English revision and never 
   assert.match(run("publish", de, "--approve").stderr, /Missing English original/)
   ok("publish", en, "--approve")
   ok("publish", de, "--approve")
+})
+
+test("a reader review covers the rendered assets and survives publication metadata changes", t => {
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "hey-reader-assets-"))
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }))
+  fs.mkdirSync(path.join(cwd, "public"))
+  const files = ["cover.svg", "figure.svg", "sheet.xlsx", "results.txt"]
+  for (const file of files) fs.writeFileSync(path.join(cwd, "public", file), file)
+  const source = `---
+coverImage: /cover.svg
+status: review
+publishedAt: 2026-01-01
+---
+~~~diagram
+/figure.svg
+One shelf with two measurements
+~~~
+~~~resource
+Review sheet
+/sheet.xlsx | Excel
+~~~
+[Read the replies](/results.txt)
+`
+  const script = path.resolve("scripts/briefs.mjs")
+  const fingerprint = input => {
+    const result = spawnSync(process.execPath, ["--input-type=module", "-e",
+      'import {readerRevision} from ' + JSON.stringify(script) + '; console.log(readerRevision(process.argv[1]))', "--", input],
+      { cwd, encoding: "utf8" })
+    assert.equal(result.status, 0, result.stderr)
+    return result.stdout.trim()
+  }
+  const original = fingerprint(source)
+  assert.equal(fingerprint(source.replace("review", "published").replace("01-01", "02-02")), original)
+  for (const file of files) {
+    const target = path.join(cwd, "public", file)
+    fs.writeFileSync(target, "new bytes")
+    assert.notEqual(fingerprint(source), original, file)
+    fs.writeFileSync(target, file)
+  }
 })

@@ -1,0 +1,177 @@
+HEYABRAR / PHASE 2 / SERVICE PAGES
+Research and implementation brief · 8 December 2026
+Status · Proposed. No public copy, pricing, delivery promise or release approved by this brief.
+
+DECISION
+
+Keep the independent AI product architect and engineer positioning.
+Keep Plan, Build and Improve together on the homepage.
+Give a buyer with an existing problem a clear way to hire Abrar for a scoped review.
+Build one RAG service page first, one AI-built app review second, then simplify the existing Shopify page.
+Ship each in English and German. Two new page pairs would take today's 34 sitemap entries to 38.
+No additional category pages, country variants, tool-specific landing pages or changes to article 3.
+
+BUYER EVIDENCE
+
+See blog-keyword-research.txt for the September export and its limitations.
+I revisited the 1,370 deduplicated descriptions and the underlying examples.
+The 46 RAG plus quality/retrieval matches are a discovery screen. They include builds as well as repairs.
+J1427 asked for a prompt fix. J533 needed table structure preserved. J1139 needed document-only answers with expert review.
+J539 specifically sought an independent review of an existing Lovable app before implementation. J569 wanted help finishing an existing product.
+These are distinct requests. They support separate intake questions. They do not establish market size, budgets or conversion rates.
+
+More recent public briefs provide the clearest language for the two offers.
+An existing document assistant needed better retrieval, grounding and citations. The buyer was open to targeted implementation.
+https://www.upwork.com/freelance-jobs/apply/Engineer-Needed-Improve-RAG-Pipeline-LangGraph-Agent_~022128354099251250368/
+A Lovable and Supabase founder wanted priorities, evidence, estimates and a recommendation before commissioning more work.
+https://www.upwork.com/freelance-jobs/apply/Lovable-Supabase-Developer-Needed-Audit-and-Prepare-Healthcare-SaaS-Prototype-for-Production_~022118049727557515558/
+A German buyer needed a handover for an existing knowledge base, including documentation and operational ownership.
+https://www.freelancermap.de/projekt/rag-wissensdatenbank-uebernahme-umzug-ins-rechenzentrum-und-betrieb-podman-pgvector-claude-code
+Treat these as examples of buyer intent. Do not reuse their wording, imply a client relationship or assume a job is still open.
+No first-party keyword demand, conversion benchmark or location-specific ranking is inferred.
+
+01 / RAG CONSULTING AND TROUBLESHOOTING
+
+EN  /rag-consulting
+DE  /de/rag-beratung
+Buyer · A product or support lead has an existing document chatbot and can identify answers that are wrong, incomplete or out of date.
+Search themes · RAG consultant, RAG audit, improve RAG accuracy, enterprise search optimization.
+German · RAG-Beratung, RAG-System optimieren, KI-Chatbot liefert falsche Antworten, interne Dokumentensuche verbessern.
+The article teaches diagnosis. The service scopes a paid investigation. ADAC documents prior work.
+Keep RAG consulting and RAG audit on one page until search data and different buying needs justify separating them.
+
+Proposed titles
+RAG Consulting & Chatbot Accuracy Audits | Abrar Ahmed
+RAG-Beratung für zuverlässige KI-Antworten | Abrar Ahmed
+Opening direction
+Your chatbot cites the right policy. Why does it still give the wrong answer?
+Ihr Chatbot nennt die richtige Quelle. Warum ist die Antwort trotzdem falsch?
+Explain immediately that Abrar investigates how the system reads documents, selects passages and uses them in its answer.
+Offer one primary action in the hero and again at the end. Make written contact available for people who cannot share examples on a call.
+CTA · Discuss a wrong answer / Eine falsche Antwort besprechen
+
+Page order
+1. Lead with one recognizable error and who can help. Define retrieval-augmented generation once after the plain-language explanation.
+2. Show one short trace from article 2. Introduce it as an illustration before showing the question, actual answer and missed exception.
+   If the model never received the exception, test retrieval. If it received the exception, test how it applied the rule.
+   If logs are missing, a replay tests a hypothesis. It cannot establish what happened in the original interaction.
+3. Place ADAC beside the example with a clear boundary between the two. The shipping example did not happen at ADAC.
+   Across two million documents, benchmark retrieval precision went from 61% to 84%, a 23 percentage point improvement.
+   This result measures retrieval on that benchmark. Avoid translating it into answer accuracy, business savings or a forecast.
+4. Explain the paid review. Agree on representative questions, trusted sources and expected answers. Reproduce failures and prioritize fixes.
+   Supply a short findings document with evidence, owner, urgency and recommended change, plus a reusable set of questions and expected answers.
+   Quote implementation separately. Compare before and after results on the same questions only when fixes have actually been tested.
+5. Address access, missing logs, whether replacing the model would help, what affects effort and whether a client's team can implement the fixes.
+   Keep the answers brief. Include only real objections. Offer handover in German or English only if operationally supported.
+6. Ask for an anonymized question, what the chatbot answered and what it should have said. A description alone is sufficient for the first call.
+
+Evidence and journey
+/blog/rag-wrong-answers-pdf and /de/blog/ki-chatbot-falsche-antworten → corresponding service → consultation or written brief.
+/work/adac-rag-semantic-search and /de/projekte/adac-rag-semantische-suche → corresponding service.
+Link back to the case study near the metric and the troubleshooting article near the example. Preserve the existing direct homepage links.
+
+Competitive review
+Retridge specifies a two-week evaluation on 50 to 100 questions, with a written plan and published fixed fees. Borrow the clarity of the deliverable.
+https://retridge.com/services/
+QUIKK offers a distinct review for teams stalled after a demo, separate from ongoing implementation. Use a single page for now.
+https://quikk.de/en/leistungen/rag-review-audit
+https://quikk.de/rag-beratung
+Our advantage to test · A buyer can bring one error to a conversation with the person who can diagnose it and implement the repair.
+
+02 / AI-BUILT APP REVIEW
+
+EN  /ai-app-audit
+DE  /de/ki-app-pruefen-lassen
+Buyer · A founder used an AI coding tool and is about to pay for a rewrite, launch a pilot or accept payments.
+Search themes · AI-built app audit, Lovable app review, MVP code review, production readiness audit.
+German · KI-generierte App prüfen lassen, Lovable App prüfen lassen, Vibe-Coding-Audit, Code-Review vor dem Launch.
+Make it clear that the app was built using AI. Avoid implying that this is a model evaluation or a compliance service.
+
+Proposed titles
+AI-Built App Audit Before Launch or Rebuild | Abrar Ahmed
+KI-generierte App prüfen lassen | Abrar Ahmed
+Opening direction
+Do you really need to rebuild your app before launch?
+Müssen Sie Ihre App vor dem Start wirklich neu entwickeln lassen?
+CTA · Get a second opinion / Zweitmeinung einholen
+
+Page order
+1. Open with a founder holding an expensive rewrite proposal. Explain what a second opinion will help them decide.
+2. Show the decision in a small comparison. Keep working features, repair isolated failures, replace one part or rebuild when evidence warrants it.
+   Use the double-booking example from article 1 as an explicitly illustrative test. Explain what to reproduce before recommending any code change.
+3. Describe scope by customer action. Can a second account see another customer's data? Can a retry charge twice? Can a failed deployment be rolled back?
+   Select only checks relevant to the agreed workflow. Use test accounts, sandbox payments and agreed access. No destructive tests on production.
+4. Describe the handover. A launch-blocker list, reproduction steps, what was verified or left untested, options with effort estimates and a recommended order.
+   The founder can take this to another developer. Separate any implementation proposal from the review.
+5. Use Marc O’Polo only as evidence of testing a replacement before committing to migration across 37 storefronts.
+   Identify it as a CMS migration. Never label it a Lovable audit. Use Krafted AI only for relevant app-building experience.
+   The strongest future addition would be an approved audit example or a reproducible test on an app Abrar owns.
+6. Explain what can be learned from a demo versus a code review. Separate a scoped engineering review from a penetration test, certification or launch guarantee.
+   Ask what the app does, what currently works and what decision is pending. A redacted quote is optional after agreement.
+
+Evidence and journey
+/blog/ai-mvp-audit and /de/blog/ki-app-reparieren-oder-neu-entwickeln → corresponding service.
+Keep the CMS migration's existing CMS enquiry path. Add the audit link beside the prototype decision only where the context fits.
+Do not redirect all architecture content to an AI-built app audit. Select the correct service at article level.
+
+Competitive review
+Marco Orta scopes a short fixed-price review and shows exactly what a buyer receives.
+https://ortamarco.me/en/ai-built-app-audit/
+Servify Labs bundles review and subsequent work into separately priced engineering sprints.
+https://www.servifylabs.com/services/ai-app-audit/
+IVIS MEDIA highlights launch risks. Inndividuell spells out the review schedule, delivery and handling of source code.
+https://ivis.media/leistungen/vibe-coding-audit
+https://www.inndividuell.de/ki-code-check
+Our advantage to test · A founder can buy an independent decision before committing to a new build. Protect working features and show the evidence for any change.
+
+03 / SHOPIFY PAGE REFRESH
+
+Keep /shopify-custom-app-development and /de/shopify-app-entwicklung.
+Retain the existing case study, dated results, screenshot link and live availability note. Keep the current form and booking flow.
+Show three buyer situations near the top. Existing app or Shopify Flow, one store with an integration, or a product sold to multiple merchants.
+Explain how systems, write access, billing, migration and ongoing support change cost and scope. Avoid currency ranges until Abrar can stand behind them.
+Replace jargon-first headings with merchant consequences. Example · Repeated notifications should not create a second order. Explain idempotency once in the supporting sentence.
+Move the most useful cost, timing and ownership answers forward. Keep existing FAQ anchors and synchronize visible content with structured data.
+Keep article 3 and all related downloads unpublished and unlinked. Only connect that article after a separate publishing decision.
+Compare how these providers break scope down by app type and integration depth.
+https://www.beansmile.com/pricing
+https://getdorris.com/custom-shopify-app-cost
+
+SHARED COMMERCIAL AND RELEASE PLAN
+
+Keep the existing 20-minute introductory call for fit and scoping. State that the paid review begins after a written scope and fee are agreed.
+Start with a scoped quote. The market examples range from checklist reviews to multiweek engineering work. Their fees are not a rate card for Abrar.
+Do not promise turnaround, support windows, confidentiality terms, data residency or certifications without confirmation.
+Use short inline examples only when they clarify the decision. No generic downloads, invented client findings or repeated blocks to fill a template.
+Never ask visitors to paste raw customer data, credentials, private documents or repository access into the booking form.
+
+Navigation
+Use one Services / Leistungen dropdown. Its first item should preserve the homepage overview at /#services or /de#services.
+List only live offers underneath it. Consolidate the current Services anchor and Platforms dropdown. Keep the homepage's three broad service cards and the existing article links.
+On the portfolio and blog header, reuse the same menu. On Shopify, preserve section links and provide a clear return to the service overview.
+Keep direct booking and an optional short enquiry on each service page. A second click to an unrelated homepage form loses context.
+Reuse the current calendar and form plumbing. Keep service context in the enquiry, never in a free-text analytics parameter.
+Use the existing publishing workflow. Keep article text untouched when only a destination changes. If article metadata or copy changes, follow its actual review and localization gates.
+
+Implementation checks
+Add bilingual route mappings, canonical URLs, reciprocal en/de/x-default, language switching, sitemap entries and localized metadata. Never link to a page before it exists.
+Check scripts/german.mjs, src/lib/german-routes.mjs, src/app/sitemap.js, src/lib/topics.mjs, the blog template, matching case study CTAs and navigation.
+The blog button currently goes to the homepage contact area. When it points to a service overview, use language that accurately describes that next screen.
+Use native crawlable links. Match visible service information and Abrar Ahmed's existing person identifier in structured data.
+https://developers.google.com/search/docs/crawling-indexing/links-crawlable
+https://developers.google.com/search/docs/appearance/ai-features
+Use the existing site design and separate page narratives. Check mobile widths, keyboard navigation, plain-language comprehension and German phrasing.
+Validate form success, calendar success and failure paths with mocks. Confirm a click alone never counts as a lead.
+Existing booking callbacks recognize only homepage and Shopify. Extend them for the two new services, retaining the event names.
+Verify article 3 and its assets remain absent from every release. Run the production build, tests, link and anchor checks and inspect live URLs after each deployment.
+
+Measurement
+Record the deployment date and first Search Console baseline. Track impressions, clicks and non-brand queries per English and German URL and country.
+Verify GA4 event reception before interpreting absence of conversions. Use blog_cta_click, booking_click, generate_lead and booking_confirmed.
+Use service page path and landing page in reports. Separate enquiries from completed bookings, deduplicate contacts manually and note qualified conversations.
+After 28 days compare impressions, clicks, service visits and qualified enquiries. Repeat at 56 days if traffic is too thin to draw a conclusion.
+No impressions → verify indexing, intent and links. Impressions with weak clicks → examine actual queries and titles.
+Visits but few enquiries → review proof, scope and friction. Poor-fit enquiries → clarify eligibility and exclusions.
+Do not multiply pages or infer winning copy from a handful of sessions.
+
+Next deliverable · RAG page English copy and section order, checked against buyer examples, followed by the German version and bilingual implementation after review.

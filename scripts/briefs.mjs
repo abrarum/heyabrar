@@ -9,6 +9,7 @@ const review = [
   "Reader takeaway", "Decision exception", "Usability check",
   "Zero-context reader", "Knowledge sequencing", "Illustration comprehension",
 ]
+const independent = ["Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"]
 const competitive = [
   "Competitor 1", "Competitor 2", "Competitor 3", "Competitor advantage",
   "Reader advantage", "Firsthand evidence", "Unanswered questions", "Offer fit", "Editorial decisions",
@@ -46,6 +47,9 @@ Reviewed revision:
 
 COMPREHENSION REVIEW / complete after reading the rendered article
 ${fields(review)}
+
+INDEPENDENT FRESH-READER REVIEW
+${fields(independent)}
 `, { flag: "wx" })
 }
 
@@ -73,6 +77,20 @@ export function reviewRevision(source) {
   return createHash("sha256").update(JSON.stringify([metadata, body])).digest("hex")
 }
 
+// A replacement image or worksheet can change what the reader sees without changing Markdown.
+export function readerRevision(source) {
+  const hash = createHash("sha256").update(reviewRevision(source))
+  const { coverImage } = parse(source.split(/^---\s*$/m)[1])
+  const assets = new Set([coverImage])
+  for (const match of source.matchAll(/(?:^|\]\()(\/[\w./-]+\.(?:svg|png|webp|jpe?g|avif|txt|pdf|csv|xlsx|zip))(?=[\s)])/gmi))
+    assets.add(match[1])
+  for (const asset of assets) {
+    assert(/^\/[\w./-]+$/.test(asset) && !asset.includes(".."), "Invalid reader asset")
+    hash.update(createHash("sha256").update(fs.readFileSync("public" + asset)).digest())
+  }
+  return hash.digest("hex")
+}
+
 export function competitiveReview(brief, slug, source, record = false) {
   checkBrief(brief, slug, true)
   const hosts = new Set()
@@ -85,6 +103,10 @@ export function competitiveReview(brief, slug, source, record = false) {
     }
   }
   assert(hosts.size === 3, "Compare three different publishers")
+  const [, , status, fingerprint] = independent.map(field => required(brief, field))
+  assert(status === "clear", slug + ": unresolved independent reader review")
+  assert(fingerprint === readerRevision(source),
+    slug + ": fresh reader review missing or stale. Repeat with a new reader before recording review.")
   const revision = reviewRevision(source)
   const marker = /^Reviewed revision:.*$/m
   assert(marker.test(brief.body), "Missing Reviewed revision field in " + brief.path)
