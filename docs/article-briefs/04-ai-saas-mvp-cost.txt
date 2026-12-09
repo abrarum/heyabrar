@@ -69,27 +69,27 @@ AI MVP Development Cost in 2026: Realistic Budgets - Bitsens
 https://bitsens.com/blog/ai-mvp-development-cost-2026.html
 
 COMPETITIVE EDITORIAL REVIEW
-Competitor 1:
-Competitor 2:
-Competitor 3:
-Competitor advantage:
-Reader advantage:
-Firsthand evidence:
-Unanswered questions:
-Offer fit:
-Editorial decisions:
-Reviewed revision:
+Competitor 1: https://netalith.com/blogs/saas-development/ai-saas-mvp-development-cost Compares effort at three hourly rates and works through model costs per session. I showed the hours behind each bid and separated a question from a customer.
+Competitor 2: https://bitsens.com/blog/ai-mvp-development-cost-2026.html Distinguishes a prototype handoff from a complete build and flags missing evaluations. I added a sign-in reuse example and asked what happens when support hours run out.
+Competitor 3: https://www.verabytesoftware.com/blog/saas-mvp-development-cost Gives feature-level hours including identity and permissions and a separate monthly bill. I named what each bid includes and showed the missing task as its own price.
+Competitor advantage: Verabyte offers broader coverage for early planning and Netalith lets a buyer compare hourly rates. Our narrower problem is choosing between actual proposals, so I kept one priced feature and a testable customer journey.
+Reader advantage: A founder can put the same missing feature into both bids, change the contract period and see the lower-cost vendor switch, then send both teams the same request.
+Firsthand evidence: Original fictional handbook budget and tested calculator, no client cost or measured model performance. At 3,000 input and 400 output tokens the assumed single call costs $0.003 + $0.002. 4,000 calls give $20. A costs $14,000 + 12 × $625 = $21,500. B costs $16,000 + 12 × $375 = $20,500. Both reach $19,000 after eight months. Krafted illustrates delivery experience only.
+Unanswered questions: Actual token usage, setup work and support commitments need vendor evidence. Readiness for paying customers belongs in #5. Recheck rates monthly, next January 9, 2027.
+Offer fit: Discuss your AI product budget goes to /#contact. I followed it on both mobile and desktop to the message field. The automatic Krafted example shows launch experience without implying its costs.
+Editorial decisions: Unlike the document troubleshooting guide and catalog experiment, lead with a purchase decision and carry one example through scope, monthly bills and a message to send. Keep arithmetic in the text and let readers edit two bids in place. Omit the spreadsheet download, extra FAQ and a generic price range. The model and infrastructure links verify rates, the audit link addresses a proposed rebuild, and the template handles proof and contact.
+Reviewed revision: 52d0eb050a91278a0e2e3ef8a707a29ee75383f6d41d9cae77a74e301be61a1a
 
 COMPREHENSION REVIEW / complete after reading the rendered article
-Reader takeaway:
-Decision exception:
-Usability check:
-Zero-context reader:
-Knowledge sequencing:
-Illustration comprehension:
+Reader takeaway: Ask both developers for the same source-linked answer at the same usage. A leaves out $2,000 of work, then saves $2,000 at launch but costs $250 more every month. Another typical customer adds $0.20 for AI until other costs change.
+Decision exception: At three months A saves $1,250 if support can be cancelled. If sources are unnecessary, reprice both bids. Bundled AI and different token consumption change the assumptions.
+Usability check: Read the rendered card through the automatic footer. Tried 3, 8 and 12 months, 10, 40 and 400 questions, zero customers, independent rates, invalid amounts, reset and contact navigation at 320, 390 and 1366 px. Tables fit without horizontal scrolling. The related preview draft is local only.
+Zero-context reader: Two fictional build prices can reverse over a year when one leaves work out and charges more for support. The card now names the calculator and the opening identifies the missing feature and monthly support before the first example.
+Knowledge sequencing: First identify what the buyer needs, then add the omitted work, compare support and test usage. Explain the bill before tokens. Moved the 20-question test above the inputs so the reader knows where to get the rate.
+Illustration comprehension: Editorial five-second check of card and cover on phone and desktop showed two build amounts and a one-year question. The first table highlights launch, monthly and annual amounts. The second shows how volume changes both bills. The calculator labels fixed charges separately and shows the cheaper option beneath both totals.
 
 INDEPENDENT FRESH-READER REVIEW
-Fresh reader findings:
-Reader review resolution:
-Fresh reader status: pending
-Fresh reader revision:
+Fresh reader findings: Two isolated AI readers reviewed rendered text and screenshots in order. The first paused at “At half a cent per answer” and correctly identified the pilot saving and missing scope. The second traced the launch adjustment and monthly bills, explained the eight-month tie and would request the same customer task and cancellation terms. Neither reported blockers.
+Reader review resolution: Clarified initial versus support rates, made the half-cent price conditional, added source-link tests to the vendor request and retested with a different reader. The second reader found the timing clear. Retained the provider link label for checking the exact storage plan and the single-call assumption alongside the explicit retry example. Both noticed a browser-localized decimal comma. Typed 0.005 in Chromium with English and German locales and verified the same value, so kept native number entry. Readers reviewed screenshots, browser interaction was tested separately.
+Fresh reader status: clear
+Fresh reader revision: 802d20b9f2781c80554593ed63af99e347e9d061f11c8ad787d7b55fe2e57d27

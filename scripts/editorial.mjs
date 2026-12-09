@@ -1,3 +1,4 @@
+import { quoteComparison } from "./quote-comparison.mjs"
 import { block } from "./blocks.mjs"
 import assert from "node:assert/strict"
 export function editorial(md, asset) {
@@ -65,6 +66,7 @@ export function editorial(md, asset) {
       )
     }
     if (kind === "calculator") {
+      if (value === "quote-comparison") return quoteComparison(env?.language)
       assert(value === "monthly-cost", "Unknown calculator")
       if (env?.language === "de")
         return '<fieldset class="note" data-cost data-locale="de-DE" data-currency="EUR"><legend>Monatliche KI-Kosten</legend><label>Anfragen pro Monat <input type="number" min="0" step="1" value="1000"></label><label>Kosten pro Anfrage (€) <input type="number" min="0" step="any" value="0.01"></label><output aria-live="polite">10,00 €</output></fieldset>'

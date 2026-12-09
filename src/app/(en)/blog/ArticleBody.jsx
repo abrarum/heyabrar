@@ -1,4 +1,5 @@
 "use client"
+import { quoteBudget } from "@/lib/quote-budget.mjs"
 import { useEffect, useRef } from "react"
 export default function ArticleBody({ html, slug }) {
   const ref = useRef(null)
@@ -24,6 +25,12 @@ export default function ArticleBody({ html, slug }) {
   }, [slug])
   function decide(e) {
     const button = e.target.closest("button")
+    if (button?.hasAttribute("data-example")) {
+      const budget = button.closest(".quote-budget")
+      for (const field of budget.querySelectorAll("input")) field.value = field.defaultValue
+      calculate(e)
+      return
+    }
     const box = button?.closest(".decision")
     if (!box) return
     const steps = Array.from(box.querySelectorAll("[data-step]"))
@@ -45,6 +52,16 @@ export default function ArticleBody({ html, slug }) {
       .focus()
   }
   function calculate(e) {
+    const budget = e.target.closest(".quote-budget")
+    if (budget) {
+      const fields = [...budget.querySelectorAll("input")]
+      budget.querySelector("output").value = fields.every(field => field.validity.valid)
+        ? quoteBudget(Object.fromEntries(fields.map(field => [field.name, field.valueAsNumber])), budget.lang)
+        : budget.lang === "de"
+          ? "Bitte füllen Sie alle Felder aus. Die Laufzeit beträgt mindestens einen Monat. Negative Beträge sind nicht möglich."
+          : "Fill in each field. Use at least one month and no negative amounts."
+      return
+    }
     const group = e.target.closest("[data-progress]")
     if (group) {
       const bar = group.querySelector("progress")

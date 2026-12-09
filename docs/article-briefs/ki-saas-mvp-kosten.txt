@@ -1,0 +1,40 @@
+HEYABRAR / ki-saas-mvp-kosten
+/blog/ki-saas-mvp-kosten
+Read docs/blog-editorial.txt before drafting.
+
+READER PROFILE
+Mode: Founder
+Reader: Gründerin oder Gründer mit zwei Angeboten für eine KI-Anwendung im Abo, vertraut mit Monatsbudgets, ohne Erfahrung mit KI-Abrechnung.
+Question: Welches Angebot ist für meinen Test und welches für ein ganzes Jahr günstiger?
+Short answer: Erst denselben Leistungsumfang und dieselbe Nutzung ansetzen, dann die einmaligen und laufenden Nettokosten für die tatsächliche Laufzeit vergleichen.
+First action: Beiden Anbietern dieselbe Aufgabe inklusive Quellenprüfung und monatlicher Fragenzahl schicken.
+Comprehension test: Kann der Leser die fehlende Leistung benennen, die monatliche Differenz erklären und erkennen, wann die Kündigungsfrist die Wahl verändert?
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://datafalke.de/wissen/saas-mvp-kosten/ Trennt einmalige Entwicklung, monatliche Infrastruktur und Wartung und nennt Nettopreise. Hier lassen sich die Kosten für zwei konkrete Angebote über verschiedene Laufzeiten vergleichen.
+Competitor 2: https://nilsstolle.de/blog/mvp-entwickeln-lassen-kosten Begrenzt die erste Version auf eine überprüfbare Kernaufgabe und trennt Weiterentwicklung von Betrieb. Deshalb die Variante ohne Quellenlink für einen kleineren Pilotversuch.
+Competitor 3: https://techsy.io/de/ressourcen/tools/mvp-kosten-rechner Schätzt die Entwicklung anhand von Funktionen und nennt jährliche Wartung. Unser Rechner beginnt mit zwei vorliegenden Angeboten und variiert die tatsächliche Nutzung.
+Competitor advantage: Datafalke bietet deutschen Käufern breitere Anhaltspunkte für marktübliche Preise und längerfristige Kosten, Techsy hilft vor der ersten Anfrage.
+Reader advantage: Bei der Suche nach SaaS-MVP-Kosten oder laufenden Kosten einer KI-App kann der Gründer zwei Nettopreise bereinigen und die Differenz nach drei, acht und zwölf Monaten selbst prüfen.
+Firsthand evidence: Eigener Beispielrechner mit fiktiven Angeboten, keine Projektabrechnung. Claude Haiku 4.5, Cloudflare Workers und R2 am 9. Dezember 2026 direkt geprüft. 0,005 USD × angenommene 0,90 EUR je USD ergeben 0,0045 EUR. Bei 4.000 Antworten sind das 18 EUR. Mit 4,50 EUR Hosting ergeben sich 622,50 und 372,50 EUR monatlich, nach zwölf Monaten einschließlich Entwicklung 21.470 und 20.470 EUR. Preise monatlich nachprüfen.
+Unanswered questions: Der tatsächliche Wechselkurs, Wiederholungen, Steuern, Mehrarbeit und Kündigungsfristen hängen vom konkreten Vertrag ab. Die Freigabe für zahlende Kunden gehört in einen eigenen Beitrag.
+Offer fit: „Budget für meine KI-App besprechen“ führt zum deutschen Nachrichtenfeld auf /de#contact. Krafted veranschaulicht die Umsetzung und liefert keine Beispielpreise.
+Editorial decisions: Die beiden früheren Artikel prüfen einzelne KI-Fehler. Hier steht die Kaufentscheidung im Mittelpunkt. Erst den Leistungsumfang angleichen, dann Laufzeit und Verbrauch prüfen. Nettopreise, Mindestlaufzeit und Planungskurs erläutert. Keine allgemeine Preisspanne, separate Datei oder zusätzliche FAQ. Die Links belegen Preise oder helfen bei der Entscheidung über einen Neubau.
+Reviewed revision: 71858f9d53504cb6d56b04519ed605ea4be60b3fb2aac5ac3d1b4c0ac4ee1a94
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway: Dieselbe Frage mit Quellenprüfung bei beiden Anbietern kalkulieren lassen. A fehlen 2.000 € Leistungsumfang, danach bleiben 2.000 € Startvorteil bei 250 € höheren Monatskosten.
+Decision exception: Nach drei Monaten spart A 1.250 € bei kündbarem Support, nach acht Monaten Gleichstand und nach zwölf spart B 1.000 €. Bei fehlendem Bedarf für Quellenlinks beide neu anfragen.
+Usability check: Von der Vorschaukarte bis zum Footer gelesen. Suche nach SaaS-MVP und Themenseite, Datumsformat, Euro-Beträge, Dezimalkomma, ungültige Eingaben, Rücksetzen, Kontakt und Sprachwechsel in beide Richtungen bei 320, 390 und 1366 px geprüft. Selbstkanonische Vorschau, noindex und Sprachverweise geprüft. Englisches Original mit Dollarwerten erneut getestet.
+Zero-context reader: Eine App, zwei Startpreise. Das fehlende Merkmal und der höhere Supportpreis erklären, warum der Preisvorteil verschwindet. Beispiel als fiktiv gekennzeichnet.
+Knowledge sequencing: Die Urlaubsfrage erklärt den Quellenlink vor dem Aufpreis. Supportstunden und Hosting stehen vor der Tabelle, die Annahmen zum Modell vor dem eigenen Rechentest. Fachbegriffe sind für die erste Entscheidung entbehrlich.
+Illustration comprehension: Redaktioneller Kurzcheck auf Mobilgerät und Desktop. Titelbild stellt zwei Entwicklungspreise gegenüber. Die Tabellen trennen Jahreskosten von Nutzungsvarianten. Den Tabellenkopf für kleine Displays gekürzt und die Worttrennung im Ergebnis korrigiert. Keine horizontalen Überläufe im Test.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: Zwei isolierte KI-Leser erhielten nur die gerenderte deutsche Ausgabe und Abbildungen. Der erste erkannte den Vorteil bei drei Monaten und die Kündigungsbedingung, vermisste bei „A gesamt“ den Monatsbezug. Beim zweiten Leser klärte der Einstieg den Begriff SaaS-MVP. Er konnte beide Angebote ohne Tokenrechnung vergleichen und würde dieselben 20 Fragen und Vertragsbedingungen anfordern. Beide meldeten keine Blockade.
+Reader review resolution: Monatsbezug und Annahme eines Aufrufs pro Frage vorgezogen, Spalten präzisiert, Mindestlaufzeit ergänzt und Rechnerbeträge auf getrennte Zeilen gesetzt. Nach erneuter Mobilprüfung las ein zweiter unabhängiger Leser die Fassung ohne Blockade. Der Test bleibt unmittelbar vor dem Rechner, da die Herkunft der Beispielpreise zuerst erklärt wird. Der Text zählt ausdrücklich alle Wiederholungen im Gesamtbetrag und teilt durch alle 20 Fragen, auch die unbeantwortbare. Die Projektkarte bleibt als gesonderter Praxisbeleg erhalten.
+Fresh reader status: clear
+Fresh reader revision: e5bc1b1e68ea1f7ee82f5437e2a8599cc9996b9bc30305f2e82d8c9b88eddbe8
+
+German translation source: ai-saas-mvp-cost 52d0eb050a91278a0e2e3ef8a707a29ee75383f6d41d9cae77a74e301be61a1a
+Reviewed English source: ai-saas-mvp-cost 52d0eb050a91278a0e2e3ef8a707a29ee75383f6d41d9cae77a74e301be61a1a

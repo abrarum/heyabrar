@@ -322,3 +322,31 @@
 :lang(de) .reading table :is(th, td)[style*="text-align:right"] {
   white-space: nowrap;
 }
+
+.reading .quote-budget {
+  border: 1px solid #66003333;
+  padding: clamp(12px, 3vw, 26px);
+  font-size: 16px;
+}
+.quote-budget legend { font-weight: 700; color: #660033; }
+.quote-budget > div { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.quote-budget fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+.reading .quote-budget input { border-radius: 8px; padding: 9px; font-variant-numeric: tabular-nums; }
+.reading .quote-budget output {
+  display: block;
+  white-space: pre-line;
+  background: #530228;
+  color: white;
+  font: 600 clamp(15px, 2vw, 18px)/1.8 var(--font-space-global);
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+.quote-budget button { color: #660033; font-size: 14px; padding: 9px 16px; }
+@media (max-width: 480px) {
+  .quote-budget > div { grid-template-columns: 1fr; }
+}
+.reading .quote-budget:lang(de) output {
+  hyphens: none;
+  text-wrap: balance;
+}
