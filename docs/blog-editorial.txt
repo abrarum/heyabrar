@@ -16,6 +16,22 @@ Pick ONE primary reader. When a technical explanation interrupts their decision,
 Keep the reasoning verifiable through sources and worked examples. Give the reader something useful before asking for a call.
 A personal style sample can inform rhythm and phrasing. The brief controls assumed knowledge, examples and structure.
 
+CHECK THE TITLE PROMISE
+
+Before choosing an example, write the question a reader would expect the headline and search result to answer.
+In the brief, record "Coverage plan:" followed by the questions that could change that reader’s decision. Recheck against search intent and the final title.
+One reader can need several answers. For a broad decision, outline those answers first. For a narrow repair, stay with the symptom and its causes. A benchmark can lead when the title promises that specific test.
+Treat proposed experiments in numbered briefs as evidence candidates. Keep useful research in the notes even when the article needs only one result.
+For each essential question, show how to check it, what the outcome means and what to do next. Fit the depth to the risk. A passing mention in a closing checklist may leave the decision unresolved.
+Give the reader a map of the decision before any extended example. Use one story across several questions only if it genuinely explains each one.
+
+After the competitive pass, scan the card, opening and headings. Which question appears to dominate? Compare it with the title.
+Mentally remove the experiment, its visuals and its download. Can the reader still make the promised decision? For an experiment-led title, check whether the method and limitations support the exact claim instead.
+Compare the plan with competitor omissions, the fresh reader’s expectations and the actual passages. Repair thin answers and shorten or move distracting evidence. Never silently narrow an assigned topic to fit a test.
+Record "Coverage review:" on one line with the reader’s expected questions, where each is answered, the dominant takeaway and what survives removing the example.
+Set "Coverage status:" to blocked for any material gap, even if the example is clear and useful. Use clear only after corrections and a fresh reading. Revisit these fields after changes.
+These are editorial checks. Do not impose word quotas, fixed headings or the same list of topics on every article.
+
 CHOOSE THE READER BEFORE RESEARCH
 
 Founder   Buying or funding a product. Assume no coding knowledge. Compare money, time, risk and options.
@@ -57,6 +73,7 @@ Copy this prompt into an article task and fill in the topic and any supplied evi
 
   Draft a HeyAbrar article about [topic] for [reader facing a specific decision].
   Read docs/blog-editorial.txt, docs/blog-publishing.txt and the matching brief in docs/article-briefs/ first.
+  Apply CHECK THE TITLE PROMISE before selecting evidence and again after independent review.
   Complete the reader profile before drafting. Use its comprehension test to challenge the outline.
   If an assignment conflicts with this reader’s needs, revise the assignment before drafting.
   Check existing posts for overlap, src/lib/work.js for relevant experience and src/lib/topics.mjs for the destination.
@@ -311,6 +328,8 @@ If a preview is inaccessible, provide the rendered content in reading order, inc
 The writer remains responsible for checking controls, visual layout and sources. The independent agent is not a human usability panel.
 
 Reviewer instructions
+  Pause after the title. Write down the questions you expect answered before reading the body. Keep this initial list.
+  After reading, compare it with what you actually learned. Name the dominant topic and any missing or superficial answer that could change your decision. Flag that gap as blocking even if every sentence was clear.
   Read once in order as the intended reader. Do not look ahead, research the topic or consult the repository.
   At each transition, say what you know so far. Stop mentally before each quote, example, result, graphic or download.
   Is it clear who produced it, what it shows and why it matters now? Flag any explanation that came too late.

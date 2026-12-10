@@ -1,5 +1,5 @@
 HEYABRAR / 05 / Batch 2
-Is your AI prototype ready for its first paying customers?
+Is Your AI Prototype Ready for Paying Customers?
 /blog/ai-prototype-production-checklist
 Category and service: ai-product-development
 Case study: /work/mintfit-ai-coaching
@@ -22,17 +22,23 @@ https://www.reddit.com/r/lovable/comments/1xqyjmq/anyone_running_a_saas_built_wi
 READER PROFILE
 Mode: Operator
 Reader: Product lead preparing a paid pilot. Can coordinate a customer trial and delegate technical tests.
-Question: Can we invite paying customers next month, or should we limit the pilot?
-Short answer: Release only the tasks customers can complete safely. Limit access when manual recovery works and delay affected tasks when money or private data is at risk.
-First action: Run one interrupted customer task with the team and agree who can pause access.
-Comprehension test: Can the lead distinguish an inconvenience that support can handle from a reason to delay?
+Question: Should we invite the first paying team on Monday, limit the offer or wait?
+Short answer: Decide separately for each paid task. Open what passed, limit only with a proven safeguard and hold unresolved serious risks. Make sure the smaller offer is still worth buying.
+First action: List the tasks customers will pay for and identify what could make each unsafe to launch.
+Comprehension test: Can the lead decide what to launch, limit or delay even when retries work but private data leaks, answers are unreliable or nobody notices failures?
+
+TITLE PROMISE
+Coverage plan: Can only authorized people see each customer’s data? Can we trust the answers on real tasks? How will we detect problems? Can we recover safely? Who steps in or stops the pilot?
+Coverage review: The original retry-led draft failed the headline check. Readers expect evidence for a paid launch, blockers, operational cost and a safe smaller offer. Sections 1 and 2 test permissions and representative work. Section 3 covers alerts, quality sampling and peak cost. Sections 4 and 5 test recovery, human intervention, capacity and rollback. The closing decision compares time saved with risk. Remove the observed retry result and the reader can still run all five checks and choose which tasks to enable.
+Coverage status: clear
 
 WORKING OUTLINE
-1. Compare launch, limited pilot and delay
-2. Walk through a customer losing progress
-3. Ask the team to demonstrate safe recovery
-4. Identify who can stop the pilot
-5. Record the launch decision
+1. Explain how to choose between launch, limited access and delay for each paid task.
+2. Check account isolation and private data handling before inviting customers.
+3. Test typical and difficult requests against known good answers. Decide when AI should defer.
+4. Show who watches for bad answers or failed jobs after launch, what triggers an alert and what happens next.
+5. Demonstrate recovery and rollback. Use the interrupted recap test briefly here and explain its limits.
+6. Check human review capacity, escalation and the authority to pause. Record the decision and owners.
 
 ORIGINAL WORK REQUIRED BEFORE PUBLICATION
 Give the pilot owner a launch checklist with named owners and blockers. Have an engineer repeat a failed test job and record outputs and charges, including failures. Keep logs as supporting evidence. A score cannot certify readiness.
@@ -69,27 +75,27 @@ From AI Prototype to Production | Galust
 https://galust.ai/guides/ai-prototype-to-production
 
 COMPETITIVE EDITORIAL REVIEW
-Competitor 1:
-Competitor 2:
-Competitor 3:
-Competitor advantage:
-Reader advantage:
-Firsthand evidence:
-Unanswered questions:
-Offer fit:
-Editorial decisions:
-Reviewed revision:
+Competitor 1: https://prograsec.com/insights/ai-prototype-to-production Checks access before retrieval and tests ambiguity. Added a permission check before the AI sees notes and an unassigned follow-up alongside a normal task.
+Competitor 2: https://www.etheon.com/index/from-ai-prototype-to-production-the-enterprise-implementation-guide Compares current performance with the proposed process and includes operating costs. Added time with and without AI, review effort and a peak workload rehearsal.
+Competitor 3: https://www.softwarechains.com/insights/ai-prototype-production-readiness-checklist Connects user corrections, failure investigation and rollback. Added an immediate alert for unauthorized sends and a rehearsal restoring the last working version.
+Competitor advantage: Prograsec goes deeper on retrieval permissions. Etheon connects adoption and governance to enterprise objectives. Software Chains gives engineers more detail on tracing, memory and release ownership.
+Reader advantage: The lead can measure the time saved after human review, test an entire pilot with fictional data, split drafting from sending and tell the buyer exactly what will be enabled. The sheet records a decision per task.
+Firsthand evidence: On 10 December 2026, a local Qwen3.5 4B model produced the same nine-token answer on five calls. Three deliberate process exits and retries used SQLite, fictional notes and simulated credits. Before/after totals for saved lists and credits matched at 1→2, 1→1 and 0→1. The last run generated twice. See docs/drafts/ai-prototype-production-checklist/retry.py and run.jsonl. No customer, paid API, network outage, concurrent request or real payment was tested.
+Unanswered questions: Each team must confirm its own access controls, workload, budget, customer agreements and payment records. A short rehearsal cannot certify security or model quality. Leave vendor-specific retry logic and long-term infrastructure design for a technical follow-up.
+Offer fit: Clicked “Discuss your paid pilot” in the mobile preview and reached /#contact with a message field. The automatic MintFit example illustrates fitting AI to a professional workflow. It is separate from the fictional sales team and local test.
+Editorial decisions: Replaced the retry-led opening, cover, outline and download with a decision about two paid tasks. Kept the short observed result within recovery. Cut the retry table, raw logs, API tutorial and generic FAQ. The earlier audit concerns rebuilds and the cost article compares quotes. This guide ends with a customer promise and conditions to expand. Checked evaluation guidance at https://platform.openai.com/docs/guides/evaluation-best-practices and retry limitations at https://docs.stripe.com/error-low-level and https://developers.openai.com/api/docs/guides/error-codes .
+Reviewed revision: 0d2bc978a9e69040b16ac06d04c8e1f5de31ce7708e9e16ede63c562f2e9cee8
 
 COMPREHENSION REVIEW / complete after reading the rendered article
-Reader takeaway:
-Decision exception:
-Usability check:
-Zero-context reader:
-Knowledge sequencing:
-Illustration comprehension:
+Reader takeaway: List drafting and sending separately. Allow only tested work with support in place. Hold shared access failures even if credits reconcile and stop automated promises even if all requests finish.
+Decision exception: A reviewed draft can be useful if errors are caught and the customer accepts the smaller offer. Wait if the customer needs automatic delivery or the workaround is unsafe.
+Usability check: Walked the fictional discount through the decision sheet for drafting and sending. Tested the card and file contents at 320, 390 and 1400 px, inspected the rendered text through the automatic footer and followed the mobile contact link. No page overflow or broken images.
+Zero-context reader: The cover asks two questions. The opening explains how the risk changes once a client receives an email. The first action is to separate the paid tasks before testing them.
+Knowledge sequencing: Establish the customer's promise before describing checks. Define expected behavior before judging AI output, one credit before measuring retries and support time before estimating capacity. Introduce the sample offer and worksheet before showing them.
+Illustration comprehension: The customer message separates drafting and sending at a glance. The table pairs each note with the expected email behavior. Checked the cover and layout on phone and desktop. This is editorial inspection, not a human panel.
 
 INDEPENDENT FRESH-READER REVIEW
-Fresh reader findings:
-Reader review resolution:
-Fresh reader status: pending
-Fresh reader revision:
+Fresh reader findings: The first isolated reader flagged the Monday offer because time saved, workload and backup evidence were absent from the decision. The second isolated reader expected safe launch criteria, realistic work, blockers, privacy, sustainable costs and support, and a restricted offer. All six were answered. They distinguished the simulated retry from the fictional pilot, opened the sheet and chose to list each task and hold automatic sending. No blockers.
+Reader review resolution: Added explicit hypothetical outcomes for workload, time and backup before the customer offer. Named both launch decisions. Rechecked header placement at scroll position zero and repeated the browser checks. Kept the short closing question and repeated stop check as part of the release decision. The meeting context is implicit. Left the shared MintFit card unchanged and avoided inventing a coach incident.
+Fresh reader status: clear
+Fresh reader revision: b72d2f59a2d597e0f61febb654197750bb6ba86b020108f484a5ae2ef53969c4

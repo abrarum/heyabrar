@@ -21,6 +21,7 @@ Unanswered questions: Der tatsächliche Wechselkurs, Wiederholungen, Steuern, Me
 Offer fit: „Budget für meine KI-App besprechen“ führt zum deutschen Nachrichtenfeld auf /de#contact. Krafted veranschaulicht die Umsetzung und liefert keine Beispielpreise.
 Editorial decisions: Die beiden früheren Artikel prüfen einzelne KI-Fehler. Hier steht die Kaufentscheidung im Mittelpunkt. Erst den Leistungsumfang angleichen, dann Laufzeit und Verbrauch prüfen. Nettopreise, Mindestlaufzeit und Planungskurs erläutert. Keine allgemeine Preisspanne, separate Datei oder zusätzliche FAQ. Die Links belegen Preise oder helfen bei der Entscheidung über einen Neubau.
 Reviewed revision: 71858f9d53504cb6d56b04519ed605ea4be60b3fb2aac5ac3d1b4c0ac4ee1a94
+Pre-coverage revision: 71858f9d53504cb6d56b04519ed605ea4be60b3fb2aac5ac3d1b4c0ac4ee1a94
 
 COMPREHENSION REVIEW / complete after reading the rendered article
 Reader takeaway: Dieselbe Frage mit Quellenprüfung bei beiden Anbietern kalkulieren lassen. A fehlen 2.000 € Leistungsumfang, danach bleiben 2.000 € Startvorteil bei 250 € höheren Monatskosten.

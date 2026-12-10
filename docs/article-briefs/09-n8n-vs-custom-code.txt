@@ -27,6 +27,11 @@ Short answer: Find the first repeated action and fix it there if possible. Consi
 First action: Ask the workflow owner to show what happens when the same lead arrives twice in a test account.
 Comprehension test: Can the operator describe what must happen once and what can safely be repeated?
 
+TITLE PROMISE
+Coverage plan: Decide what to keep, move or rebuild based on failure patterns, volume, testing, observability, maintenance cost and migration risk. Use one retry as evidence.
+Coverage review:
+Coverage status:
+
 WORKING OUTLINE
 1. Show one lead receiving two emails
 2. Locate the repeated step

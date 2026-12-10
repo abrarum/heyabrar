@@ -79,6 +79,7 @@ Unanswered questions: Actual token usage, setup work and support commitments nee
 Offer fit: Discuss your AI product budget goes to /#contact. I followed it on both mobile and desktop to the message field. The automatic Krafted example shows launch experience without implying its costs.
 Editorial decisions: Unlike the document troubleshooting guide and catalog experiment, lead with a purchase decision and carry one example through scope, monthly bills and a message to send. Keep arithmetic in the text and let readers edit two bids in place. Omit the spreadsheet download, extra FAQ and a generic price range. The model and infrastructure links verify rates, the audit link addresses a proposed rebuild, and the template handles proof and contact.
 Reviewed revision: 52d0eb050a91278a0e2e3ef8a707a29ee75383f6d41d9cae77a74e301be61a1a
+Pre-coverage revision: 52d0eb050a91278a0e2e3ef8a707a29ee75383f6d41d9cae77a74e301be61a1a
 
 COMPREHENSION REVIEW / complete after reading the rendered article
 Reader takeaway: Ask both developers for the same source-linked answer at the same usage. A leaves out $2,000 of work, then saves $2,000 at launch but costs $250 more every month. Another typical customer adds $0.20 for AI until other costs change.

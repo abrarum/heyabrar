@@ -79,6 +79,7 @@ Unanswered questions: These ten synthetic examples do not measure merchant error
 Offer fit: Discuss your Shopify catalog workflow opens /shopify-custom-app-development. The automatic /work/krafted-ai-shopify-app case study is separate from this model test.
 Editorial decisions: Introduce the customer’s 70 cm gap and attribute the AI draft before quoting it. Spell out which width fits. Use a small decision table and Excel sheet with an example. Clarify that 8 liters for the small bag is hypothetical. Define SKU before the prompt and show a real-looking handle before overwrite guidance. Unlike the founder checklist and the five-cause chatbot investigation, this article works through a batch. Omitted a separate process diagram and FAQ because they repeated the decisions. No universal sampling percentage.
 Reviewed revision: 8908d6da929766c4e0f358557f22d35d3c53b97d11cc40c3732637d45bce9d30
+Pre-coverage revision: 8908d6da929766c4e0f358557f22d35d3c53b97d11cc40c3732637d45bce9d30
 
 COMPREHENSION REVIEW / complete after reading the rendered article
 Reader takeaway: Compare the listing with the supplier record for that exact item. Hold the shelf and all its rows until the supplier resolves 80 versus 60 cm. Fix unsupported copy only where the remaining facts are known.

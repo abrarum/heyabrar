@@ -78,6 +78,7 @@ Unanswered questions: The shipping scenario is illustrative. The Qwen test used 
 Offer fit: Review a wrong answer with me goes to /#contact. ADAC provides separate retrieval evidence in the standard footer.
 Editorial decisions: Kept the single shipping investigation and bounded PDF test, unlike the longer buying guide in article 1. Named chunking, metadata filtering and regression tests after the reader knows what to do. Added an expiry-date check and distinguished a badly split passage from one cut short later. Skipped additional labels, diagrams and tool blocks because they would repeat the action.
 Reviewed revision: 90cc9e02c380e96183a0d45e289366d0512bd48f437ff8d0ce0223d40edde0a7
+Pre-coverage revision: 90cc9e02c380e96183a0d45e289366d0512bd48f437ff8d0ce0223d40edde0a7
 
 COMPREHENSION REVIEW
 Reader takeaway: Compare the question and approved policy with what the AI actually saw. If the standard-only condition is missing, fix the passage. If present, test whether the chatbot distinguishes standard from express before comparing models.

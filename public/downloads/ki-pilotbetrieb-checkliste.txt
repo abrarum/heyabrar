@@ -1,0 +1,67 @@
+HEYABRAR / ENTSCHEIDUNGSHILFE FÜR DEN KI-PILOTBETRIEB
+
+Ein Blatt pro Aufgabe, etwa „E-Mail entwerfen“ oder „E-Mail versenden“.
+Verwenden Sie erfundene Daten. Notieren Sie nur Verweise auf Tests,
+keine Kundendaten.
+
+Aufgabe und Zusage an den Kunden ____________________________________
+Datum und Version __________________ Wer entscheidet? _______________
+Zeitaufwand mit und ohne KI _________________________________________
+Welcher Fehler würde den Start verhindern? __________________________
+
+Je Prüfung bitte Ergebnis, Zuständigkeit und Nachweis festhalten.
+Ergebnis: bestanden, nicht bestanden oder ungeprüft.
+Falls eine Prüfung entfällt, begründen Sie das kurz.
+
+1. Datenschutz und Zugriff
+Testen Sie ein fremdes Konto, die Suche, KI-Antworten und einen alten
+Link nach dem Entzug der Zugriffsrechte. Wer speichert Kopien?
+Entspricht die Löschung den Anforderungen des Kunden?
+Ergebnis / zuständige Person / Nachweis _____________________________
+
+2. Zuverlässigkeit der KI
+Legen Sie die erwartete Antwort für typische, unklare und riskante
+Fälle vorab fest. Welche ernsten Fehler traten auf? Fallen sie bei
+der Prüfung auf und lassen sie sich rechtzeitig korrigieren?
+Ergebnis / zuständige Person / Nachweis _____________________________
+
+3. Überwachung im Betrieb
+Verzögern Sie einen Auftrag und melden Sie eine falsche Antwort.
+Wer hat wann reagiert? ______________________________________________
+Spitzenlast / Wartezeit / Kosten pro Auftrag ________________________
+Wann muss jemand sofort eingreifen? _________________________________
+Wer prüft die Qualität wie oft und mit wessen Zustimmung? ____________
+Ergebnis / zuständige Person / Nachweis _____________________________
+
+4. Wiederherstellung und Abrechnung
+Unterbrechen Sie einen Auftrag und wiederholen Sie ihn. Testen Sie
+auch zwei schnelle Klicks. Zählen Sie Ergebnisse, Abbuchungen und
+ausgelöste Aktionen. Kann der Support den Fehler beheben?
+Erwartet __________________________ Beobachtet ______________________
+Ergebnis / zuständige Person / Nachweis _____________________________
+
+5. Eingreifen und Vertretung
+Testen Sie den Ausfall der Person, die üblicherweise die Freigabe
+erteilt. Stoppen Sie einen wartenden Auftrag. Was kam beim Kunden an?
+Letzte funktionierende Version / Ergebnis der Rückkehr ______________
+Supportzeit pro Tag ______ Minuten je Fall ______ Fälle pro Tag _____
+Ansprechperson _____________________ Vertretung _____________________
+Ergebnis / zuständige Person / Nachweis _____________________________
+
+ENTSCHEIDUNG
+Stellen Sie Aufgaben mit ernsten ungeklärten Risiken zurück. Das
+gilt auch für ungeprüfte Risiken. Bei gemeinsam genutzten Daten oder
+Systemen gilt der Stopp für alle betroffenen Aufgaben.
+Eine eingeschränkte Freigabe setzt erprobte Schutzmaßnahmen und
+genügend Personal voraus. Geben Sie nur frei, was den Test bestanden
+hat. Klären Sie, ob das Angebot dem Kunden so noch genügt.
+
+Freigeben / eingeschränkt freigeben / zurückstellen _________________
+Wer hat wann zugestimmt? ____________________________________________
+Gruppe und freigegebene Aufgaben ____________________________________
+Schutzmaßnahmen und gesperrte Funktionen ____________________________
+Stopp bei _________________________ Wer kann sofort stoppen? ________
+Wer informiert Kunden und korrigiert die Folgen? ____________________
+Wer behebt den Fehler bis wann? _____________________________________
+Was muss vor dem Neustart oder der Ausweitung funktionieren? ________
+Erneute Prüfung: Datum, Ergebnis und Freigabe durch __________________

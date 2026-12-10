@@ -1,6 +1,8 @@
 # HeyAbrar article workflow
 
 Read docs/blog-editorial.txt, docs/blog-publishing.txt and the matching reader brief before drafting.
+Apply CHECK THE TITLE PROMISE before choosing evidence and after independent review in both languages.
+A useful experiment can still leave the headline unanswered. Block handoff until the reader can make the full decision.
 After writing or revising a draft, automatically perform the competitive editorial review in docs/blog-editorial.txt in the same task, before handoff.
 Open competing articles, record the comparison in the brief, apply worthwhile improvements within scope and check the final text against the findings.
 Read the rendered article from card to automatic footer as the primary reader. Compare recent posts and justify each link and optional block by what it helps that reader do.

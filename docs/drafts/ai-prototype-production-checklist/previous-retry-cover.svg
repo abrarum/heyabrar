@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+<title>Will retrying a meeting recap use another credit?</title>
+<rect width="960" height="540" fill="#f2e7d9"/>
+<rect x="96" y="54" width="768" height="315" rx="26" fill="#fffdf8"/>
+<g fill="#49132a" font-family="Arial,sans-serif" text-anchor="middle">
+<text x="480" y="126" font-size="40" font-weight="bold">Meeting recap</text>
+<path stroke="#decfbd" stroke-width="3" d="M96 156H864"/>
+<circle cx="292" cy="218" r="24" fill="#efbf04"/>
+<text x="292" y="232" font-size="40" font-weight="bold">!</text>
+<text x="520" y="230" font-size="43">Connection lost</text>
+<rect x="351" y="268" width="258" height="73" rx="37" fill="#630032"/>
+<text x="480" y="317" fill="white" font-size="38" font-weight="bold">Try again</text>
+<text x="480" y="465" font-size="48" font-family="Georgia,serif">Will that cost me another credit?</text>
+</g></svg>

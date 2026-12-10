@@ -20,6 +20,7 @@ Do not ask again for the same approved revision.
 LOCALIZE
 
 Read docs/blog-editorial.txt and the English article and brief.
+Check the German headline against local reader expectations. Write a separate Coverage plan, Coverage review and Coverage status in the German brief. Flag any missing answer in the English source before carrying it over.
 Complete the German reader profile in docs/article-briefs and preserve its /blog/german-slug identifier.
 The public URL is /de/blog/german-slug.
 Write content/blog/german-slug.md with language: de, translationOf: english-slug and its own slug, title, description, tags, coverAlt and ctaLabel.

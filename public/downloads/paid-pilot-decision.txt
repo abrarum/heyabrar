@@ -1,0 +1,58 @@
+HEYABRAR / PAID PILOT DECISION SHEET
+
+Use one copy per task, such as drafting an email or sending it.
+Use fictional data. Record test references here, never customer details.
+
+Task and customer promise ____________________________________________
+Date and version ________________________ Decision owner _____________
+Time with and without the tool _______________________________________
+What would make this task unsafe? ____________________________________
+
+For each check, record PASS, FAIL or UNTESTED, an owner and what you saw.
+If a check does not apply, explain why.
+
+1. Privacy
+Try another account, search, AI answers and a revoked user's old link.
+Check who keeps copies and whether deletion meets the customer's terms.
+Result / owner / evidence ____________________________________________
+
+2. AI reliability
+Try everyday, ambiguous and high-risk inputs. Define the expected answer
+first. Record serious errors. Can a reviewer catch and correct them?
+Result / owner / evidence ____________________________________________
+
+3. Monitoring
+Trigger a delay and report an incorrect answer. Who noticed and when?
+Peak demand test / wait time / cost per task _________________________
+What triggers an immediate pause? ____________________________________
+Who checks quality, how often and with what permission? ______________
+Result / owner / evidence ____________________________________________
+
+4. Recovery and billing
+Interrupt a request, retry it and try two quick clicks. Count completed
+results, charges and outgoing actions. Test support's correction.
+Expected _________________________ Actual ___________________________
+Result / owner / evidence ____________________________________________
+
+5. Human intervention
+Remove the usual approver. What happens to waiting work? Test the stop
+control on a queued task and check what actually reached the customer.
+Last working version and result of switching back ____________________
+Support hours __________ Minutes per case ______ Daily capacity ______
+Primary contact ______________________ Backup _______________________
+Result / owner / evidence ____________________________________________
+
+DECISION
+Hold any task with an unresolved or untested serious risk. If the risk
+affects shared data or systems, hold every affected task.
+Limit only with a tested safeguard and enough people to run it.
+Open only what passed. Confirm the customer still wants this scope.
+
+Open / limit / hold ___________ Who agreed and when __________________
+Allowed group and tasks _____________________________________________
+Safeguards and disabled actions _____________________________________
+Pause if __________________________ Who can pause it now ____________
+Who contacts customers and corrects affected work? __________________
+Fix owner and due date ______________________________________________
+What needs to pass before expanding or restarting? __________________
+Retest date, outcome and person approving restart ___________________

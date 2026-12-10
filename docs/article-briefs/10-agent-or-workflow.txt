@@ -23,6 +23,11 @@ Short answer: Use fixed steps for clear rules. Add AI to interpret varied wordin
 First action: List which changes the system can make without customer confirmation.
 Comprehension test: Can the founder explain why understanding a message and changing a booking are separate permissions?
 
+TITLE PROMISE
+Coverage plan: Compare fixed rules, agent judgment and a hybrid for ambiguous requests, permissions, cost, failure handling and human approval. Explain how to test the choice.
+Coverage review:
+Coverage status:
+
 WORKING OUTLINE
 1. Show a clear request and an ambiguous one
 2. Compare fixed rules, AI interpretation and independent action

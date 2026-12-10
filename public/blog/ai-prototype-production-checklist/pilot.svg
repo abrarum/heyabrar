@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+<title>A customer's two requests for the pilot</title>
+<rect width="960" height="540" fill="#f2e7d9"/>
+<path fill="#fffdf8" d="M100 60H860Q900 60 900 100V390Q900 430 860 430H220L115 490V430H100Q60 430 60 390V100Q60 60 100 60"/>
+<g fill="#49132a" font-family="Arial,sans-serif">
+<circle cx="138" cy="144" r="35" fill="#efbf04"/>
+<path d="M117 130h42v28h-42zM117 130l21 16 21-16" stroke="currentColor" fill="none" stroke-width="4" stroke-linejoin="round"/>
+<text x="196" y="156" font-size="36" font-weight="bold">Your first customer</text>
+<text x="104" y="262" font-size="50">Can AI draft our follow-up?</text>
+<text x="104" y="349" font-size="50" font-weight="bold">Can it send it to the client?</text>
+</g></svg>

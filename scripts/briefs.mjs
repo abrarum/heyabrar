@@ -41,6 +41,11 @@ Read docs/blog-editorial.txt before drafting.
 READER PROFILE
 ${fields(profile)}
 
+TITLE PROMISE
+Coverage plan:
+Coverage review:
+Coverage status:
+
 COMPETITIVE EDITORIAL REVIEW
 ${fields(competitive)}
 Reviewed revision:
@@ -93,6 +98,16 @@ export function readerRevision(source) {
 
 export function competitiveReview(brief, slug, source, record = false) {
   checkBrief(brief, slug, true)
+  const revision = reviewRevision(source)
+  // Preserve only the exact published editions reviewed before the coverage check.
+  const legacy = !record && /^status: published$/m.test(source)
+    && brief.body.includes("Pre-coverage revision: " + revision)
+    && !/^Coverage (plan|review|status):/m.test(brief.body)
+  if (!legacy) {
+    required(brief, "Coverage plan")
+    required(brief, "Coverage review")
+    assert(required(brief, "Coverage status") === "clear", slug + ": unresolved title coverage. See Coverage review in " + brief.path)
+  }
   const hosts = new Set()
   for (const field of competitive) {
     const value = required(brief, field)
@@ -107,7 +122,6 @@ export function competitiveReview(brief, slug, source, record = false) {
   assert(status === "clear", slug + ": unresolved independent reader review")
   assert(fingerprint === readerRevision(source),
     slug + ": fresh reader review missing or stale. Repeat with a new reader before recording review.")
-  const revision = reviewRevision(source)
   const marker = /^Reviewed revision:.*$/m
   assert(marker.test(brief.body), "Missing Reviewed revision field in " + brief.path)
   if (record) {

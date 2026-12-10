@@ -27,6 +27,11 @@ Short answer: Compare how Flow, a connector and a custom app confirm receipt bef
 First action: Ask the warehouse how staff can check whether an order already arrived.
 Comprehension test: Can the merchant decide what to check before sending the order again?
 
+TITLE PROMISE
+Coverage plan: Compare Flow, a custom app and a split solution for routing rules, warehouse integration, delayed replies, duplicate prevention, visibility and ongoing ownership.
+Coverage review:
+Coverage status:
+
 WORKING OUTLINE
 1. Show an order accepted with no reply
 2. Compare the three options and their limits

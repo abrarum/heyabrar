@@ -6,6 +6,9 @@ Use this file for commands, metadata, block syntax and release checks.
 
 1. Run npm run blog:new -- my-article
 This also creates docs/article-briefs/my-article.txt unless a brief already exists for that URL.
+Follow CHECK THE TITLE PROMISE in docs/blog-editorial.txt. Write Coverage plan before choosing an experiment.
+After independent reading, complete Coverage review and Coverage status in the brief. Missing or blocked coverage prevents review, translation approval and publication.
+For an older brief, add those three fields when revising the article. The original published revision alone retains its previous review.
 Complete its READER PROFILE before drafting. Use the reader's question to choose the opening, examples and level of detail.
 Apply HOW MUCH TECHNICAL DETAIL TO INCLUDE in docs/blog-editorial.txt. Explain the fix first and keep only terms the reader can use.
 Start with the reader’s task and compare recent articles. All body blocks are optional. Apply READ THE WHOLE PAGE AS ONE READER in docs/blog-editorial.txt before handoff.

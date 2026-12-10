@@ -23,6 +23,11 @@ Short answer: Check costly fields separately before removing review. A correct t
 First action: Ask each vendor to show missed fields and cases requiring manual review on the same sample.
 Comprehension test: Can the buyer explain which error would stop approval even with a high overall score?
 
+TITLE PROMISE
+Coverage plan: Choose representative invoices, verify ground truth, measure costly field errors and exceptions, set review thresholds and monitor errors after rollout.
+Coverage review:
+Coverage status:
+
 WORKING OUTLINE
 1. Show a correct total with a wrong line item
 2. Decide which errors could change a payment

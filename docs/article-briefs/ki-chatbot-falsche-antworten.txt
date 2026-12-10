@@ -21,6 +21,7 @@ Unanswered questions: Keine erneute Messung mit deutschen Eingaben, kein Modellv
 Offer fit: Eine falsche Antwort mit mir prüfen verweist auf /de#contact. Der separate ADAC-Fall führt zu /de/projekte/adac-rag-semantische-suche.
 Editorial decisions: Die Suche nach einer korrigierten Supportanfrage wird zum Einstieg in die Diagnose. Der Modellvergleich bewertet, ob Antworten für Kunden geeignet sind. Anders als der erste deutsche Kaufratgeber bleibt dieser Text bei einem Fall ohne FAQ oder Checkliste. Chunking, Metadatenfilter und Regressionstests folgen der praktischen Erklärung. Auf Metriken und Produktvergleiche verzichten wir.
 Reviewed revision: f9f735772d1c6ea27e0dfba89575ec7695a0ab67d2541623d435ad7181f60b5a
+Pre-coverage revision: f9f735772d1c6ea27e0dfba89575ec7695a0ab67d2541623d435ad7181f60b5a
 
 COMPREHENSION REVIEW / complete after reading the rendered article
 Reader takeaway: Frage, übermittelte Textstellen und sichtbare Antwort vergleichen. Bei fehlender Einschränkung zuerst die Textauswahl prüfen. Bei vollständigen Angaben beide Versandarten einzeln testen.

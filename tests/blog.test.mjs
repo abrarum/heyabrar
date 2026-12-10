@@ -94,6 +94,9 @@ Question: Can I keep my app?
 Short answer: Compare the repair cost first.
 First action: Ask for a demo.
 Comprehension test: What evidence would justify replacing the app?
+Coverage plan: Compare repair with replacing the app and identify what evidence changes the decision.
+Coverage review: The reader expected both options. The opening explains the choice and the closing gives the exception even without the example.
+Coverage status: clear
 Reader takeaway: Ask to see the failure before paying for a rebuild.
 Decision exception: Replacing it may cost less when every feature needs changes.
 Usability check: The comparison shows which quote includes migration.
@@ -130,7 +133,7 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.equal(run("article", "new", slug).status, 0)
   const template = fs.readFileSync(brief, "utf8")
   assert.match(template, /Comprehension test:/)
-  for (const field of ["Zero-context reader", "Knowledge sequencing", "Illustration comprehension", "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"])
+  for (const field of ["Coverage plan", "Coverage review", "Coverage status", "Zero-context reader", "Knowledge sequencing", "Illustration comprehension", "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"])
     assert.ok(template.includes(field + ":"))
   assert.match(run("blog", "--preview", "--check").stderr, /needs Mode/)
   fs.renameSync(brief, planned)
@@ -151,17 +154,21 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.match(publish().stderr, /needs Usability check/)
   assert.equal(fs.readFileSync(file, "utf8"), review)
   const record = () => run("article", "review", slug)
-  for (const field of ["Zero-context reader", "Knowledge sequencing", "Illustration comprehension", "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"]) {
+  for (const field of ["Coverage plan", "Coverage review", "Coverage status", "Zero-context reader", "Knowledge sequencing", "Illustration comprehension", "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"]) {
     assert.ok(pending.includes(field))
     fs.writeFileSync(planned, reviewed(slug, review).replace(new RegExp("^" + field + ":.*", "m"), field + ": pending"))
     assert.match(record().stderr, new RegExp("needs " + field))
     assert.match(publish().stderr, new RegExp("needs " + field))
   }
+  fs.writeFileSync(planned, reviewed(slug, review).replace("Coverage status: clear", "Coverage status: blocked"))
+  assert.match(record().stderr, /unresolved title coverage/)
+  assert.match(publish().stderr, /unresolved title coverage/)
+  assert.match(run("article", "approve-translation", slug, "de-test", "--approve-translation").stderr, /unresolved title coverage/)
   fs.writeFileSync(planned, reviewed(slug).replace("three.example", "one.example"))
   assert.match(record().stderr, /different publishers/)
   fs.writeFileSync(planned, reviewed(slug).replace("Added an example", "pending"))
   assert.match(record().stderr, /needs Editorial decisions/)
-  fs.writeFileSync(planned, reviewed(slug, review).replace("status: clear", "status: blocked"))
+  fs.writeFileSync(planned, reviewed(slug, review).replace("Fresh reader status: clear", "Fresh reader status: blocked"))
   assert.match(record().stderr, /unresolved independent/)
   assert.match(publish().stderr, /unresolved independent/)
   fs.writeFileSync(planned, reviewed(slug, review))
@@ -213,7 +220,7 @@ test("German work requires approval for the reviewed English revision and never 
   fs.writeFileSync(file(de), german)
   fs.writeFileSync(brief(de), reviewed(de, german) + "\n" + source + "\n")
   const germanBrief = fs.readFileSync(brief(de), "utf8")
-  fs.writeFileSync(brief(de), germanBrief.replace("status: clear", "status: blocked"))
+  fs.writeFileSync(brief(de), germanBrief.replace("Fresh reader status: clear", "Fresh reader status: blocked"))
   assert.match(run("review", de).stderr, /unresolved independent/)
   fs.writeFileSync(brief(de), germanBrief)
   ok("review", de)

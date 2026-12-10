@@ -27,6 +27,11 @@ Short answer: Match the item and location in both stores before blaming a delay.
 First action: Compare the two order histories for one oversold item.
 Comprehension test: Can the manager decide when faster updates would still leave the wrong stock count?
 
+TITLE PROMISE
+Coverage plan: Trace stock ownership, reservations, synchronization delays and failed updates. Explain containment, reconciliation and prevention for each likely cause.
+Coverage review:
+Coverage status:
+
 WORKING OUTLINE
 1. Show two buyers and one unit
 2. Match product codes and locations

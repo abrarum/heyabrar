@@ -23,6 +23,11 @@ Short answer: Transfer cases when identity, authority or the answer is uncertain
 First action: Have two team members route the same difficult ticket and compare their reasons.
 Comprehension test: Can the manager name the owner and minimum information needed when identity is uncertain?
 
+TITLE PROMISE
+Coverage plan: Identify risk and uncertainty triggers, escalation rules, context to transfer, queue ownership, wait-time fallback and how to spot missed handoffs.
+Coverage review:
+Coverage status:
+
 WORKING OUTLINE
 1. Show a customer repeating a request
 2. Identify when to stop

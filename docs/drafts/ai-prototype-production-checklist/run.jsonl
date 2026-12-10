@@ -1,0 +1,21 @@
+{"date": "2026-12-10T04:41:44.005174+00:00", "model": "qwen3.5:4b", "prompt": "Extract the one assigned task as a single line: name, action, deadline. No commentary. Notes: Mia will send the revised proposal by Friday. A discount was discussed but nobody agreed to offer one.", "job": "meeting-17", "units": "simulated app credits, no money or payment API"}
+{"policy": "rerun", "interrupt": "after", "attempt": 1}
+{"action": "generated", "output": "Mia, send revised proposal, Friday", "output_tokens": 9}
+{"exit_code": 42, "saved_drafts": 1, "credits_used": 1}
+{"policy": "rerun", "interrupt": "none", "attempt": 2}
+{"action": "generated", "output": "Mia, send revised proposal, Friday", "output_tokens": 9}
+{"action": "returned new draft", "output": "Mia, send revised proposal, Friday"}
+{"exit_code": 0, "saved_drafts": 2, "credits_used": 2}
+{"policy": "reuse", "interrupt": "after", "attempt": 1}
+{"action": "generated", "output": "Mia, send revised proposal, Friday", "output_tokens": 9}
+{"exit_code": 42, "saved_drafts": 1, "credits_used": 1}
+{"policy": "reuse", "interrupt": "none", "attempt": 2}
+{"action": "return saved draft", "output": "Mia, send revised proposal, Friday"}
+{"exit_code": 0, "saved_drafts": 1, "credits_used": 1}
+{"policy": "reuse", "interrupt": "before", "attempt": 1}
+{"action": "generated", "output": "Mia, send revised proposal, Friday", "output_tokens": 9}
+{"exit_code": 42, "saved_drafts": 0, "credits_used": 0}
+{"policy": "reuse", "interrupt": "none", "attempt": 2}
+{"action": "generated", "output": "Mia, send revised proposal, Friday", "output_tokens": 9}
+{"action": "returned new draft", "output": "Mia, send revised proposal, Friday"}
+{"exit_code": 0, "saved_drafts": 1, "credits_used": 1}

@@ -1,0 +1,45 @@
+HEYABRAR / ki-prototyp-bereit-fuer-zahlende-kunden
+/blog/ki-prototyp-bereit-fuer-zahlende-kunden
+Read docs/blog-editorial.txt before drafting.
+
+READER PROFILE
+Mode: Operator
+Reader: Produktverantwortliche, die über den ersten bezahlten Pilotbetrieb mit einem Kunden entscheiden.
+Question: Welche Funktionen können wir dem ersten zahlenden Kunden am Montag anbieten?
+Short answer: Jede Aufgabe einzeln prüfen. Nur freigeben, was sicher funktioniert und dem Kunden auch mit den nötigen Kontrollen Zeit spart.
+First action: Die zugesagten Aufgaben getrennt aufschreiben und je Aufgabe festhalten, welcher Fehler den Start verhindern würde.
+Comprehension test: Kann die Leserin trotz erfolgreicher Wiederherstellung zwischen geprüften Entwürfen, einem Versandstopp und einer Sperre bei Datenlecks unterscheiden?
+
+TITLE PROMISE
+Coverage plan: Zugriffsrechte und Datenhaltung, Zuverlässigkeit bei unklaren Eingaben, Überwachung von Qualität, Wartezeit und Kosten, Wiederherstellung und Abrechnung, Vertretung und Freigabe sowie der tatsächliche Nutzen für den Kunden.
+Coverage review: Die Überschrift verspricht eine Entscheidung über den ersten bezahlten Einsatz. Kapitel 1 prüft Zugriffsrechte und Löschung, Kapitel 2 die Qualität bei Mehrdeutigkeit, Kapitel 3 Störungen, Aufwände und Warnungen, Kapitel 4 die Wiederherstellung, Kapitel 5 Vertretung und Rückkehr zur letzten Version. Auch ohne das lokale Experiment kann der Vertrieb die beiden Aufgaben getrennt prüfen und den Pilotumfang festlegen.
+Coverage status: clear
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://kionier.de/betrieb/pilot-zu-betrieb/ Trennt fachliche Verantwortung und technischen Betrieb. Hier prüft die Produktverantwortliche Meldungen und die Vertretung demonstriert den Versandstopp.
+Competitor 2: https://www.inno-ki-beratung.de/blog/best-practices/ki-pilotprojekte-skalieren-produktion-leitfaden Verknüpft technische Verfügbarkeit mit Modellqualität und schrittweiser Einführung. Zehn erfolgreiche Aufträge mit drei falschen Terminen zeigen den Unterschied.
+Competitor 3: https://www.betriebsagentur.de/ratgeber/ki-potenzialanalyse-unternehmen Bewertet Fehlerfolgen und rechtzeitiges Eingreifen bei der Auswahl eines Anwendungsfalls. Die erfundene Rabattzusage macht das Risiko vor dem Versand erkennbar.
+Competitor advantage: Kionier beschreibt die Übergabe an den Betrieb ausführlicher. INNO-KI behandelt die technische Skalierung und die Betriebsagentur vergleicht Einsatzmöglichkeiten schon vor der Umsetzung.
+Reader advantage: Wer die Software verkauft, kann den bezahlten Pilotumfang pro Aufgabe festlegen, das Vorgehen mit Testfirmen durchspielen und dem Kunden konkret sagen, was ab Montag möglich ist.
+Firsthand evidence: Derselbe englischsprachige Versuch mit lokalem Qwen3.5 4B, erfundenen Notizen und simuliertem Guthaben wie in der freigegebenen Fassung. Zwei Kopien und zwei Punkte gegenüber einer Kopie und einem Punkt. Nacheinander ausgeführte Anfragen, keine echte Zahlung oder Zustellung. Protokoll in docs/drafts/ai-prototype-production-checklist/run.jsonl.
+Unanswered questions: Die tatsächliche Last, Anforderungen an die Datenhaltung, Zahlungsbuchungen und Verfügbarkeit des Supports muss das jeweilige Team testen. Keine rechtliche Bewertung oder pauschale Freigabe.
+Offer fit: „Meinen KI-Pilotbetrieb besprechen“ führt zu /de#contact. Der deutsche MintFit-Hinweis erklärt den Arbeitsablauf der Trainer und trennt ihn vom fiktiven Vertrieb.
+Editorial decisions: Die Suchergebnisse behandeln vor allem den Übergang vom Pilotprojekt in den Produktivbetrieb. Für die erste zahlende Firma zählt der Umfang der Freigabe. Aufgaben einzeln bewerten, Vertretung nach dem Update erneut testen und vorab eine Besprechung mit Entwicklung und Support einführen. Keine zusätzliche technische Checkliste im Fließtext.
+Reviewed revision: 884dfc8ed3f1c91a69ec099c5be894c464ac7ca90fe91f11d5d74aef4dbcac9d
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway: Entwurf und Versand getrennt notieren. Bei einer erfundenen Zusage höchstens geprüfte Entwürfe anbieten. Bei unberechtigtem Zugriff alle betroffenen Konten sperren.
+Decision exception: Wenn der Käufer gerade die Prüfung einsparen will, bleibt auch der eingeschränkte Pilot ungeeignet.
+Usability check: Blogsuche, Themenseite, Artikel und heruntergeladene Datei bei 320, 390 und 1400 Pixeln geprüft. Datum 10. Dezember 2026, deutsche Anrede und Tabelle, keine Geldbeträge im Versuch, simulierte Punkte und 10 % Rabatt. Selbstreferenz, Sprachwechsel, hreflang und noindex in beiden Vorschauen geprüft.
+Zero-context reader: Auf der Karte bittet ein Kunde um zwei Funktionen. Im Einstieg wird vor dem ersten Test klar, warum das Versenden eine eigene Entscheidung braucht.
+Knowledge sequencing: Erst die beiden Zusagen, dann Zugriffsrechte, Prüffälle und Warnungen. Punkte werden vor dem Versuch erklärt. Die angenommenen Testergebnisse stehen vor dem Angebotswortlaut.
+Illustration comprehension: Das Briefsymbol und die zwei Fragen trennen Entwurf und Versand auf Anhieb. Zwei Spalten verbinden Notiz und Erwartung. Geschütztes Leerzeichen hält 10 und Prozentzeichen auch bei 320 Pixeln zusammen. Redaktionelle Sichtprüfung.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: Die erste unabhängige Lektüre ließ offen, ob der Fehler im Abschlusstest absichtlich eingebaut wurde. Die zweite bestätigte Freigabekriterien, Ausschlussgründe, praktikable Tests und die klare Unterscheidung von lokalem Versuch und fiktivem Probelauf. Der Leser würde nach dem Nutzen geprüfter Entwürfe fragen und den Versand sperren. Keine Blocker.
+Reader review resolution: Im angenommenen Ergebnis sagt die KI den Rabatt selbst zu. Drei Fragen zur Überwachung angekündigt. Erneute Browserprüfung und unabhängige Lektüre. Keine zusätzliche Behauptung über einen erfolgreichen Doppelklicktest, da der beobachtete Versuch nur aufeinanderfolgende Anfragen betraf. Das gemeinsame Projektporträt bleibt unverändert.
+Fresh reader status: clear
+Fresh reader revision: 5cd8fdb9e45908736dfb4c0be43585da71c30e304f587c8bb69298cf7cd2cb1c
+
+German translation source: ai-prototype-production-checklist 0d2bc978a9e69040b16ac06d04c8e1f5de31ce7708e9e16ede63c562f2e9cee8
+Reviewed English source: ai-prototype-production-checklist 0d2bc978a9e69040b16ac06d04c8e1f5de31ce7708e9e16ede63c562f2e9cee8

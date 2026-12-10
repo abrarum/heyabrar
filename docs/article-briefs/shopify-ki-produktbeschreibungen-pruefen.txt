@@ -21,6 +21,7 @@ Unanswered questions: Keine Aussage zur Fehlerquote eines echten Shops oder zur 
 Offer fit: Produktdaten in meinem Shopify-Shop besprechen führt zu /de/shopify-app-entwicklung. Krafted AI ist als separates Projekt verlinkt.
 Editorial decisions: Suchabsicht KI-Produktbeschreibungen prüfen und Shopify-Import absichern. Deutsche Shopify-Hilfe für das Überschreiben und die Varianten geprüft. Die schmale Tabelle durch drei kurze Entscheidungen ersetzt. Keine zusätzliche FAQ und kein Diagramm, da der Text bereits durch die Freigabe führt.
 Reviewed revision: 553eb95f7084961cc50cf594d0d114aa06eaa3c610fdff9e07e8607a6dbf9fd1
+Pre-coverage revision: 553eb95f7084961cc50cf594d0d114aa06eaa3c610fdff9e07e8607a6dbf9fd1
 
 COMPREHENSION REVIEW / complete after reading the rendered article
 Reader takeaway: Für jede Behauptung die passende Variante prüfen. Beim Regal die Breite erfragen und sämtliche Zeilen aus der Importkopie entfernen.
