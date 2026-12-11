@@ -1,0 +1,10 @@
+Current and archived staff pages
+  Purchasing policy: office equipment over $500 requires finance approval.
+  Purchasing policy: office equipment over $1,000 requires finance approval.
+Current staff pages
+  Purchasing policy: office equipment over $1,000 requires finance approval.
+Before simulated removal of buyers group
+  Purchasing exceptions: send discount disputes to the commercial review desk.
+  Purchasing policy: office equipment over $1,000 requires finance approval.
+After simulated removal of buyers group
+  Purchasing policy: office equipment over $1,000 requires finance approval.

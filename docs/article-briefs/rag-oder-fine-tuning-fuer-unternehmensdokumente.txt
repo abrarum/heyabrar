@@ -1,0 +1,45 @@
+HEYABRAR / rag-oder-fine-tuning-fuer-unternehmensdokumente
+/blog/rag-oder-fine-tuning-fuer-unternehmensdokumente
+Read docs/blog-editorial.txt before drafting.
+
+READER PROFILE
+Mode: Buyer
+Reader: IT-Verantwortliche, die mit dem Einkauf Angebote für einen internen KI-Assistenten prüfen.
+Question: Reicht die Suche, brauchen wir Antworten aus aktuellen Dokumenten oder lohnt sich ein Training für wiederkehrende Entscheidungen?
+Short answer: RAG für aktuelle, zugängliche Quellen testen. Fine-Tuning erst auf unbekannten Anfragen mit dem einfacheren Verfahren vergleichen und den Wert der eingesparten Zeit gegen die Zusatzkosten rechnen.
+First action: Gemeinsam mit dem Einkauf eine geänderte Richtlinie und zuletzt falsch weitergeleitete Anfragen auswählen.
+Comprehension test: Kann die Leserin bei gleichen Qualitätsanforderungen erklären, warum sich Training bei 1.000 Anfragen rechnen kann und bei 250 nicht?
+
+TITLE PROMISE
+Coverage plan: Suche und aktuelle Regeln, Berechtigungen, Alternativen zum Training, fairer Vergleich, Kombination, laufende Kosten und Amortisation anhand des Einkaufs prüfen.
+Coverage review: Richtlinienänderung, Suche und Zeitvergleich klären, wann Antworten einen Mehrwert bringen. Der Rollenwechsel prüft die Grenzen des Zugriffs. Anhand von Fehlzuordnungen, ungesehenen Testfällen und dem Kostenvergleich kann die Leserin über Training entscheiden. Auch ohne die kurze Stichwortsuche bleiben die Kriterien nachvollziehbar.
+Coverage status: clear
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://kionier.de/daten-architektur/rag-suche-fine-tuning/ Vergleicht auch normale Suche und feste Regeln; trennt wiederkehrende Klassifikation von sich änderndem Wissen. Der Einkauf prüft vorab, ob Vertragsnummer und Lieferantennummer für die Weiterleitung reichen.
+Competitor 2: https://www.ibm.com/de-de/think/topics/rag-vs-fine-tuning Beschreibt den Pflegeaufwand der Datenanbindung. Konkretisiert, wer die Aktualisierung einer Einkaufsrichtlinie überwacht und wie lange sie dauern darf.
+Competitor 3: https://docs.aws.amazon.com/de_de/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html Stellt Verfügbarkeit aktueller Quellen, Trainingsaufwand und die Kombination beider Verfahren gegenüber. Der Assistent erhält den aktuellen Vertrag und trifft einen Vorschlag auf Basis gelernter Zuordnungen.
+Competitor advantage: Kionier behandelt Architekturentscheidungen systematischer, IBM die Dateninfrastruktur und AWS technische Grenzen der Verfahren.
+Reader advantage: Die IT kann mit dem Einkauf echte Weiterleitungen prüfen, dasselbe Modell mit und ohne Training beurteilen und anhand des Fallvolumens einen Angebotspreis bewerten.
+Firsthand evidence: Den englischen SQLite-Stichworttest mit den Schwellen von 500 € und 1.000 € wiederholt. Die archivierten Treffer enthielten beide Beträge, aktuelle Mitarbeiterseiten nur die höhere Schwelle. Lokale Ausgabe in docs/drafts/rag-vs-fine-tuning/search-results-de.txt. Simulierte Gruppen, keine Modellantwort oder Trainingsmessung. Die Wirtschaftlichkeitsrechnung beruht auf Annahmen.
+Unanswered questions: Wie viel Arbeitszeit vor Ort tatsächlich frei wird, welche kritischen Fehler tolerierbar sind, wie oft sich die Quellen ändern und welchen Preis ein Anbieter verlangt, muss der Kunde selbst prüfen.
+Offer fit: „Mehr zum RAG-Audit“ öffnet /de/rag-beratung. ADAC und der verwandte Artikel über falsche Antworten erscheinen auf Deutsch.
+Editorial decisions: Deutsche Fachbegriffe für Freigabe, Beschaffung und Lieferantenstamm gewählt. Vor der Kalkulation alle Annahmen als fiktive Nettobeträge gekennzeichnet. Bei gleichem Ergebnis für Pflichtprüfungen sind verfügbare Arbeitsstunden der Maßstab. Keine zusätzlichen technischen Abschnitte oder Wiederholung des deutschen Kostenartikels.
+Reviewed revision: c544330252105f662b5ea8c4b43be8934b041413ff027166b57cce334b980400
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway: Erst Anfragen aus dem Einkauf sichten. Regeln nachschlagen und Zuständigkeiten erkennen sind unterschiedliche Aufgaben. Über Training nach Vergleich auf zurückgehaltenen Fällen und anhand der Mehrkosten entscheiden.
+Decision exception: 250 Anfragen bringen im Beispiel nur 100 € Zeitwert, also 50 € weniger als die Mehrkosten. Falsche Freigaben erfordern eine eigene Prüfung.
+Usability check: Suchergebnisse im Blog, Themenseite /de/blog/thema/rag, Artikel und Beratungsseite getestet. Siehe Karte und Tabelle bei 320, 390 und 1400 Pixeln, Datum 11. Dezember 2026, €-Beträge, wechselseitige Sprachlinks, Selbstreferenzen, hreflang und noindex im Entwurf. Kein seitlicher Seitenüberlauf.
+Zero-context reader: Das Titelbild führt den Preis des Bürostuhls und die Freigabefrage ein. Im Einstieg stehen die alte und neue Grenze, bevor der Vergleich mit dem Postfach folgt.
+Knowledge sequencing: Erst Zuordnung im Postfach erläutert, dann gelöste Beispiele zum Vergleich mit einem Training. Anfragen und Fehlerzahlen stehen vor der Hochrechnung auf Stunden und Euro. Zugriffsrechte werden getrennt von Trainingsbeispielen geprüft.
+Illustration comprehension: Die Titelkarte ist als Kaufanfrage erkennbar. Auch bei 320 Pixeln zeigt die Tabelle jede Nachricht neben dem nächsten Schritt; ganze Seite und Beratungslink geprüft.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: Die erste unabhängige Leserin fragte nach vertraulichen Angaben in Trainingsbeispielen. Die zweite wollte auch den RAG-Aufpreis mit der vorhandenen Suche vergleichen. Der letzte unabhängige Leser konnte den Abruf aktueller Regeln, Rollenwechsel, Trainingsvergleich und die Rechnung erklären und sah keine inhaltlichen Blocker.
+Reader review resolution: Beispiel zur Entfernung eines vertraulichen Rabatts ergänzt und AWS-Link zum Verfahrensvergleich verschoben. Kosten für Anbindung, Pflege und generierte Antworten dem Zeitgewinn gegenübergestellt. Nach den Änderungen jeweils neu gerendert und unabhängig geprüft. Zusätzliche Erläuterungen zur Kennzahl im gemeinsamen ADAC-Kasten bleiben beim verlinkten Projekt.
+Fresh reader status: clear
+Fresh reader revision: b43f7adc64e11afb7acfb8edbd935e8967f24e7035f5cd457e97bf1482187ad8
+
+German translation source: rag-vs-fine-tuning 0e2131e74a2049df0e337abd43e102fd396efe6ff6798408b1527e4c9835b41a
+Reviewed English source: rag-vs-fine-tuning 0e2131e74a2049df0e337abd43e102fd396efe6ff6798408b1527e4c9835b41a

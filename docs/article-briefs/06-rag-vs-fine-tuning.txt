@@ -3,13 +3,13 @@ RAG or fine-tuning for an internal knowledge assistant?
 /blog/rag-vs-fine-tuning
 Category and service: rag
 Case study: /work/adac-rag-semantic-search
-Commercial destination: /#contact (check src/lib/topics.mjs at release)
+Commercial destination: /rag-consulting
 
 BUYER AND SEARCH INTENT
 IT leader planning an employee assistant. Choose how to handle changing facts, access controls and consistent behavior.
 Primary query: RAG vs fine tuning for company documents
 Secondary language: internal knowledge chatbot, update SOP chatbot, RAG permissions
-Comparison pillar. General technique guides compete strongly. Compare a policy change, a revoked permission and a required response format on the same task.
+Comparison pillar. General technique guides compete strongly. Compare a policy change, a revoked permission and a recurring routing error in one purchasing workflow.
 
 EVIDENCE
 J469 wanted answers from internal documentation. J1139 needed expert-reviewed PDF answers. The comparison is an editorial inference from those constraints.
@@ -18,25 +18,24 @@ J469 wanted answers from internal documentation. J1139 needed expert-reviewed PD
 READER PROFILE
 Mode: Buyer
 Reader: IT lead choosing an employee knowledge tool. Understands document permissions but may have no model training experience.
-Question: How can staff get the current policy without seeing restricted documents?
-Short answer: Start with ordinary search if staff only need the policy. Add retrieval for sourced answers and consider training for persistent behavior problems. Check access separately in every option.
-First action: Ask a vendor to demonstrate a changed policy and a revoked permission.
-Comprehension test: Can the buyer explain why changing the handbook differs from changing response style?
+Question: Which purchasing questions need retrieval, and when would training the assistant save enough buyer time to justify the investment?
+Short answer: Use search for forms and RAG for answers from current, permitted policies. For routing, compare accurate fields and rules, a prompted baseline and a tuned model on the same unseen tickets before pricing the gain.
+First action: Review recent purchasing requests and separate finding a policy from repeatedly correcting a destination.
+Comprehension test: Can the buyer explain why raising an approval threshold and improving routing require different fixes, and reject training at volumes below payback?
 
 TITLE PROMISE
-Coverage plan: Compare retrieval, fine-tuning and a combination for current facts, permissions, consistent behavior, maintenance cost and evaluation. Use a policy change to test the choice.
-Coverage review:
-Coverage status:
+Coverage plan: Choose search, RAG, training or both for purchasing. Show a changing approval rule and a permission change, isolate routing mistakes with correct source material, test simpler fixes first and calculate whether fewer corrections justify training and upkeep.
+Coverage review: Each main section addresses a purchase condition: search sufficiency and current rules, access after a role change, evidence for paid training, and incremental cost at realistic volume. The local search check can be removed without losing any part of the decision.
+Coverage status: clear
 
 WORKING OUTLINE
-1. Show a leave policy changing
-2. Compare finding a document with answering a question
-3. Explain retrieval and training in everyday language
-4. Test a permission change and a required format
-5. Compare costs and cases where methods can combine
+1. Contrast approval for a chair with routing a software request.
+2. Compare search and RAG after changing the policy and revoking access.
+3. Compare a routing rule, a prompted model and training on labeled requests.
+4. Estimate payback at two volumes, subject to mandatory reviews.
 
 ORIGINAL WORK REQUIRED BEFORE PUBLICATION
-Give the buyer a decision tree and three vendor demonstrations using a fictional leave policy. Include a case where ordinary search suffices and spell out what the buyer should see.
+Give the buyer a practical purchasing decision using a changed approval threshold, a revoked buyers-only note and an unseen batch of routing decisions. Include a case where ordinary search suffices and spell out what the buyer should see.
 Check AWS guidance and current model provider docs. Verify supported training features and clarify that access enforcement is separate. Review quarterly.
 No proposed experiment or asset is complete merely because it appears here.
 
@@ -70,27 +69,27 @@ RAG vs Fine Tuning: Enterprise Decisions for AI Models and AI Systems | Databric
 https://www.databricks.com/blog/rag-vs-fine-tuning?trk=article-ssr-frontend-pulse_little-text-block
 
 COMPETITIVE EDITORIAL REVIEW
-Competitor 1:
-Competitor 2:
-Competitor 3:
-Competitor advantage:
-Reader advantage:
-Firsthand evidence:
-Unanswered questions:
-Offer fit:
-Editorial decisions:
-Reviewed revision:
+Competitor 1: https://www.oracle.com/artificial-intelligence/generative-ai/retrieval-augmented-generation-rag/rag-fine-tuning/ Separates runtime data access from learning a task and flags setup and operational costs. Compare the training quote with incremental running and review costs.
+Competitor 2: https://www.databricks.com/blog/rag-vs-fine-tuning Covers training, validation, evaluation metrics and maintaining ingest pipelines. The buyer trial reserves later tickets, keeps duplicates together, compares under equal conditions and tracks missed mandatory reviews.
+Competitor 3: https://www.ryzlabs.com/guides/rag-vs-fine-tuning Warns against leaving permission checks out of a pilot and using no evaluation set. Apply the real document connection, time revocation, include ambiguous requests and review both recommendations before anything moves.
+Competitor advantage: Oracle covers more infrastructure choices, Databricks goes further into data pipelines and Ryz explains training-data quality and edge cases for engineering teams.
+Reader advantage: A buyer can separate document freshness from ambiguous routing, ask procurement to label real requests and translate measured corrections into hours, monthly value and payback.
+Firsthand evidence: Reran docs/drafts/rag-vs-fine-tuning/search-baseline.py with fictional purchasing documents. Local SQLite search included both $500 and $1,000 rules when the archive was included and only the $1,000 current staff rule when filtered. Simulating removal of buyers-group access excluded the private note. Captured search-results.txt. This does not exercise a production connector, LLM or training run. The 18 and six corrections, volume, costs and time are explicitly hypothetical.
+Unanswered questions: Each buyer must measure correction time, label quality, costs, acceptable access delays and mistakes that skip required review. The test has no empirical payback or model-quality claim.
+Offer fit: The rendered ADAC evidence card and the RAG audit lead to a relevant technical review. Clicked Explore the RAG audit on mobile and checked the related RAG troubleshooting article and footer.
+Editorial decisions: Removed the leave handbook shared with #4, the opening four-option table, format-only training example and repeated closing decision tree. The one remaining table demonstrates three purchasing decisions. Added a rules baseline, realistic ambiguous requests, an evaluation before routing live, and a two-volume calculation. Related reading supplies #2 without duplicating its troubleshooting guide.
+Reviewed revision: 0e2131e74a2049df0e337abd43e102fd396efe6ff6798408b1527e4c9835b41a
 
 COMPREHENSION REVIEW / complete after reading the rendered article
-Reader takeaway:
-Decision exception:
-Usability check:
-Zero-context reader:
-Knowledge sequencing:
-Illustration comprehension:
+Reader takeaway: Start with recent staff requests. Check lookup quality for spending limits. Trial training only where expert buyers agree and repeated routing errors persist, and pay only if the measured savings justify maintenance.
+Decision exception: A clear supplier ID and contract field can support a rule. Low request volume or skipped mandatory reviews can make a tuned system a poor purchase despite fewer routine corrections.
+Usability check: Opened the article via the blog card at 320, 390 and 1400 pixels, checked table and cover, contents anchors, noindex, related link, case study and footer. Followed the mobile CTA to the RAG service.
+Zero-context reader: The chair price comes before the old and new approval limits. The software request next introduces a different job where the model has the right facts and still routes incorrectly.
+Knowledge sequencing: Establish who decides, introduce worked routing decisions before the unseen evaluation, define corrections and minutes saved before valuing the hours. Use clear labels to distinguish local keyword results from example production economics.
+Illustration comprehension: At 320 pixels the card shows an $800 purchase and an approval question. The two-column table maps each request to a buyer action without horizontal scrolling.
 
 INDEPENDENT FRESH-READER REVIEW
-Fresh reader findings:
-Reader review resolution:
-Fresh reader status: pending
-Fresh reader revision:
+Fresh reader findings: A new isolated IT buyer expected current sourced answers, protection after access changes, a case for the cost of tuning and a practical vendor test. All four were answered. They understood the fictional routing cases, the limits of the observed keyword search and the low-volume reason to decline. First action was to review real purchasing requests. No blocking gap.
+Reader review resolution: The reader suggested repeating the active-contract check in the opening and glossing ADAC benchmark precision. Kept the opening short because the first table row specifies checking the supplier record. The linked case study supplies the shared card’s project context.
+Fresh reader status: clear
+Fresh reader revision: ac64c6f0cffccd24a1dc214109cedd598a7a8141473e5673a05deb1469d36cc9
