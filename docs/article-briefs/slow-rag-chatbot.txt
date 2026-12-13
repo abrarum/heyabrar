@@ -1,0 +1,66 @@
+HEYABRAR / WEEKLY RESEARCH / 2026-12-12
+Why Is My RAG Chatbot So Slow, and What Should I Fix First?
+/blog/slow-rag-chatbot
+Category and service: rag
+Case study: /work/adac-rag-semantic-search
+Commercial destination: /rag-consulting
+
+BUYER AND SEARCH INTENT
+Primary query: why is my RAG chatbot so slow
+Related questions: document chatbot timing out, how to reduce RAG response time
+A product lead needs to decide whether to fund a model switch, improve document search or investigate the service around it.
+The PDF guide diagnoses incorrect answers. The purchasing assistant guide covers training. This one is about waiting and failed requests even when the answers are useful.
+
+READER PROFILE
+Mode: Buyer
+Reader: Product lead getting customer complaints about long waits. Can ask engineers for timings but does not run the infrastructure.
+Question: Our document assistant sometimes takes forever. Would a faster model actually help?
+Short answer: Compare one slow request with a normal one and find where the extra wait occurs. A model change helps only if that part dominates and the replacement still answers well.
+First action: Ask the team for the time to the first useful words, the finished answer and the stage where the slow request lost time.
+Comprehension test: Can the reader distinguish a slow search from a slow answer and ask for evidence before approving a change?
+
+TITLE PROMISE
+Coverage plan: A product lead should leave able to choose the first change to fund. Does the customer wait for the first useful words, the full reply, or a timeout? Is the pattern constant, intermittent, load-related or new after a release? How can a team compare a good and bad attempt, separate waiting, retries, document search, model work and display, and get started without timings? Which finding warrants changing search, delivery, infrastructure or model? How much could a fix save, when is streaming insufficient, and what retest would catch wrong answers, hidden failures or higher cost?
+Coverage review: Final independent reader expected where the wait occurs, what to request, what to try and how to verify usefulness. What took 12 seconds supplies a redacted comparison request and tracing fallback. Intermittent patterns cover queues, updates and timeouts. Steady delays cover search, input, writing and display. The last two sections distinguish useful from complete text, set a target from behavior, compare four outcomes and test value. Without any hotel or display illustration, the diagnostic branches and approval conditions still answer the buying decision. The dominant topic is which wait to shorten first.
+Coverage status: clear
+
+EVIDENCE AND ORIGINAL WORK
+A recent Upwork request reported intermittent document search timeouts after a deployment. A separate operator describes a production-only slowdown.
+https://www.upwork.com/jobs/~022131171898392816288?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt
+https://www.reddit.com/r/Rag/comments/1usonlp/intermittent_5minute_latency_in_production_rag/
+NVIDIA explains measuring individual steps. Translate that into what a buyer should request and which expense to question.
+https://docs.nvidia.com/rag/2.4.0/query-to-answer-pipeline.html
+Use a short, explicitly illustrative comparison of completed and timed-out requests. Check the arithmetic and do not add overlapping times.
+Verify the specific bottleneck before suggesting a fix. Never diagnose the public examples or attribute speed results to ADAC.
+Offer an audit when the team cannot isolate what slowed down. Check overlap against existing RAG pages and review three current alternatives after drafting.
+
+13 December 2026 / Selected from the Dec 12 weekly queue at 86/100, highest unused eligible decision. Article 7 is still in review. No prior article or in-progress work on the same decision. The archived selection evidence and the reopened production forum report indicate a real diagnostic need, not its frequency. No inference about how often a model change will help.
+Intent check: Searched slow RAG chatbot, slow customer support replies, measurement and first-response fixes. Engineering answers often start with model and infrastructure settings. The buying question is which change will reduce the wait customers actually report.
+Original work: docs/drafts/slow-rag-chatbot/display-test.cjs and results.txt record three local Chromium runs, milliseconds, setup, assumptions and limitations. Checked the separate hypothetical cost of $200 / 1,000 = $0.20 per additional correct timely reply.
+Verification: NVIDIA's current Query-to-Answer Pipeline explains comparing spans on two requests. AWS Builders' Library covers the extra load from retries. Microsoft documents the contribution of very large prompts and output length. Links in the article go to the relevant engineering source for readers who want to check those specific claims. The hotel numbers are fictional.
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://shipshapedata.com/resources/ai-feature-integration/latency-in-ai/ Closest consulting guide. A reported ten-customer pilot leads into perceived wait, hardware, trade-offs and testing slower requests under load. It offers a consultation. I borrowed the task-based target and asked readers to check peak traffic separately.
+Competitor 2: https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/latency The Azure guide walks engineers through streaming and complete-response metrics in Monitor and separates input processing from writing. Added a specific check for the pause after search finishes. No Azure setup needed for our reader.
+Competitor 3: https://redis.io/blog/rag-metrics/ The retrieval guide links studies and explains how ranking candidates a second time can improve relevance while adding delay. It closes with a Redis trial and consultation. Our retest makes the trade-off visible with two bookings governed by different rules.
+Competitor advantage: Shipshape gives deeper hosting trade-offs and an attributed pilot. Microsoft gives exact dashboard steps. Redis offers formal retrieval quality measures. The last two target implementers and inform the evidence a buyer can request.
+Reader advantage: A lead can challenge a speed claim using 9 + 1.5 seconds, copy the request for a comparison, count timeouts separately from wrong answers and put a price on each additional correct reply delivered on time.
+Firsthand evidence: Three scripted browser runs verify when a deadline becomes visible and when the full text arrives under controlled timing. No live model, network, customer study or speedup claim. ADAC establishes retrieval experience and benchmark precision only.
+Unanswered questions: The acceptable wait and value per saved interaction depend on the buyer's task. A real diagnosis needs their request records. Provider dashboards, hosting capacity and model-specific benchmarks would need separate implementation work.
+Offer fit: Explore the RAG audit leads to /rag-consulting. Verified the paid diagnosis, prioritized fixes and retesting. That page leads with accuracy so the natural fit is a retrieval trade-off where an exception disappears. It makes no performance guarantee. No extra sales prompt for unrelated hosting problems.
+Editorial decisions: The previous RAG guides trace an incorrect policy answer and a purchasing assistant training decision. The latest Shopify draft follows a packing list. Here the order is a spending question, one timing table, a message to copy, intermittent versus steady problems, a short display test and a purchase decision. After comparison added the pre-writing pause, busy-hour check, exception and incremental cost. Dropped a separate glossary, latency dashboard, FAQ and public experiment download. The three engineering links verify specifics, while the automatic case, author, service and related guides already cover proof and next steps.
+Reviewed revision: 34f9ab6e790b093e5e549307a795bf2ad23d64e3ee9f97ec028373401594965c
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway: With the complaint time and a redacted question, ask the developer to compare with a quick similar reply. Finding the policy takes eight extra seconds while writing stays at three, so investigate search first.
+Decision exception: Test a faster model when producing even a concise reply dominates. Check for newly wrong answers and timeouts even when timely successes rise. Reject the fast reply that promises a refund on a nonrefundable booking.
+Usability check: Read the card, cover, opening, contents, article, ADAC proof, author, audit, related guides and footer. Tried the request against the example, reproduced 10.5 seconds and identified the timed-out search. In Chromium at 1440, 375 and 320 px used the card, toggled contents, followed all five anchors, checked eight local destinations and activated the audit link. No horizontal page or table overflow.
+Zero-context reader: A guest is staring at typing dots while a 12-second reply makes a faster model sound tempting. The opening shows why to ask for a time breakdown before paying. The hypothetical starts with a guest question, before any technical steps.
+Knowledge sequencing: First explain the two parts of a document reply, then introduce the fictional timings. Named the developer message before quoting it, explained the cutoff before timeout, and described displaying parts before naming streaming. Separated the made-up example from the measured scripted test and clarified that booking details are already known.
+Illustration comprehension: Editorial five-second check at desktop and phone card sizes. The guest's question, stopwatch and typing dots convey a missing reply without predicting a cause. Table headers and seconds fit even at 320 px. The failed row shows writing never began. The cover alt text states the same symptom. No extra diagram needed.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: Three isolated product lead readings using the English rendered text, card, cover and mobile table. First reader could request matched timings but flagged “Ask for one number before and after the change” because wrong replies might increase unnoticed. Second flagged “Agree on what would count as fast enough” without a way to set that target. Third could ask for a redacted complaint and timestamp, compare the usable reply against a quick request, test the slow stage and check accuracy and cost. All title questions answered, no blockers.
+Reader review resolution: Separated timely correct, late correct, wrong and timed-out responses. Added the 100-question counterexample and recheck of new errors, clarified the message including model start, and added an illustrative target from handoff behavior and an observation fallback. Rechecked the three competitive findings against the final text and repeated the rendered checks. Latest reader saw an earlier six-minute card screenshot. Fresh desktop and mobile previews both show seven minutes on card and article. Kept the automatic ADAC box as related retrieval quality evidence only. Its technical precision figure is not a speed result. No customer usability panel.
+Fresh reader status: clear
+Fresh reader revision: 54ea2d531ea07f7ccf6aebf7072d1e1c15bdb1a81c3fc5a8ce91e224a5345db4

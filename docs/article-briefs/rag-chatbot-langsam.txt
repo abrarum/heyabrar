@@ -1,0 +1,45 @@
+HEYABRAR / rag-chatbot-langsam
+/blog/rag-chatbot-langsam
+Read docs/blog-editorial.txt before drafting.
+
+READER PROFILE
+Mode: Buyer
+Reader: Produktverantwortliche mit Beschwerden über lange Wartezeiten im Kundenchat. Das Entwicklungsteam kann Messwerte liefern. Keine Kenntnisse der Servertechnik vorausgesetzt.
+Question: Lohnt sich ein schnelleres KI-Modell, wenn unser RAG-Chatbot Kunden warten lässt?
+Short answer: Eine langsame mit einer schnellen Anfrage vergleichen. Wenn die Suche stockt, dort ansetzen. Ein anderes Modell erst testen, wenn schon das Formulieren einer kurzen Antwort zu lange dauert.
+First action: Uhrzeit und anonymisierte Frage an das Team schicken und die Wartezeit bis zur ersten brauchbaren Auskunft und bis zum Ende erklären lassen.
+Comprehension test: Kann die Leserin anhand zweier Anfragen entscheiden, welchen Schritt sie zuerst prüfen lässt, und einen Geschwindigkeitsgewinn erkennen, der zulasten der Richtigkeit geht?
+
+TITLE PROMISE
+Coverage plan: Wo bleibt die Zeit zwischen Absenden, Suche, Modell und Anzeige? Was lässt sich ohne Messwerte tun? Welche Rolle spielen Stoßzeiten, Updates, Wiederholungen und Zeitlimits? Wann lohnen sich eine schnellere Suche, ein anderes Modell oder die schrittweise Anzeige? Wie legt das Team ein sinnvolles Zeitziel fest und prüft anschließend Wartezeit, Fehler, Ausfälle und Mehrkosten? Auch ohne Hotelbeispiel oder Browsertest muss die Kaufentscheidung möglich bleiben.
+Coverage review: Beide unabhängigen Lesedurchgänge führten von einer konkreten Beschwerde zum Vergleich mit einer schnellen Anfrage. Der letzte Leser konnte ein Zeitziel aus dem Verhalten der Gäste ableiten, Suche, Formulierung und Anzeige auseinanderhalten, einen Test auswählen und die Entscheidung über Budget und Freigabe begründen. Ohne den Browsertest bleibt der Ablauf von der ersten Messung bis zur Qualitätskontrolle vollständig.
+Coverage status: clear
+
+COMPETITIVE EDITORIAL REVIEW
+Competitor 1: https://nordflux.de/anleitungen/n8n-rag-chatbot-antwortzeiten-optimieren Für die Suche „RAG Chatbot zu langsam“ zeigt Nordflux am Beispiel einer Frage aus dem n8n-Forum, wie ein Agent zusätzliche Modellaufrufe auslösen kann. Der Beitrag bietet eine erste Analyse an. Übernommen habe ich die Frage nach zusätzlichen Arbeitsschritten, ohne n8n vorauszusetzen.
+Competitor 2: https://learn.microsoft.com/de-de/azure/foundry/openai/how-to/latency Microsoft trennt die Zeit bis zum ersten Text von der Dauer der Ausgabe und zeigt die Messung in Azure. Der konkrete Prüfschritt für unsere Leser ist der Vergleich zwischen dem ganzen Handbuch und den nötigen Passagen samt Ausnahmen.
+Competitor 3: https://platform.claude.com/docs/de/test-and-evaluate/strengthen-guardrails/reduce-latency Anthropic erklärt die Wartezeit bis zum ersten Token, die Länge der Eingabe und die schrittweise Anzeige. Für einen Gast zählt der Moment, in dem er über die Stornierung entscheiden kann. Deshalb messen wir auch die Zeit bis zur sichtbaren Frist.
+Competitor advantage: Nordflux hilft beim konkreten Umbau eines n8n-Ablaufs. Microsoft liefert Werkzeuge und Messwerte für den Betrieb. Anthropic führt direkt zur technischen Umsetzung. Wer die Plattform schon kennt, findet dort genauere Anleitungen.
+Reader advantage: Die Frage „Was Sie zuerst prüfen sollten“ führt zu einer Nachricht fürs eigene Team. Auch ohne Zugang zum System kann die Leserin die acht zusätzlichen Sekunden zuordnen, einen Vorschlag für ein schnelleres Modell prüfen und vor der Freigabe eine falsche Zusage erkennen.
+Firsthand evidence: In drei Browserdurchläufen mit fest vorgegebenen englischen Sätzen erschien die Frist nach rund zwei bzw. vier Sekunden, das Ende jeweils nach vier. Die Übersetzung kennzeichnet den Versuchsaufbau und gibt die Sätze auf Deutsch wieder. Kein Modelltest und keine Messung mit Kunden. Die Hotelzeiten, Freigabezahlen und Kosten sind Beispiele. ADAC belegt Suchpräzision.
+Unanswered questions: Ob sechs Sekunden sinnvoll sind und was eine gesparte Weiterleitung wert ist, hängt von den eigenen Chats ab. Für die technische Ursache braucht das Team konkrete Anfragen. Eine pauschale Modell- oder Anbieterempfehlung wäre dafür ungeeignet.
+Offer fit: „Mehr zum RAG-Audit“ führt zu /de/rag-beratung. Das Angebot passt, wenn die schnellere Suche Ausnahmen übersieht. Die Fallstudie unter /de/projekte/adac-rag-semantische-suche zeigt Erfahrungen mit der Dokumentensuche. Beides ist kein Versprechen zu Antwortzeiten.
+Editorial decisions: Die bisherigen RAG-Artikel behandeln falsche Antworten und die Wahl zwischen Suche und Fine-Tuning. Hier führt eine Kaufentscheidung über eine einzige Tabelle und eine kopierbare Anfrage zu sporadischen und dauerhaften Ursachen, einem kurzen Anzeigetest und der Freigabe. NVIDIA erläutert die Messung, AWS das Risiko von Wiederholungen und Microsoft die lange Eingabe. Deutsche Quellenfassungen verlinkt, wo verfügbar. Keine zusätzliche FAQ, kein Glossar und kein Download. Der Abschluss mit Fallstudie, Autor, Audit und weiterführenden Artikeln reicht aus.
+Reviewed revision: e56a3842fdc30fb847148b5ad814e964310f10fda7cbcce67ef6224b7ec92ce9
+
+COMPREHENSION REVIEW / complete after reading the rendered article
+Reader takeaway: Uhrzeit und Frage ohne persönliche Angaben an das Entwicklungsteam senden und eine ähnliche schnelle Anfrage gegenüberstellen lassen. Im Beispiel erklärt die Suche mit neun statt einer Sekunde die gesamte Differenz. Bei halbierter Schreibzeit bleiben 9 + 1,5 = 10,5 Sekunden.
+Decision exception: Wenn schon das Formulieren einer kurzen Antwort am längsten dauert, ein schnelleres Modell mit denselben Fragen und Textstellen testen. Zehn neue Falschauskünfte verhindern die Freigabe auch dann, wenn jetzt 90 statt 80 richtige Antworten rechtzeitig kommen.
+Usability check: In Chromium bei 1440, 375 und 320 Pixeln die deutsche Suche, Themenübersicht, Artikelkarte, alle fünf Sprungziele, Sprachwechsel in beide Richtungen und Audit-Link getestet. Lokale Ziele einschließlich Autor, Projekt und weiterführender Artikel erreichbar. Beide Vorschauen haben noindex, eigene Canonicals und passende Sprachverweise. Datum „13. Dezember 2026“. Fiktive monatliche Mehrkosten von 200 € geteilt durch 1.000 zusätzliche rechtzeitige richtige Antworten ergeben 20 Cent je Antwort. Keine realen Tarife oder Steuervergleiche.
+Zero-context reader: Die Karte fragt nach der Wartezeit und dem Nutzen eines schnelleren Modells. Vor dem ersten Fachbegriff erklärt der Gast mit der Stornofrage die Situation. Die Rechnung zeigt direkt, warum doppelt so schnelles Schreiben die Gesamtzeit selten halbiert.
+Knowledge sequencing: Aufgabe und Suchschritt stehen vor der RAG-Erklärung. Die Zeiten werden vor der Tabelle als fiktiv eingeordnet und der Text fürs Team vor dem Zitat angekündigt. Das Zeitlimit und die schrittweise Anzeige werden vor den Fachbegriffen beschrieben. Die Angaben zum Browseraufbau stehen vor den übersetzten Sätzen und dem Messergebnis.
+Illustration comprehension: Beim kurzen Blick auf Karte und Titelbild zeigen Frage, Stoppuhr und drei Punkte einen wartenden Gast. Die erste Tabelle trennte mehrere Wörter bei 320 Pixeln. Die überflüssige Spalte für die Versuchsbezeichnung entfernt und Zahl und Einheit verbunden. Nach erneuter Prüfung auf Desktop und beiden Handybreiten bleiben alle Überschriften zusammen. Der dritte Versuch zeigt, dass die Suche beim Abbruch noch läuft und das Schreiben nie begonnen hat.
+
+INDEPENDENT FRESH-READER REVIEW
+Fresh reader findings: Zwei voneinander unabhängige KI-Lesedurchgänge mit der gerenderten deutschen Fassung, Karte, Grafik und mobiler Tabelle. Im ersten war bei „Wie lange lag die Anfrage in der Warteschlange?“ die Abgrenzung von der Suche noch offen. Beide erkannten die fiktiven Zeiten, die Aussage des Anzeigetests und den Zweck der Kostenrechnung. Beide fragten, was die Suchpräzision im ADAC-Kasten über die Wartezeit aussagt.
+Reader review resolution: Die Frage benennt jetzt die Zeit vor Beginn der Bearbeitung. Nach erneutem Abgleich mit den Quellen und der Darstellung auf drei Bildschirmbreiten konnte der zweite Leser alle fünf Eingangsfragen beantworten. Er würde dem Team Uhrzeit und anonymisierte Frage schicken und anhand einer vergleichbaren, schnell beantworteten Anfrage die Zeit bis zur brauchbaren Auskunft prüfen. Keine Blocker. Den separaten ADAC-Projektverweis als Beleg für Suchqualität beibehalten. Für dieses Projekt liegen hier keine Geschwindigkeitsmessungen vor. Die Prozentwerte fließen nicht in die Kaufentscheidung ein.
+Fresh reader status: clear
+Fresh reader revision: 1eb36b56ed1da871e2f018c5265968b05244393522ff046a30d89bb8fbf99f99
+
+German translation source: slow-rag-chatbot 34f9ab6e790b093e5e549307a795bf2ad23d64e3ee9f97ec028373401594965c
+Reviewed English source: slow-rag-chatbot 34f9ab6e790b093e5e549307a795bf2ad23d64e3ee9f97ec028373401594965c
