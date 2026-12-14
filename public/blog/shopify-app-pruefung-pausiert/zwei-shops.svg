@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title">
+  <title id="title">Dieselbe App exportiert im Demoshop vier Bestellungen. Im neuen Shop bleibt die Tabelle leer.</title>
+  <rect width="1200" height="675" fill="#f3e8d9"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" font-weight="bold" fill="#4b152e">
+    <text x="320" y="116" font-size="55">Demoshop</text>
+    <text x="880" y="116" font-size="58">Neuer Shop</text>
+    <g transform="translate(84 166)">
+      <rect x="0" y="12" width="472" height="370" rx="28" fill="#42132d" opacity=".09"/>
+      <rect width="472" height="370" rx="28" fill="#fffcf7"/>
+      <path d="M0 80V28Q0 0 28 0H444Q472 0 472 28V80Z" fill="#651638"/>
+      <g fill="#fffcf7"><circle cx="39" cy="40" r="10"/><circle cx="72" cy="40" r="10" opacity=".72"/><circle cx="105" cy="40" r="10" opacity=".5"/></g>
+      <g fill="none" stroke-width="20" stroke-linecap="round">
+        <path d="M48 131H174M48 193H147M48 255H160M48 317H133" stroke="#8c405c"/>
+        <path d="M253 131H310M253 193H310M253 255H310M253 317H310" stroke="#dec9bd"/>
+        <path d="M375 131H423M375 193H423M375 255H423M375 317H423" stroke="#498170"/>
+      </g>
+    </g>
+    <g transform="translate(644 166)">
+      <rect x="0" y="12" width="472" height="370" rx="28" fill="#42132d" opacity=".09"/>
+      <rect width="472" height="370" rx="28" fill="#fffcf7"/>
+      <path d="M0 80V28Q0 0 28 0H444Q472 0 472 28V80Z" fill="#651638"/>
+      <g fill="#fffcf7"><circle cx="39" cy="40" r="10"/><circle cx="72" cy="40" r="10" opacity=".72"/><circle cx="105" cy="40" r="10" opacity=".5"/></g>
+      <path d="M47 131H425M47 193H425M47 255H425M47 317H425" fill="none" stroke="#dfd5c9" stroke-width="7" stroke-dasharray="15 14"/>
+      <circle cx="236" cy="224" r="72" fill="#f3c447" stroke="#4b152e" stroke-width="8"/>
+      <text x="236" y="260" font-size="104">?</text>
+    </g>
+    <text x="320" y="620" font-size="58">4 Bestellungen</text>
+    <text x="880" y="620" font-size="58">0 Bestellungen</text>
+  </g>
+</svg>
