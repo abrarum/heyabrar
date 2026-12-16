@@ -5,6 +5,7 @@ import fs from "node:fs"
 
 const directory = "docs/article-briefs"
 const profile = ["Mode", "Reader", "Question", "Short answer", "First action", "Comprehension test"]
+const storytelling = ["Story plan", "Engagement review"]
 const review = [
   "Reader takeaway", "Decision exception", "Usability check",
   "Zero-context reader", "Knowledge sequencing", "Illustration comprehension",
@@ -30,9 +31,16 @@ export function readBriefs() {
 }
 
 export function createBrief(slug) {
-  if (readBriefs().has(slug)) return
-  fs.mkdirSync(directory, { recursive: true })
   const fields = names => names.map(name => name + ":").join("\n")
+  const existing = readBriefs().get(slug)
+  if (existing) {
+    // Weekly research may have prepared a numbered brief before the writing run.
+    if (/^Reviewed revision:[ \t]*\S/m.test(existing.body)) return
+    const missing = storytelling.filter(name => !existing.body.match(new RegExp("^" + name + ":", "m")))
+    if (missing.length) fs.appendFileSync(existing.path, "\n\n" + fields(missing) + "\n")
+    return
+  }
+  fs.mkdirSync(directory, { recursive: true })
   fs.writeFileSync(directory + "/" + slug + ".txt",
     `HEYABRAR / ${slug}
 /blog/${slug}
@@ -45,6 +53,9 @@ TITLE PROMISE
 Coverage plan:
 Coverage review:
 Coverage status:
+
+STORYTELLING
+${fields(storytelling)}
 
 COMPETITIVE EDITORIAL REVIEW
 ${fields(competitive)}
@@ -123,9 +134,15 @@ export function competitiveReview(brief, slug, source, record = false) {
   assert(fingerprint === readerRevision(source),
     slug + ": fresh reader review missing or stale. Repeat with a new reader before recording review.")
   const marker = /^Reviewed revision:.*$/m
-  assert(marker.test(brief.body), "Missing Reviewed revision field in " + brief.path)
+  const saved = brief.body.match(marker)?.[0].trim()
+  assert(saved, "Missing Reviewed revision field in " + brief.path)
+  // Unchanged editions reviewed before storytelling keep their original record.
+  // Version only the review stamp so reader fingerprints and translation approvals stay stable.
+  if (!record && saved === "Reviewed revision: " + revision && !/^(Story plan|Engagement review):/m.test(brief.body)) return
+  for (const field of storytelling) required(brief, field)
+  const stamp = "Reviewed revision: v2:" + revision
   if (record) {
-    let body = brief.body.replace(marker, "Reviewed revision: " + revision)
+    let body = brief.body.replace(marker, stamp)
     const approved = body.match(approvalLine)?.[0]
     if (approved) {
       const reviewed = approved.replace("German translation source:", "Reviewed English source:")
@@ -135,7 +152,7 @@ export function competitiveReview(brief, slug, source, record = false) {
     }
     fs.writeFileSync(brief.path, body)
   } else {
-    assert(brief.body.match(marker)[0].trim() === "Reviewed revision: " + revision,
+    assert(saved === stamp,
       slug + ": competitive review missing or stale. Revisit both reviews, then run npm run blog:review -- " + slug)
   }
 }

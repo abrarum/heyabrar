@@ -511,6 +511,7 @@
   "Hospitality AI": "KI für die Hotellerie",
   "AI systems engineer": "Entwickler für KI-Systeme",
   "I built the context, routing, and escalation system behind a multilingual WhatsApp assistant for more than 60 properties. Correctly identifying the guest and property mattered more than generating a fluent reply.": "Für über 60 Unterkünfte entwickelte ich die Zuordnung und Weiterleitung von WhatsApp-Anfragen. Vor jeder Antwort musste der mehrsprachige Assistent Gast und Unterkunft zuverlässig erkennen.",
+  "AI guest assistant": "KI-Gästeassistent",
   "Architecture and interface for a multilingual AI guest assistant.": "Architektur und Oberfläche des mehrsprachigen Gästeassistenten",
   "properties supported": "betreute Unterkünfte",
   "autonomous resolution": "selbstständig beantwortete Anfragen",

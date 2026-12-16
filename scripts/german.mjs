@@ -47,7 +47,6 @@ for (const f of files) {
         "client",
         "company",
         "clientName",
-        "shortTitle",
         "name",
         "slug",
         "gradient",

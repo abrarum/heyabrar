@@ -30,7 +30,7 @@ test("publication gates, duplicate titles, and broken internal links", (t) => {
         .replace(/^publishedAt:.*/m, "publishedAt: " + date) + extra,
     )
     const source = fs.readFileSync(path.join(cwd, "content/blog", slug + ".md"), "utf8")
-    fs.writeFileSync(path.join(cwd, "docs/article-briefs", slug + ".txt"), reviewed(slug, source) + reviewRevision(source))
+    fs.writeFileSync(path.join(cwd, "docs/article-briefs", slug + ".txt"), reviewed(slug, source) + "v2:" + reviewRevision(source))
   }
   write("example", "published", "2020-01-01")
   write("later", "scheduled", "2099-01-01")
@@ -97,6 +97,8 @@ Comprehension test: What evidence would justify replacing the app?
 Coverage plan: Compare repair with replacing the app and identify what evidence changes the decision.
 Coverage review: The reader expected both options. The opening explains the choice and the closing gives the exception even without the example.
 Coverage status: clear
+Story plan: A founder assumes a broken form needs a rebuild. Show a failed booking, ask which fix prevents it and compare repair quotes.
+Engagement review: The reader wanted to know why the quote grew and skimmed the second breakdown. Kept the migration cost and cut the repeated total.
 Reader takeaway: Ask to see the failure before paying for a rebuild.
 Decision exception: Replacing it may cost less when every feature needs changes.
 Usability check: The comparison shows which quote includes migration.
@@ -133,7 +135,10 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.equal(run("article", "new", slug).status, 0)
   const template = fs.readFileSync(brief, "utf8")
   assert.match(template, /Comprehension test:/)
-  for (const field of ["Coverage plan", "Coverage review", "Coverage status", "Zero-context reader", "Knowledge sequencing", "Illustration comprehension", "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"])
+  const fields = ["Coverage plan", "Coverage review", "Coverage status", "Story plan", "Engagement review",
+    "Zero-context reader", "Knowledge sequencing", "Illustration comprehension",
+    "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"]
+  for (const field of fields)
     assert.ok(template.includes(field + ":"))
   assert.match(run("blog", "--preview", "--check").stderr, /needs Mode/)
   fs.renameSync(brief, planned)
@@ -143,6 +148,16 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.equal(run("article", "new", slug).status, 0)
   assert.equal(fs.existsSync(brief), false)
   assert.equal(fs.readFileSync(planned, "utf8"), pending)
+  // Older weekly briefs may already contain research or even a story plan.
+  fs.unlinkSync(file)
+  const existingPlan = pending.replace(/^Engagement review:.*\n/m, "")
+  fs.writeFileSync(planned, existingPlan)
+  assert.equal(run("article", "new", slug).status, 0)
+  const upgraded = fs.readFileSync(planned, "utf8")
+  assert.ok(upgraded.startsWith(existingPlan))
+  assert.equal(upgraded.match(/^Story plan:/gm).length, 1)
+  assert.equal(upgraded.match(/^Engagement review:$/gm).length, 1)
+  assert.equal(fs.existsSync(brief), false)
   const sample = fs.readFileSync("content/blog/first-draft.md", "utf8")
   fs.writeFileSync(file, sample.replace("status: draft", "status: publish"))
   assert.match(run("blog", "--check").stderr, /Invalid status/)
@@ -154,7 +169,7 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   assert.match(publish().stderr, /needs Usability check/)
   assert.equal(fs.readFileSync(file, "utf8"), review)
   const record = () => run("article", "review", slug)
-  for (const field of ["Coverage plan", "Coverage review", "Coverage status", "Zero-context reader", "Knowledge sequencing", "Illustration comprehension", "Fresh reader findings", "Reader review resolution", "Fresh reader status", "Fresh reader revision"]) {
+  for (const field of fields) {
     assert.ok(pending.includes(field))
     fs.writeFileSync(planned, reviewed(slug, review).replace(new RegExp("^" + field + ":.*", "m"), field + ": pending"))
     assert.match(record().stderr, new RegExp("needs " + field))
@@ -171,9 +186,24 @@ test("a planned brief survives drafting and incomplete reviews block release", (
   fs.writeFileSync(planned, reviewed(slug, review).replace("Fresh reader status: clear", "Fresh reader status: blocked"))
   assert.match(record().stderr, /unresolved independent/)
   assert.match(publish().stderr, /unresolved independent/)
+  const withoutStory = body => body.replace(/^(Story plan|Engagement review):.*\n/gm, "")
+  const legacy = withoutStory(reviewed(slug, review)) + reviewRevision(review)
+  fs.writeFileSync(planned, legacy)
+  assert.equal(run("article", "check", slug).status, 0)
+  assert.match(record().stderr, /needs Story plan/)
+  assert.equal(fs.readFileSync(planned, "utf8"), legacy)
+  fs.writeFileSync(file, review + "\nChanged after review.")
+  assert.match(run("article", "check", slug).stderr, /missing or stale/)
+  fs.writeFileSync(file, review)
   fs.writeFileSync(planned, reviewed(slug, review))
   assert.match(publish().stderr, /missing or stale/)
   assert.equal(record().status, 0)
+  const recorded = fs.readFileSync(planned, "utf8")
+  fs.writeFileSync(planned, withoutStory(recorded))
+  assert.match(publish().stderr, /needs Story plan/)
+  fs.writeFileSync(planned, recorded.replace(/^Engagement review:.*/m, "Engagement review: pending"))
+  assert.match(run("article", "approve-translation", slug, "de-test", "--approve-translation").stderr, /needs Engagement review/)
+  fs.writeFileSync(planned, recorded)
   fs.writeFileSync(file, review + "\nA new claim.")
   assert.match(run("article", "check", slug).stderr, /missing or stale/)
   assert.match(publish().stderr, /missing or stale/)
@@ -214,12 +244,15 @@ test("German work requires approval for the reviewed English revision and never 
   assert.equal(fs.existsSync(brief(de)), false)
   ok(...approve)
   assert.equal(fs.existsSync(file(de)), false)
+  assert.match(fs.readFileSync(brief(de), "utf8"), /^Story plan:\nEngagement review:$/m)
   const source = fs.readFileSync(brief(de), "utf8").match(/^German translation source:.*$/m)[0]
   const german = english.replace(/^title:.*/m, "title: Ein Beispiel").replace("slug: " + en,
     "slug: " + de + "\nlanguage: de\ntranslationOf: " + en)
   fs.writeFileSync(file(de), german)
   fs.writeFileSync(brief(de), reviewed(de, german) + "\n" + source + "\n")
   const germanBrief = fs.readFileSync(brief(de), "utf8")
+  fs.writeFileSync(brief(de), germanBrief.replace(/^Engagement review:.*/m, "Engagement review:"))
+  assert.match(run("review", de).stderr, /needs Engagement review/)
   fs.writeFileSync(brief(de), germanBrief.replace("Fresh reader status: clear", "Fresh reader status: blocked"))
   assert.match(run("review", de).stderr, /unresolved independent/)
   fs.writeFileSync(brief(de), germanBrief)

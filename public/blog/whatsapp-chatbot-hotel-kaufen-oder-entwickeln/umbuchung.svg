@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t">
+  <title id="t">Ein Gast wechselt vom Hotel am See ins Hotel am Park. Welche Adresse bekommt er?</title>
+  <defs>
+    <g id="balcony">
+      <path fill="#71223d" d="M0 58V20a20 20 0 0 1 40 0v38Z"/>
+      <path fill="#ffc686" d="M8 51V21a12 12 0 0 1 24 0v30Z"/>
+      <path d="M20 8v41M7 27h26" fill="none" stroke="#71223d" stroke-width="5"/>
+      <rect x="-5" y="49" width="50" height="11" rx="3" fill="#71223d"/>
+    </g>
+    <g id="window">
+      <path fill="#123f3e" d="M0 0h40v54H0Z"/>
+      <path fill="#ffda95" d="M7 7h26v40H7Z"/>
+      <path d="M20 7v41M7 23h26" stroke="#123f3e" stroke-width="5"/>
+    </g>
+    <g id="tree">
+      <rect x="38" y="91" width="13" height="76" rx="5" fill="#472636"/>
+      <path d="M45 0C20 0 1 58 1 91c0 23 20 39 44 39s44-16 44-39C89 58 70 0 45 0Z" fill="#297460"/>
+      <path d="M45 130c25 0 44-16 44-39C89 58 70 0 45 0c26 68 17 109 0 130Z" fill="#12544e"/>
+    </g>
+    <clipPath id="bay"><rect x="52" y="58" width="470" height="282" rx="26"/></clipPath>
+    <clipPath id="park"><rect x="678" y="58" width="470" height="282" rx="26"/></clipPath>
+  </defs>
+  <rect width="1200" height="675" fill="#f6ebdb"/>
+  <g clip-path="url(#bay)">
+    <rect x="52" y="58" width="470" height="282" fill="#ffd6af"/>
+    <circle cx="127" cy="145" r="46" fill="#fff9dc"/>
+    <path d="M52 254 116 224 164 233 266 195 398 230 475 196 528 219V328H52Z" fill="#df8d64"/>
+    <path d="M52 269h470v71H52Z" fill="#4e9894"/>
+    <path d="M49 310h65m-10-20h34m294 22h43m2-20h42m-355 38h88" stroke="#bee0c9" stroke-width="7" stroke-linecap="round"/>
+    <path d="M236 132V93h98v39" fill="#96324a"/>
+    <path d="M163 133h247v152H163Z" fill="#fff5d7"/>
+    <path d="M163 133h247l-24-37H187Z" fill="#9b2c46"/>
+    <path d="M222 129q66-78 129 0" fill="#fff5d7"/>
+    <circle cx="286" cy="111" r="10" fill="#9b2c46"/>
+    <use href="#balcony" x="193" y="149"/>
+    <use href="#balcony" x="266" y="149"/>
+    <use href="#balcony" x="339" y="149"/>
+    <path fill="#d2664d" d="M155 217h263v17H155Z"/>
+    <path d="M260 286v-25a26 26 0 0 1 52 0v25Z" fill="#70213b"/>
+    <path d="M192 245h42v28h-42zm146 0h42v28h-42z" fill="#a94c4a"/>
+    <rect x="145" y="281" width="283" height="15" rx="7" fill="#773041"/>
+    <path d="M426 118q10-10 20 0 10-10 20 0m-15 30q8-8 16 0 8-8 16 0" fill="none" stroke="#743045" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g clip-path="url(#park)">
+    <rect x="678" y="58" width="470" height="282" fill="#cee3d8"/>
+    <path d="M665 220q68-105 144 0 130-56 200 0 65-123 156-58v179H665Z" fill="#88b795"/>
+    <path d="M665 284h500v62H665Z" fill="#408064"/>
+    <path d="M895 280h36l46 62H849Z" fill="#ffddad"/>
+    <path d="M790 139h246v149H790Z" fill="#ffedc9"/>
+    <path d="M773 145h280l-32-44H805Z" fill="#144f4b"/>
+    <path d="M859 148v140h108V148l-54-42Z" fill="#ecac77"/>
+    <path d="m854 149 59-46 59 46" fill="none" stroke="#143e3d" stroke-width="13" stroke-linejoin="round"/>
+    <use href="#window" x="807" y="162"/>
+    <use href="#window" x="892" y="162"/>
+    <use href="#window" x="979" y="162"/>
+    <path fill="#154f4c" d="M885 288v-28a28 28 0 1 1 56 0v28Z"/>
+    <path fill="#367368" d="M807 235h40v38h-40zm172 0h40v38h-40z"/>
+    <use href="#tree" x="714" y="142"/>
+    <use href="#tree" x="1026" y="147"/>
+    <path d="M678 316h142m185 0h145" stroke="#2d6752" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <path d="M552 200h95m-38-39 39 39-39 39" fill="none" stroke="#721339" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#371827" font-weight="700">
+    <text x="287" y="420" font-size="60">Hotel am See</text>
+    <text x="913" y="420" font-size="60">Hotel am Park</text>
+    <path d="M95 473h1010q43 0 43 43v54q0 43-43 43H218l-61 36v-36H95q-43 0-43-43v-54q0-43 43-43Z" fill="#641334"/>
+    <text x="600" y="563" font-size="55" fill="#fff9ef">Welche Adresse bekommt der Gast?</text>
+  </g>
+</svg>
