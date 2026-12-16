@@ -1,0 +1,54 @@
+.upwork-index {
+  width: min(1180px, calc(100% - 48px));
+  margin: clamp(48px, 8vw, 100px) auto;
+}
+
+.upwork-index h1 {
+  margin: 12px 0 clamp(36px, 6vw, 72px);
+  font: 400 clamp(48px, 8vw, 108px)/1 Georgia, serif;
+  letter-spacing: -0.055em;
+}
+
+.upwork-index ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid #66003340;
+}
+
+.upwork-index a {
+  display: grid;
+  grid-template-columns: 3em 24% 1fr auto;
+  gap: 16px;
+  align-items: baseline;
+  padding: 28px 0;
+  border-top: 1px solid #66003340;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.upwork-index small {
+  display: block;
+  margin-top: 4px;
+  font-weight: 500;
+  color: #635655;
+}
+
+.upwork-index strong {
+  font: 400 clamp(24px, 2.5vw, 36px)/1.15 Georgia, serif;
+  letter-spacing: -0.025em;
+}
+
+.upwork-index a:is(:hover, :focus-visible) strong {
+  color: #660033;
+  text-decoration: underline;
+  text-decoration-color: #efbf04;
+  text-underline-offset: 0.15em;
+}
+
+@media (max-width: 700px) {
+  .upwork-index a { grid-template-columns: 2em 1fr auto; gap: 12px; }
+  .upwork-index strong { grid-column: 2; }
+  .upwork-index a > span:last-child { grid-area: 1 / 3; }
+}

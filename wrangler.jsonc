@@ -24,6 +24,9 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
+  "analytics_engine_datasets": [
+    { "binding": "UPWORK_VIEWS", "dataset": "heyabrar_upwork_views" }
+  ],
   "observability": {
     "enabled": true
   }

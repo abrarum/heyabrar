@@ -1,0 +1,41 @@
+Upwork case studies
+
+Share /upwork/<slug> using the same English slug as /work/<slug>.
+The index at /upwork lists all current studies.
+These pages omit the site's contact details, language switcher and Google tags.
+They are excluded from the sitemap and marked noindex.
+Use the Upwork links only after the Cloudflare deployment includes these routes.
+
+Counting
+
+After a study is visible for one continuous second on heyabrar.com, the browser sends a same-origin POST without cookies or a referrer.
+The index and prerendered link previews do not count.
+The browser respects Do Not Track and Global Privacy Control.
+The Worker sends only a validated project slug and a source category to the heyabrar_upwork_views dataset.
+Analytics Engine timestamps the data points.
+Ordinary hosting logs are separate from the analytics dataset.
+Cloudflare creates the dataset on the first recorded view and retains the data for three months.
+
+Reading the report
+
+Run node scripts/upwork-views.mjs 30 in the repository for the last 30 days.
+Use a number from 1 to 90 to change the period.
+The local shell needs CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN with Account Analytics Read permission.
+Keep the token outside the repository, the browser and Worker configuration.
+See https://developers.cloudflare.com/analytics/analytics-engine/sql-api/ for access instructions.
+
+upwork   The browser reported an upwork.com referral, including subdomains.
+unknown  A direct visit or a missing referrer, including some messaging apps.
+other    A referral from another site.
+internal Navigation between studies, from the index, or a reload or browser history navigation.
+total    All recorded page views, including repeat visits.
+
+These counts cannot identify a client, a particular job or a unique visitor.
+The figures can include your own checks and browsers running automated scripts.
+Analytics Engine may sample at high volumes, so the report weights results by the sampling interval.
+
+Verification
+
+Run npm run cf:build and then node scripts/verify-upwork.mjs.
+Run node --conditions=react-server --test tests/*.test.mjs and npm run lint.
+Local development and previews on other hostnames do not send live counters.

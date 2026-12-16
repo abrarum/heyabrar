@@ -19,7 +19,7 @@ const files = [
   "app/(en)/work/[slug]/page.jsx",
   "app/(en)/shopify-custom-app-development/page.jsx",
   "app/(en)/shopify-custom-app-development/ShopifyLanding.jsx",
-  ...["PlatformMenu", "PortfolioHeader", "PortfolioFooter"].map(
+  ...["PlatformMenu", "PortfolioHeader", "PortfolioFooter", "CaseStudy"].map(
     (x) => "components/" + x + ".jsx",
   ),
   ...[
