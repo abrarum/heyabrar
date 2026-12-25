@@ -1,0 +1,38 @@
+HEYABRAR / automated editorial release
+/blog/ki-assistent-zugriffsrechte-pruefen
+Localized edition. Competition and score apply to the English source. Separate rendered localization check only.
+English score: 93/100
+Mode: Buyer
+Reader: Eine Bereichsleitung kennt Gruppenfreigaben und muss nach einem Teamwechsel entscheiden, ob sie den internen KI-Assistenten für weitere Teams freigibt.
+Question: Die Datei lässt sich nicht mehr öffnen, aber der Assistent kennt den Inhalt noch. Kann ich die Einführung fortsetzen?
+Short answer: Halten Sie die betroffenen Dateien zurück, wenn nach Fristablauf geschützte Angaben in neuen Antworten oder Suchtreffern auftauchen. Für gespeicherte Antworten gilt die Regel Ihres Unternehmens zum Chatverlauf.
+First action: Lassen Sie in einer freigegebenen Testumgebung mit zwei Konten und einer erfundenen Datei einen Teamwechsel vorführen. Heben Sie eine Frage bis zum Ablauf der Zugriffsfrist auf.
+Comprehension test: Was tun Sie, wenn Maya den Raum nur im alten Chatverlauf, in einer neuen Antwort oder in einem Suchtreffer sieht und Ben weiter Zugriff hat?
+Coverage plan: Die Frist vereinbaren, beide Konten vor und nach dem Wechsel vergleichen und Datei, Suche, Quellen, neue Antworten und Verlauf getrennt prüfen. Weitere Freigaben, verzögerte Änderungen, unklare Rechte und gesperrte Vergleichskonten entscheiden über den nächsten Schritt.
+Story plan: Die Datei bleibt zu und die erste Frage unbeantwortet. Erst die Frage nach dem Ausweichraum zeigt, was Maya noch erfährt. Woher kennt die KI den Raum und was muss der Anbieter vor einem zweiten Versuch belegen?
+Editorial decisions: Die Beiträge zu Fine-Tuning und falschen Versandkosten beginnen mit einer Kaufentscheidung. Hier steht die unmittelbare Antwort am Anfang. Die Tabelle zeigt, wie leicht eine korrekte Antwort an die falsche Person durchrutscht. Zwei Microsoft-Quellen erklären die zeitliche Lücke. Auf ein Architekturdiagramm und eine zweite Prüfliste verzichtet der Text.
+Reader takeaway: Vor dem Teamwechsel festlegen, wann der Zugriff endet. Nennt ein neuer Chat danach den Ausweichraum, bleiben die betroffenen Dateien vorerst gesperrt.
+Decision exception: Eine gespeicherte Antwort darf je nach interner Regelung sichtbar bleiben. Verliert auch Ben den Zugriff, ist der Vergleich nicht aussagekräftig.
+Zero-context reader: Der englische Lesertest erkannte das Problem schon auf der Karte. In der deutschen Fassung stehen der gesperrte Probenplan und die neue Antwort nebeneinander.
+Knowledge sequencing: Der Text erklärt den Teamwechsel und die Entscheidung über die Freigabe, bevor er den Fachbegriff RAG einführt.
+Illustration comprehension: Die deutsche Karte zeigt auf dem Handy und am Desktop links den gesperrten Probenplan und rechts die Antwort Fink 821. Der Alternativtext nennt denselben Raum.
+Usability check: Bei der separaten deutschen Sichtprüfung blieben alle drei Spalten auf dem Handy lesbar. Sprachwechsel, Projektverweis und Link zur RAG-Beratung führen zum jeweiligen Ziel.
+Engagement review: Im englischen Lesertest hielt die zweite Frage die Aufmerksamkeit. In der deutschen Fassung verrät erst die Frage nach dem Ausweichraum den Fehler.
+Coverage review: Der Abgleich mit dem englischen Text bestätigt, dass zusätzliche Freigaben, Suchtreffer, neue Antworten, der gespeicherte Verlauf und der erneute Test berücksichtigt sind.
+Fresh reader findings: Die simulierte englische Testperson wollte die Einführung für die betroffenen Dateien stoppen und hätte die Nachfrage im alten Chat fast übersehen. Es gab keinen gesonderten deutschen Lesertest.
+Reader review resolution: Der deutsche Text erklärt den Test mit Ben und dem Handbuch außerhalb der Tabelle. Im Abschnitt zur alten Antwort steht die Nachfrage im gespeicherten Gespräch.
+Firsthand evidence: Das Beispiel ist erfunden. Microsoft beschreibt mögliche Verzögerungen. Die ADAC-Fallstudie belegt die Suchpräzision und macht keine Aussage zum Entzug von Rechten.
+Unanswered questions: Die zuständigen Personen müssen den Zeitpunkt und die Regelung zum Verlauf festlegen. Im Erstgespräch ist zu klären, was das Audit abdecken kann.
+Competitor 1: https://www.philogic-labs.de/wissen/rag-wissensdatenbank/rag-berechtigungen/ Philogic Labs explains where to check document rights before passages reach a model and why stored answers need their own checks. The rehearsal example turns that design advice into questions for a vendor.
+Competitor 2: https://www.airbip.com/blog/rag-document-level-access-control-test-plan Airbip covers cross-user retrieval, group changes, deletion, retained material, failure recovery and ownership. The single worked transfer gives an operations lead a shorter way to interpret a mixed result.
+Competitor 3: https://www.trust-it.gr/en/insights/enterprise-rag-access-control/ TRUST-IT already illustrates an answer reused after group removal, with a second user and a timed release decision. The reserved backup question here shows why a successful repeat of the original check can mislead a buyer.
+Reader advantage: Two accounts, a deadline, a shared handbook and a question held in reserve make the comparison practical. The saved-chat follow-up comes late and the table alone omits the checks that show whether access still works for the right people.
+Competitor advantage: Der englische Vergleich ergab, dass Airbip mehr Fehlerfälle behandelt und TRUST-IT einen zeitlich festgelegten Entzug zeigt. Hier macht die zweite Frage eine voreilige Freigabe nachvollziehbar.
+Offer fit: The free conversation and optional paid diagnosis match the offer. The destination leads with wrong answers and the ADAC case demonstrates retrieval precision, so a buyer must still confirm the scope of a permission review.
+Coverage status: clear
+Fresh reader status: clear
+Fresh reader revision: abaeff3f382ee0855f8545695a53a2ddfc2ff5898f4245cdc6b4e0fb39b2242c
+Reviewed revision: v2:7989bd0a9fdb272ea3d4cbf5bab3a985266856be7ac228dd89fadec17357ab18
+
+German translation source: rag-document-permissions 9365ac29f916397f6810c7719361ed2d9f2fa509293d1b31ef390c271268b5c6
+Reviewed English source: rag-document-permissions 9365ac29f916397f6810c7719361ed2d9f2fa509293d1b31ef390c271268b5c6

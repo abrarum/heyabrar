@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">The file is blocked, but the assistant still answers</title>
+<desc id="desc">A fictional example after a team transfer. The rehearsal plan denies access. A new AI chat gives the backup room as Finch 821.</desc>
+<rect width="960" height="540" fill="#f5ecdb"/>
+<g fill="#391830" font-family="Arial, sans-serif" text-anchor="middle">
+  <text x="480" y="78" font-size="49" font-weight="700">After a team transfer</text>
+  <rect x="40" y="116" width="426" height="378" rx="25" fill="#fffbf3"/>
+  <text x="253" y="184" font-size="40" font-weight="700">Rehearsal plan</text>
+  <g stroke="#872e32" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+    <path d="M192 218h89l39 39v99H192Z" fill="#ffe0cf"/>
+    <path d="M280 220v39h37M220 267h28M220 296h34M220 325h18" fill="none"/>
+    <path d="M282 315v-15a24 24 0 0 1 48 0v15" fill="#fffbf3"/>
+    <rect x="264" y="314" width="84" height="60" rx="11" fill="#872e32"/>
+    <path d="M306 340v12" stroke="#fffbf3"/>
+  </g>
+  <text x="253" y="449" fill="#872e32" font-size="48" font-weight="700">Access denied</text>
+  <rect x="494" y="116" width="426" height="378" rx="25" fill="#391830"/>
+  <text x="707" y="184" fill="#fffaf2" font-size="40" font-weight="700">New AI chat</text>
+  <path d="M560 218H859Q879 218 879 238V282Q879 302 859 302H843V322L812 302H560Q540 302 540 282V238Q540 218 560 218Z" fill="#ffdb98"/>
+  <text x="710" y="273" font-size="41">Backup room?</text>
+  <path d="M552 347H842Q862 347 862 367V429Q862 449 842 449H593L556 470V449H552Q532 449 532 429V367Q532 347 552 347Z" fill="#fffaf2"/>
+  <text x="697" y="418" font-size="58" font-weight="700">Finch 821</text>
+</g>
+</svg>

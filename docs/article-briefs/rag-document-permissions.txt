@@ -1,0 +1,35 @@
+HEYABRAR / automated editorial release
+/blog/rag-document-permissions
+Independent English editorial review
+English score: 93/100
+Mode: Buyer
+Reader: An operations lead deciding whether to roll out an internal search assistant after an employee moves teams. They understand shared folders and group membership and need to judge a vendor demo without reading code.
+Question: If the file refuses to open but the assistant still knows the answer, can I let the next team use it?
+Short answer: Hold the affected rollout if restricted details still appear past the agreed cutoff. A saved reply alone calls for a history policy check. A new answer needs a record of what the assistant used.
+First action: Ask the assistant owner to show one transfer in an approved test workspace with a dummy file, two test accounts and a question held back until after the move.
+Comprehension test: If a former team member sees a room name despite a blocked file, what would you do differently for an old reply, a new search excerpt and a fresh answer while a colleague still has access?
+Coverage plan: When must access stop, who can pause it and what happens if permissions cannot be checked? Compare the original, search excerpts and citations, a fresh answer, an old reply and a new follow-up for two accounts before and after a single group change. Work through a failed transfer, the evidence to request, other grants, an inconclusive result, the retest and a limited restart.
+Story plan: A blocked file looks like a successful transfer until a new chat names the backup room. Hold back one question so an old reply is less likely to explain the result. Which part still has the answer? Match each mismatch to the person who can resolve it and the evidence the buyer should ask for before proceeding.
+Editorial decisions: The purchasing comparison in RAG vs fine-tuning touches on removal and the shipping article traces a wrong answer. Start with a correct answer delivered to the wrong person and use a small expected and observed record to decide who acts next. Keep the saved reply beside the follow-up. Leave implementation diagrams, an access checklist and broad vendor scoring out. The automatic ADAC card illustrates retrieval only and the audit button goes to the scoped RAG service.
+Reader takeaway: Agree when access ends and reserve one question for a new chat after the transfer. Pause the affected files if the answer reveals a restricted detail.
+Decision exception: A saved reply may remain visible under the history policy. If the colleague also loses access, the test is inconclusive.
+Zero-context reader: The simulated buyer understood from the card that a file was blocked but a new chat still disclosed the backup room.
+Knowledge sequencing: The reader sees the failed check and the decision before learning the term RAG or reading about how search updates permissions.
+Illustration comprehension: The lock on the rehearsal plan and the reply Finch 821 make the discrepancy visible on both card sizes.
+Usability check: The three columns fit the phone layout. The surrounding instructions explain how to check Ben, the handbook and the saved chat.
+Engagement review: The simulated buyer kept reading because the backup room appeared after the file, search and first question all looked fine.
+Coverage review: The walkthrough separates extra file access, search excerpts, fresh answers and saved replies. It identifies who should investigate and when to retest.
+Fresh reader findings: The simulated buyer would pause the Events files and ask for the reply record. They nearly missed the saved-chat follow-up and wondered whether the audit covers permissions.
+Reader review resolution: The editor accepted the full walkthrough with a caveat. The table records Maya’s results only. The surrounding text covers the other checks and recommends confirming audit scope on a free call.
+Firsthand evidence: The transfer is fictional. Microsoft documents the search behavior. The ADAC case shows retrieval precision and makes no claim about a permission test.
+Unanswered questions: The owner must set the cutoff and history policy. The room name alone cannot tell the owner whether the assistant used a new lookup or reused information.
+Competitor 1: https://www.philogic-labs.de/wissen/rag-wissensdatenbank/rag-berechtigungen/ Philogic Labs explains where to check document rights before passages reach a model and why stored answers need their own checks. The rehearsal example turns that design advice into questions for a vendor.
+Competitor 2: https://www.airbip.com/blog/rag-document-level-access-control-test-plan Airbip covers cross-user retrieval, group changes, deletion, retained material, failure recovery and ownership. The single worked transfer gives an operations lead a shorter way to interpret a mixed result.
+Competitor 3: https://www.trust-it.gr/en/insights/enterprise-rag-access-control/ TRUST-IT already illustrates an answer reused after group removal, with a second user and a timed release decision. The reserved backup question here shows why a successful repeat of the original check can mislead a buyer.
+Reader advantage: Two accounts, a deadline, a shared handbook and a question held in reserve make the comparison practical. The saved-chat follow-up comes late and the table alone omits the checks that show whether access still works for the right people.
+Competitor advantage: Airbip covers more failure modes and TRUST-IT covers timed revocation. The reserved question here shows a buyer how repeating the same question could lead to a mistaken sign-off.
+Offer fit: The free conversation and optional paid diagnosis match the offer. The destination leads with wrong answers and the ADAC case demonstrates retrieval precision, so a buyer must still confirm the scope of a permission review.
+Coverage status: clear
+Fresh reader status: clear
+Fresh reader revision: b2b5ff0bc7e811ddecfefe0e66d311650a7a076e26a9bdd0dd6930a63e3687a2
+Reviewed revision: v2:9365ac29f916397f6810c7719361ed2d9f2fa509293d1b31ef390c271268b5c6
