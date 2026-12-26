@@ -1,0 +1,38 @@
+HEYABRAR / automated editorial release
+/blog/angebotsanfragen-automatisieren
+Localized edition. Competition and score apply to the English source. Separate rendered localization check only.
+English score: 93/100
+Mode: Operator
+Reader: Sie leiten den Vertriebsinnendienst im Großhandel und wollen entscheiden, bei welchen Angebotsanfragen sich die Suche im Katalog automatisieren lässt.
+Question: Für welche Positionen kann mein Team auch ohne unsere Artikelnummern einen Preis nennen und wann muss es nachfragen?
+Short answer: Prüfen Sie Artikel, Variante, Verkaufseinheit, Preis und Verfügbarkeit anhand der Unterlagen. Die Packungsgröße klären Sie mit dem Kunden, den offenen Abholtermin mit dem Einkauf. Alternativen bieten Sie bis zur Zustimmung gesondert an.
+First action: Blenden Sie bei einer alten Anfrage das fertige Angebot, die Bestellung und alle Antworten aus. Markieren Sie die erste Position, zu der noch zwei Artikel oder Packungsgrößen passen.
+Comprehension test: Warum können Sie das Klebeband anbieten, wer klärt die offenen Fragen zu Klammern und Ordnern und warum wäre ein Entwurf mit 150 Klammern selbst dann fehlerhaft, wenn der Kunde später genau diese Menge bestellt?
+Coverage plan: Originalanfrage und Anhänge sichern, Kundenkonto und Artikelnummern abgleichen, Staffelpreise und Abholtermin prüfen. An drei Positionen zeigen, was offenbleibt, wer entscheidet und welche Antwort schon möglich ist. Den Zeitaufwand bis zur geprüften Antwort mit und ohne KI vergleichen, bevor die spätere Bestellung bekannt ist.
+Story plan: Ein guter Entwurf müsste zur späteren Bestellung passen. Doch drei Packungen können 60 oder 150 Klammern enthalten. Wer 150 einträgt, kann zufällig richtig liegen. Welche Zusage ist heute möglich und wie prüfen Sie, ob KI Ihrem Team gegenüber der gewohnten Suche Arbeit spart?
+Editorial decisions: Der Einstieg zeigt ein leeres Preisfeld. Der Beitrag zu Zugriffsrechten beginnt mit einer direkten Antwort, der Hotelbeitrag mit einer Gästefrage. Eine Tabelle stellt die Angaben für alle drei Positionen nebeneinander. Die Musterantwort und der Zeitvergleich greifen dieselben Klammern wieder auf. Ein Softwarevergleich würde die Entscheidung über die erste Rückfrage erschweren. Das ADAC-Projekt belegt nur die Suche und erscheint über die Projektkarte.
+Reader takeaway: Die spätere Bestellung ausblenden und die erste mehrdeutige Position markieren. Der Vertrieb kann das Klebeband anbieten und klärt die Packungsgröße mit dem Kunden sowie den Abholtermin mit dem Einkauf.
+Decision exception: Eine feste Vereinbarung zur Packungsgröße reicht aus. Die Bestellung der Vorwoche lässt die Frage offen.
+Zero-context reader: Der simulierte englische Leser erkannte die zwei möglichen Mengen auf der Karte. Die deutsche Fassung stellt die Frage in Stück und Packungen.
+Knowledge sequencing: Die Anfrage steht vor den Katalogeinträgen. Aus den beiden Packungsgrößen ergibt sich die Rückfrage an den Kunden.
+Illustration comprehension: Die deutsche Grafik zeigt die drei angefragten Packungen, die beiden Packungsgrößen und die jeweils passende Gesamtmenge. Die Zahlen bleiben in beiden Kartenformaten lesbar.
+Usability check: In der deutschen Vorschau waren beide Tabellenspalten auf dem Handy lesbar. Die Maßangabe blieb zusammen. Der Vertriebslink öffnet den deutschen Kontaktbereich.
+Engagement review: Im englischen Lesertest machten die beiden Mengen neugierig. Die deutsche Fassung greift die Klammern in der Musterantwort und bei der späteren Bestellung wieder auf.
+Coverage review: Anfrage, Kundenkonto, Staffelpreis, Abholtermin, Zustimmung zur Alternative und Zeitvergleich entsprechen der englischen Fassung.
+Fresh reader findings: Der simulierte englische Leser würde zunächst die späteren Antworten ausblenden. Er fragte nach dem internen Angebotsentwurf und der Reservierung von Bestand. Es gab keinen zweiten Lesertest auf Deutsch.
+Reader review resolution: Der deutsche Abgleich zeigt, dass der Text die offenen Felder benennt und anschließend eine Antwort an den Kunden zeigt. Wie der Vertrieb Bestand reserviert, bleibt betriebsabhängig.
+Firsthand evidence: Anfrage und Zeitersparnis sind frei gewählte Beispiele. Das ADAC-Projekt belegt Erfahrung mit der Dokumentensuche und liefert keine Messwerte zur Angebotserstellung.
+Unanswered questions: Wie sichert die Filiale die Abholung bei geteilten Beständen und welche historischen Preislisten und Bestandsdaten liegen vor?
+Competitor 1: https://www.proton.ai/order-and-quote-entry Proton illustrates rep approval and suggests timing corrections on a previously quoted request. The article adds a fairer check by withholding later replies and judging the first draft before revealing the order.
+Competitor 2: https://godemi.com/de/anwendungsfaelle/anfrageliste-mit-fremdnummern-zuordnen demi describes checking supplier records, comparing attributes, labeling unresolved candidates and approving new references for reuse. The article makes the distinction between a standing agreement and a previous order concrete.
+Competitor 3: https://looqus.com/blog/ai-rfq-automation-distributors/ Looqus already demonstrates two case sizes and offers an editable release checklist. It explains stock allocation and follow-up in more detail. The article gives a manager a complete first reply and a way to judge guesses.
+Reader advantage: The manager can price the tape, ask the buyer about packs, send purchasing after a date and compare corrected replies against ordinary search. The guide assumes historical stock and price records exist and leaves the shared-stock commitment to local judgment.
+Competitor advantage: Im englischen Vergleich behandelt Looqus die Bestandszuteilung ausführlicher. Hier lässt sich mit zwei Mitarbeitern prüfen, ob eine richtige Stückzahl lediglich ein Zufallstreffer war.
+Offer fit: The request for a redacted inquiry and catalog rows gives the call a purpose. The general contact page offers that call, though the button loses the specific invitation and ADAC demonstrates related search work only.
+Coverage status: clear
+Fresh reader status: clear
+Fresh reader revision: 55993ed4f8fd4a0839c5fd07b49f2a281827e60abfe10a5d9ce59de69cec863b
+Reviewed revision: v2:9a4dfbca3c444ee1e0ac7872c02d65e7a8414eda11942c950650c2803e52db4d
+
+German translation source: automate-quote-requests 4ac521c0cdd035a6dc0848229f2422a27955b32ed975b0671b2af899d1d95bfe
+Reviewed English source: automate-quote-requests 4ac521c0cdd035a6dc0848229f2422a27955b32ed975b0671b2af899d1d95bfe
