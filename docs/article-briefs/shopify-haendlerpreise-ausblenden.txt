@@ -1,0 +1,38 @@
+HEYABRAR / automated editorial release
+/blog/shopify-haendlerpreise-ausblenden
+Localized edition. Competition and score apply to the English source. Separate rendered localization check only.
+English score: 92/100
+Mode: Buyer
+Reader: Sie betreiben einen Shopify-Shop und möchten Interessenten Ihr Sortiment zeigen, bevor Sie ihnen Händlerpreise und Bestellungen freischalten.
+Question: Wie kann ich in meinem bestehenden Shop die Händlerpreise bis zur Freigabe ausblenden und verhindern, dass jemand zu früh bestellt?
+Short answer: Dürfen alle zum regulären Preis kaufen, reicht dafür oft ein B2B-Katalog. Soll kein Preis zu sehen sein, zeigen Sie die Vorschau auf einer eigenen Seite und beschränken den Zugang zum Produkt oder lassen sich eine App vorführen. Sperren Sie den ganzen Shop nur, wenn Sie auf öffentliche Seiten verzichten können.
+First action: Legen Sie für einen Artikel fest, was Gäste, angemeldete Interessenten mit offenem Antrag und freigeschaltete Händler jeweils sehen und bestellen dürfen.
+Comprehension test: Ein angemeldeter Interessent sieht vor der Freigabe 48 € im Warenkorb, der Checkout bricht ab. Was hat funktioniert und welche Änderung würden Sie verlangen?
+Coverage plan: Wann genügt ein B2B-Katalog, wann brauchen Interessenten eine eigene Vorschauseite und wann lohnt sich ein zweiter Shop? Die Freigabe je Standort, die Tarifgrenzen und der Test mit einem gespeicherten Warenkorb zeigen, ob und wo sich eine zusätzliche App lohnt.
+Story plan: Ein Anmeldehinweis scheint den Preis zu schützen, bis die Zwischensumme ihn verrät. Wären 80 € in Ordnung? Prüfen Sie die drei Verkaufsmodelle mit derselben Lampe und entziehen Sie die Freigabe, solange die Lampe noch im Warenkorb liegt.
+Editorial decisions: Der Einstieg greift die Schilderung eines Großhändlers auf. Anders als bei der App-Prüfung und den KI-Produkttexten beginnt die Geschichte direkt im Warenkorb. Die mittlere Tabellenzeile macht den offenen Antrag sichtbar. Drei kurze Überschriften trennen die Verkaufsmodelle. Der Test am Schluss hilft bei der Entscheidung über eine App. Eine Rangliste und eine zweite Vorstellung von Krafted AI würden dabei wenig helfen.
+Reader takeaway: Legen Sie für einen Artikel fest, wer ihn sehen und kaufen darf. Wer vor der Freigabe 48 € im Warenkorb sieht, kennt den Händlerpreis auch bei gesperrtem Checkout.
+Decision exception: In einem gemischten Shop dürfen Gäste die Lampe zum regulären Preis kaufen. Bei einer reinen Vorschau darf auch dieser Preis nicht erscheinen.
+Zero-context reader: Im englischen Lesertest war das Risiko auf der Karte sofort erkennbar. Die deutsche Fassung zeigt dieselbe Lampe und die Zwischensumme in Euro.
+Knowledge sequencing: Auf den Händlerbericht folgen die drei Nutzergruppen, die Freigabe pro Standort und die Entscheidung für eine passende Shopvariante.
+Illustration comprehension: Die deutsche Karte zeigt eine Lampe ohne Preis und daneben die Zwischensumme von 48 € für ein Stück. Die Beschriftungen bleiben auch auf dem Handy lesbar.
+Usability check: In der deutschen Vorschau auf dem Handy waren alle vier Spalten lesbar. Sprachwechsel, Projektkarte und Link zur Shopify-Beratung führen zum passenden Ziel.
+Engagement review: Der simulierte englische Leser folgte der Lampe bis zum gespeicherten Warenkorb. Die deutsche Fassung greift das Beispiel nach Entzug der Freigabe wieder auf.
+Coverage review: Die deutsche Fassung übernimmt die Tarifgrenzen, die Katalogzuweisungen und die getrennte Prüfung von Preisanzeige und Bestellung.
+Fresh reader findings: Im englischen Lesertest blieb in der Tabelle zunächst offen, welche Seite ein Gast zu sehen bekommt. Es gab keinen gesonderten deutschen Lesertest.
+Reader review resolution: Die deutsche Tabelle zeigt, dass Gäste und Interessenten mit offenem Antrag die Vorschau sehen. Freigeschaltete Händler sehen die Produktseite. Die separate Sichtprüfung bestätigt diese Unterscheidung.
+Firsthand evidence: Der Bericht im Shopify-Forum stammt aus dem Jahr 2023. Die Lampe und beide Preise sind fiktiv. Der beschriebene Test wurde an keinem Shop durchgeführt.
+Unanswered questions: Welche Vertriebskanäle zeigen die Produktdaten dieses Shops und wie viel Aufwand verursachen separate Vorschauseiten im laufenden Betrieb?
+Competitor 1: https://docs.samita.io/sami-b2b-onboarding/store-access/hide-prices-and-add-to-cart Sami illustrates guest, pending and approved sessions and identifies cart and checkout prices as exceptions to its hiding control. The article uses this distinction to explain why a rejected payment can still expose a price.
+Competitor 2: https://docs.sparklayer.io/help/guides/hide-wholesale-from-retail SparkLayer separates product tags from theme edits and checks direct URLs. Its warning that hidden items stay in existing carts gives a reason to test removal of buyer permissions with an item already saved.
+Competitor 3: https://wholesalehelper.io/blog/lock-or-hide-shopify-store/ Wholesale Helper illustrates product visibility, theme edits, store passwords and its Lock Manager app. The draft makes the purchase decision easier by first asking whether a public retail price would be acceptable.
+Reader advantage: The reader can approve a branch, choose the least disruptive setup and check both prices and orders after withdrawing access. For a large, changing range, the vendor demonstration needs a clearer link to the later checks and an explicit request to inspect public feeds.
+Competitor advantage: Der englische Vergleich zeigt, dass Sami eine Einschränkung für den Warenkorb nennt und SparkLayer auf gespeicherte Artikel hinweist. Hier wird für jede Shopvariante erklärt, was nach dem Entzug der Freigabe passieren soll.
+Offer fit: The request for a plan, redacted example and first failed step suits a feasibility discussion. The destination offers that review but leads with custom apps, and Krafted AI demonstrates adjacent engineering experience only.
+Coverage status: clear
+Fresh reader status: clear
+Fresh reader revision: b7738aae395f1e1072408be7ce058f14d52d2bf21991509994cdc83253f602aa
+Reviewed revision: v2:ecb812abf95c03fa20cf56974b34d1af7cf5397f3939c7ebcc54dcdc8e0f0d3f
+
+German translation source: shopify-hide-wholesale-prices e395a1da351ff654d1e6fc4030a9adb48c3accc72429c6e5e57a72ee3b46d184
+Reviewed English source: shopify-hide-wholesale-prices e395a1da351ff654d1e6fc4030a9adb48c3accc72429c6e5e57a72ee3b46d184

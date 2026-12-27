@@ -1,0 +1,35 @@
+HEYABRAR / automated editorial release
+/blog/shopify-hide-wholesale-prices
+Independent English editorial review
+English score: 92/100
+Mode: Buyer
+Reader: A merchant wants prospects to browse before approval and needs to decide what, if anything, to buy to protect trade prices and orders.
+Question: Can I keep my current Shopify store, let prospects browse and reserve wholesale prices and orders for buyers I approve?
+Short answer: Keep retail prices public and use a B2B catalog if retail orders are welcome. For no public price separate the preview from the item for sale or demand an app demonstration. Restrict the whole store only if public browsing can go.
+First action: Pick one item and write down who can see it, what price each visitor can see and who can order while approval is pending.
+Comprehension test: If a signed-in applicant sees a wholesale subtotal but checkout stops, what failed and which smaller change would you ask for?
+Coverage plan: Show where a public retail price, a public preview without a price and a fully private store lead to different choices. Explain who approves a company location, plan limits and what to verify in search, carts, checkout and after withdrawal. Give a stop rule and show which failure warrants app work.
+Story plan: You expect a login prompt to protect a price. A wholesaler saw the total in the cart. Would a retail total be fine? Follow one lamp through the three options and take access away with the lamp still in the cart before buying a fix.
+Editorial decisions: Open with the merchant report instead of another fictional Shopify demo or a question about the previous day's price quote. Use a short role table for expected results, distinct headings for the three store choices and one saved cart to test the chosen one. Skip app rankings and a second pitch for the automatic case card.
+Reader takeaway: Pick a product and list who can browse it, see its price and buy it. A pending applicant who sees the wholesale subtotal has learned the price even if checkout stops.
+Decision exception: A public retail subtotal is expected in a mixed store. For a trade-only offer with a public preview, visitors should see no price at all.
+Zero-context reader: The simulated merchant expected three store choices and understood from the card that a single lamp could reveal the wholesale price in the cart.
+Knowledge sequencing: The merchant report leads into the role table and approval steps. The retail section explains the catalog as a price list after the opening has named it.
+Illustration comprehension: Both card sizes put the hidden product price beside a receipt for one lamp. The $48 subtotal makes the disclosure visible.
+Usability check: All four table columns fit the phone screen with wrapped headings. The contents links lead to the three setups and the saved-cart check.
+Engagement review: The simulated buyer would click the lamp illustration and use the contents links. The saved cart brings the example back when the buyer loses approval.
+Coverage review: The walkthrough covers account approval, catalogs and plan limits, public previews, store restrictions and checking prices separately from order permissions.
+Fresh reader findings: The simulated merchant correctly identified the pending account and the saved cart as tests. The table alone left them unsure whether visitors could open the regular product page.
+Reader review resolution: The editor accepted the full walkthrough with a clarity deduction. The public preview section distinguishes the information page from the product for sale. The later checks give the merchant a way to judge a vendor demo.
+Firsthand evidence: The opening attributes a merchant’s report. The lamp is fictional and the store checks are proposed. Krafted AI demonstrates Shopify app engineering only.
+Unanswered questions: Which feeds carry this merchant’s products, and can an app meet the rules for a large changing range on their current plan?
+Competitor 1: https://docs.samita.io/sami-b2b-onboarding/store-access/hide-prices-and-add-to-cart Sami illustrates guest, pending and approved sessions and identifies cart and checkout prices as exceptions to its hiding control. The article uses this distinction to explain why a rejected payment can still expose a price.
+Competitor 2: https://docs.sparklayer.io/help/guides/hide-wholesale-from-retail SparkLayer separates product tags from theme edits and checks direct URLs. Its warning that hidden items stay in existing carts gives a reason to test removal of buyer permissions with an item already saved.
+Competitor 3: https://wholesalehelper.io/blog/lock-or-hide-shopify-store/ Wholesale Helper illustrates product visibility, theme edits, store passwords and its Lock Manager app. The draft makes the purchase decision easier by first asking whether a public retail price would be acceptable.
+Reader advantage: The reader can approve a branch, choose the least disruptive setup and check both prices and orders after withdrawing access. For a large, changing range, the vendor demonstration needs a clearer link to the later checks and an explicit request to inspect public feeds.
+Competitor advantage: Sami documents its cart limitation and SparkLayer flags items left in carts. This guide shows the merchant what to expect after withdrawing approval in each store setup.
+Offer fit: The request for a plan, redacted example and first failed step suits a feasibility discussion. The destination offers that review but leads with custom apps, and Krafted AI demonstrates adjacent engineering experience only.
+Coverage status: clear
+Fresh reader status: clear
+Fresh reader revision: 20d3a96888d0f4ebbbe4da3cc9bc61fb77a1722fd34138c77abd87016b84ab20
+Reviewed revision: v2:e395a1da351ff654d1e6fc4030a9adb48c3accc72429c6e5e57a72ee3b46d184
