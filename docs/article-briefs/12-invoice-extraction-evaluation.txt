@@ -1,96 +1,35 @@
-HEYABRAR / 12 / Batch 4
-How to test AI invoice extraction before automating approvals
+HEYABRAR / automated editorial release
 /blog/invoice-extraction-evaluation
-Category and service: ai-automation
-Case study: /work/adac-rag-semantic-search
-Commercial destination: /#contact (check src/lib/topics.mjs at release)
-
-BUYER AND SEARCH INTENT
-Operations lead evaluating document automation vendors. Decide which fields still require review.
-Primary query: invoice extraction accuracy benchmark
-Secondary language: OCR vs AI extraction, invoice field validation
-Original experiment. Benchmark vendors publish aggregate scores. Show where totals, dates and line items fail separately and how abstentions affect review load.
-
-EVIDENCE
-J791 explicitly requested structured extraction rather than Q&A. J533 needed complex table parsing. Invoices are a proposed test domain, not a claim about either client.
-17 archive records matched the broad screening rule in blog-keyword-research.txt. This is not exact topic demand.
-
-READER PROFILE
+Independent English editorial review
+English score: 96/100
 Mode: Buyer
-Reader: Finance operations lead comparing invoice tools. Understands payment errors and can ask vendors to demonstrate results.
-Question: Can we trust the extracted figures enough to skip manual review?
-Short answer: Check costly fields separately before removing review. A correct total can hide wrong line items, and uncertain cases need a person.
-First action: Ask each vendor to show missed fields and cases requiring manual review on the same sample.
-Comprehension test: Can the buyer explain which error would stop approval even with a high overall score?
-
-TITLE PROMISE
-Coverage plan: Choose representative invoices, verify ground truth, measure costly field errors and exceptions, set review thresholds and monitor errors after rollout.
-Coverage review:
-Coverage status:
-
-WORKING OUTLINE
-1. Show a correct total with a wrong line item
-2. Decide which errors could change a payment
-3. Compare vendors on the same invoices
-4. Count misses and cases sent to people
-5. Define what still needs approval
-
-ORIGINAL WORK REQUIRED BEFORE PUBLICATION
-Give the buyer a field-by-field scorecard. Prespecify 30 synthetic invoices across three layouts, reserving one unseen layout. Publish inputs, expected values, versions, costs and failures with completed results. Otherwise publish a protocol or hold. Keep scoring details in a methods section.
-Check OCR and model docs, record versions and repeat a sample. Do not extrapolate beyond synthetic data. Rerun before updating results.
-No proposed experiment or asset is complete merely because it appears here.
-
-Reader questions
-Can a correct total hide wrong line items?
-How should blank fields be scored?
-
-Proof and next action
-ADAC is adjacent evidence on preserving table structure only. Make no invoice project claim. Invite a document workflow assessment.
-The template supplies the closing case study and CTA. Avoid repeating them in the body.
-
-Related pages to link once published
-/blog/rag-wrong-answers-pdf
-/blog/n8n-vs-custom-code
-
-SEARCH LANDSCAPE / RESEARCH LEADS
-Check at least one source written for this reader before using technical references for verification.
-AI Document Extraction Accuracy Benchmarks | Dynamite Docs
-https://origin.dynamitedocs.com/document-extraction-accuracy-benchmarks
-
-AI Extraction vs. OCR: 1,497-Document Benchmark | RCTK
-https://rctk.com/case-studies/ocr-benchmark
-
-GitHub - Marpfirst/document-extractor: Invoice PDF to validated JSON: rules + LLM cascade, grounding checks, review queue, evaluation harness · GitHub
-https://github.com/Marpfirst/document-extractor
-
-Invoice extraction accuracy benchmark | InvoiceParser Pro
-https://invoiceparserpro.com/accuracy
-
-AI invoice extraction accuracy - what is published, what is not
-https://kindraai.dev/research/ai-invoice-extraction-accuracy
-
-COMPETITIVE EDITORIAL REVIEW
-Competitor 1:
-Competitor 2:
-Competitor 3:
-Competitor advantage:
-Reader advantage:
-Firsthand evidence:
-Unanswered questions:
-Offer fit:
-Editorial decisions:
-Reviewed revision:
-
-COMPREHENSION REVIEW / complete after reading the rendered article
-Reader takeaway:
-Decision exception:
-Usability check:
-Zero-context reader:
-Knowledge sequencing:
-Illustration comprehension:
-
-INDEPENDENT FRESH-READER REVIEW
-Fresh reader findings:
-Reader review resolution:
-Fresh reader status: pending
-Fresh reader revision:
+Reader: A finance operations lead comparing invoice tools understands purchase orders and payment checks and wants to save time verifying copied figures.
+Question: Which invoice fields can my team stop checking by hand, and what should I ask each vendor to prove?
+Short answer: Keep checking any field where a costly mistake would slip through. A clean test earns a monitored pilot. Keep checks where too few distinct real invoices qualify. Match orders and receipts and authorize payments separately.
+First action: Ask both vendors for the uncorrected figures, missing values and review decisions on the same unseen invoices. Start with a quantity the vendor would let through unchecked.
+Comprehension test: If a €96 line matches the order only after the software swaps the quantity and unit price, what failed and which check should stay?
+Coverage plan: What can a correct total hide? When should finance test a structured import? How can a buyer compare familiar and unseen layouts against a verified answer key, score wrong or missing values and extras by field, and tell review effort from costly errors that slip through? What if staff check only the date, an extra charge slips through or a rare layout has few examples? What justifies a pilot, a narrower change or restoring review?
+Story plan: A buyer expects a demo to show time saved on exceptions. Look at a quantity nobody would check, even on an invoice a reviewer opens. Swapping two figures makes it appear to match the order. How would you find that across suppliers? Give each vendor the same blind test, keep the risky checks and trial only the change that could save work.
+Editorial decisions: Start in a vendor demonstration instead of repeating the recent wholesale forum report or the ambiguous quote request. Here the supplier printed both answers. Follow one fictional line through capture and matching, then use a short scorecard to compare vendors. Skip model rankings, procurement checklists and a duplicate ADAC pitch. Keep the original scorecard, then follow the same line through a date-only check. Give a decision for a critical extra charge and for a rare layout that falls short of the agreed minimum.
+Reader takeaway: Ask both vendors for uncorrected values and which fields would be checked on the same unseen invoices. A tool that makes the wrong quantity look like a match can hide an order discrepancy.
+Decision exception: For a PDF with structured invoice data, try the direct import and verify the resulting fields before testing how a tool reads the page.
+Zero-context reader: The simulated finance buyer saw the reversal on both cards and expected a comparison they could use to decide which copied values still need attention.
+Knowledge sequencing: The order, goods received and printed line come before the software’s apparent match. The reverse example explains why a correct reading can still leave the bill on hold.
+Illustration comprehension: Both card sizes show 8 at €12 on the invoice and 12 at €8 in the output. The €96 totals agree while the highlighted quantity and price change.
+Usability check: The four scorecard columns fit the phone. Following the example, I counted six files that take staff time and 15 quantities left unchecked. The contents link leads to the request for vendors and the call link reaches the contact section.
+Engagement review: The simulated buyer remembered the €96 swap, paused on the two counts and skimmed the field list. Retained the worked row and the vendor request because both help run the demo.
+Coverage review: The buyer can check import options, run the same unseen files, score printed and missing values, check extras and compare review time with errors in fields nobody checked. A parallel pilot and a rule for restoring checks complete the decision.
+Fresh reader findings: An independent simulated finance buyer could run the comparison but initially read skipping a check as releasing a whole invoice. They wanted a worked partial review, a rule for invented charges and a decision on rare layouts.
+Reader review resolution: The revised opening names a quantity. The editor verified the new date-only alert, invented charge and rare-layout example. The closing request now asks what the reviewer would see. The simulated buyer read the first draft only.
+Firsthand evidence: The examples and scores are fictional. The author proposes a comparison and did not test invoice products. ADAC supplies adjacent experience with document retrieval only.
+Unanswered questions: Which errors and review costs can this finance team tolerate, and how many real examples can it collect for each supplier format?
+Competitor 1: https://invoiceparserpro.com/accuracy InvoiceParser Pro publishes test files, run details and limitations alongside a trial. Its October line scoring uses description and amount, so checking quantity and unit price separately adds a useful challenge.
+Competitor 2: https://invoicedataextraction.com/blog/intelligent-document-processing-rfp-checklist Invoice Data Extraction offers a weighted procurement scorecard, a pilot plan and an example from its platform. It goes further on export and traceability. The €96 example identifies one error that should outweigh a strong overall score.
+Competitor 3: https://digi-texx.com/techblog/accuracy-in-automated-invoice-processing-are-you-measuring-it-the-right-way/ DIGI-TEXX covers a verified answer key, errors among accepted invoices, active handling time and ongoing sampling alongside its processing service. The worked line and missing-date example make those checks easier to try in a vendor demo.
+Reader advantage: A buyer can compare the same unseen invoices, score missing values and spot an invented charge even with a perfect score for printed amounts. The worked date alert shows how a bad quantity can escape review. The pilot rule keeps rare layouts under review when too few distinct invoices qualify. Finance still needs to choose a minimum suited to its risks.
+Competitor advantage: InvoiceParser Pro offers downloadable examples. Invoice Data Extraction covers export and traceability in greater detail. DIGI-TEXX also addresses handling time and ongoing checks.
+Offer fit: Discuss your invoice workflow leads to a general contact form and call option. The invitation gives the buyer a clear agenda for that call, using an invented discrepancy and the person who would see it to choose a first check to test. The ADAC example supports experience with table structure in retrieval only.
+Coverage status: clear
+Fresh reader status: clear
+Fresh reader revision: 41987a5f9164f0a8615fdfcba51d9831b438589e53b8dd71d58454204a416f9f
+Reviewed revision: v2:a0871824912176398717d87cb223086e632bbfca01f33ab57d971e2b0a4fad34

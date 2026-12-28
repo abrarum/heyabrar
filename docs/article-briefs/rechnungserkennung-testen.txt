@@ -1,0 +1,38 @@
+HEYABRAR / automated editorial release
+/blog/rechnungserkennung-testen
+Localized edition. Competition and score apply to the English source. Separate rendered localization check only.
+English score: 96/100
+Mode: Buyer
+Reader: Die Leitung der Kreditorenbuchhaltung vergleicht zwei Lösungen zur Rechnungserfassung, kennt den Abgleich mit Bestellung und Wareneingang und möchte den Prüfaufwand senken, ohne Abweichungen zu übersehen.
+Question: Welche Angaben müssen wir noch mit der Originalrechnung vergleichen und was soll uns jeder Anbieter vorführen?
+Short answer: Behalten Sie die Kontrolle bei, sobald ein folgenschwerer Fehler unbemerkt bleibt oder zu wenige echte Belege vorliegen. Erproben Sie verlässlich übernommene Felder zunächst parallel zum bisherigen Verfahren. Bestellabgleich und Zahlungsfreigabe bleiben eigene Schritte.
+First action: Lassen Sie sich von beiden Anbietern für dieselben unbekannten Rechnungen die unkorrigierten Werte, leeren Felder und Prüfhinweise zeigen. Beginnen Sie mit einer Menge, die niemand nachprüfen soll.
+Comprehension test: Erst durch das Vertauschen von Menge und Einzelpreis passt die Position über 96 € zur Bestellung. Welche Fehler zählen Sie, wenn jemand nur das Fälligkeitsdatum prüft, und welche Kontrollen behalten Sie bei?
+Coverage plan: Was verbirgt sich hinter der richtigen Summe? Wann lohnt ein XML-Import? Wie vergleicht die Buchhaltung bekannte und neue Rechnungslayouts mit einer geprüften Referenz? Wie zählen falsche, fehlende und zusätzliche Werte? Welche Fehler bleiben trotz Bearbeitung des Belegs unentdeckt? Wann genügen Zeitersparnis und Zahl der echten Belege für eine Änderung und wann muss die Kontrolle wieder greifen?
+Story plan: Die Buchhaltung erwartet in der Vorführung die schwierigen Rechnungen. Ich würde mir zuerst eine Menge zeigen lassen, die niemand prüfen soll. Ein Zahlentausch verdeckt eine Abweichung von der Bestellung, selbst wenn jemand das Datum kontrolliert. Wie finden Sie solche Fehler bei beiden Anbietern? Trennen Sie die Auswertung nach Feld und Layout und erproben Sie nur die aussichtsreiche Änderung.
+Editorial decisions: Die letzten Beiträge beginnen mit dem Warenkorb eines Großhändlers und einer unklaren Packungsgröße. Hier stehen beide Werte auf dem Beleg. Die Vorführung führt direkt zur Filterrechnung und zur späteren Kontrolle des Datums. Eine Tabelle trennt die Fehler je Feld. Die Anfrage am Schluss lässt sich an beide Anbieter schicken. Auf eine Rangliste und einen zusätzlichen Projektverweis verzichte ich, weil es keine Messergebnisse zur Rechnungserkennung gibt.
+Reader takeaway: Lassen Sie sich die ungeprüften Mengen und Einzelpreise zeigen. Ein vertauschter Wert kann trotz passender Summe eine Abweichung von der Bestellung verdecken. Die Kontrolle des Datums deckt den Fehler nicht auf.
+Decision exception: Enthält eine PDF-Rechnung strukturierte Daten, lohnt sich zuerst ein Test des direkten Imports. Prüfen Sie, in welchen Feldern die Werte landen.
+Zero-context reader: Im englischen Lesertest war der Zahlentausch auf der Karte sofort erkennbar. Die deutsche Fassung greift dieselbe Frage mit Menge, Einzelpreis und Summe auf.
+Knowledge sequencing: Erst kommen Bestellung und Wareneingang, dann Beleg und erfasste Werte. So wird klar, warum die Buchhaltung eine richtig erfasste Rechnung trotzdem zurückstellen kann.
+Illustration comprehension: Auf beiden Karten zeigt der Beleg 8 Stück zu je 12 €. In der zweiten Zeile sind die vertauschten Werte farbig hervorgehoben. Beide Zeilen ergeben 96 €.
+Usability check: Alle vier Tabellenspalten sind auf dem Handy lesbar. Der Sprachwechsel führt zur englischen Fassung, die Projektkarte zur deutschen ADAC-Seite und der Kontaktlink zum deutschen Formular.
+Engagement review: Der simulierte englische Leser behielt die 96 € im Gedächtnis und überflog die Feldliste. Die deutsche Fassung führt das Beispiel bis zur Prüfung des Fälligkeitsdatums weiter.
+Coverage review: Die deutsche Anleitung trennt Einrichtung, Test und Pilotversuch. Sie zeigt, wie fehlende Angaben, zusätzliche Kosten, Arbeitszeit und übersehene Fehler die Entscheidung pro Feld und Layout beeinflussen.
+Fresh reader findings: Im ersten englischen Entwurf vermisste der simulierte Leser eine Regel für die Prüfung einzelner Felder, erfundene Kosten und seltene Layouts. Es gab keinen eigenen deutschen Lesertest.
+Reader review resolution: Die überarbeitete englische Fassung und ihre Übersetzung zeigen den übersehenen Mengenfehler trotz Datumsprüfung und die erfundenen Versandkosten. Drei richtige Rechnungsnummern genügen bei einer höheren vereinbarten Mindestzahl nicht.
+Firsthand evidence: Rechnungen und Zahlenbeispiele sind fiktiv. Der vorgeschlagene Vergleich wurde nicht durchgeführt. Das ADAC-Projekt belegt Erfahrung mit der Suche in Dokumenten.
+Unanswered questions: Wie viele geeignete Rechnungen kann das Team je Layout prüfen? Welche Fehler und welchen Aufwand kann es vertreten?
+Competitor 1: https://invoiceparserpro.com/accuracy InvoiceParser Pro publishes test files, run details and limitations alongside a trial. Its October line scoring uses description and amount, so checking quantity and unit price separately adds a useful challenge.
+Competitor 2: https://invoicedataextraction.com/blog/intelligent-document-processing-rfp-checklist Invoice Data Extraction offers a weighted procurement scorecard, a pilot plan and an example from its platform. It goes further on export and traceability. The €96 example identifies one error that should outweigh a strong overall score.
+Competitor 3: https://digi-texx.com/techblog/accuracy-in-automated-invoice-processing-are-you-measuring-it-the-right-way/ DIGI-TEXX covers a verified answer key, errors among accepted invoices, active handling time and ongoing sampling alongside its processing service. The worked line and missing-date example make those checks easier to try in a vendor demo.
+Reader advantage: A buyer can compare the same unseen invoices, score missing values and spot an invented charge even with a perfect score for printed amounts. The worked date alert shows how a bad quantity can escape review. The pilot rule keeps rare layouts under review when too few distinct invoices qualify. Finance still needs to choose a minimum suited to its risks.
+Competitor advantage: Im englischen Vergleich bietet InvoiceParser Pro eigene Testdateien. Invoice Data Extraction behandelt die Nachvollziehbarkeit der Daten ausführlicher. DIGI-TEXX berücksichtigt ebenfalls Bearbeitungszeit und Stichproben.
+Offer fit: Discuss your invoice workflow leads to a general contact form and call option. The invitation gives the buyer a clear agenda for that call, using an invented discrepancy and the person who would see it to choose a first check to test. The ADAC example supports experience with table structure in retrieval only.
+Coverage status: clear
+Fresh reader status: clear
+Fresh reader revision: 10b0e7e9680bd80916cdd7ef768f2461b137a34648721eceb16898d5b0475a6e
+Reviewed revision: v2:3429df264d549ffee6a086d4eafc87c161c336dd2c424bf4a60acb74a26bc5d0
+
+German translation source: invoice-extraction-evaluation a0871824912176398717d87cb223086e632bbfca01f33ab57d971e2b0a4fad34
+Reviewed English source: invoice-extraction-evaluation a0871824912176398717d87cb223086e632bbfca01f33ab57d971e2b0a4fad34
